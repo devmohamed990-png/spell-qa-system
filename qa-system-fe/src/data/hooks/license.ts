@@ -25,7 +25,7 @@ export function useActivateLicense() {
 
 export type { DemoInfo } from '../repositories';
 
-/** D-34: demo mode and the public demo credentials (only filled when the server runs with QA_DEMO=1). */
+/** D-34: demo mode and the demo username (never the password). */
 export function useDemo() {
   return useQuery<DemoInfo, DomainError>({ queryKey: qk.demo, queryFn: demoRepo.get, staleTime: Infinity, retry: false });
 }

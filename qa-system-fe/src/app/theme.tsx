@@ -42,12 +42,14 @@ interface ThemeCtx {
 const ThemeContext = createContext<ThemeCtx | null>(null);
 
 const systemDark = () => typeof matchMedia === 'function' && matchMedia('(prefers-color-scheme: dark)').matches;
+/** Midnight is the default until the user picks something (an explicit "system" choice is stored and kept). */
+export const DEFAULT_THEME: ThemeId = 'midnight';
 function readPref(): ThemeChoice {
   try {
     const v = localStorage.getItem(KEY);
-    return isThemeId(v) ? v : 'system';
+    return isThemeId(v) || v === 'system' ? v : DEFAULT_THEME;
   } catch {
-    return 'system';
+    return DEFAULT_THEME;
   }
 }
 
@@ -71,8 +73,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   const setTheme = useCallback((t: ThemeChoice) => {
     setThemeState(t);
     try {
-      if (t === 'system') localStorage.removeItem(KEY);
-      else localStorage.setItem(KEY, t);
+      localStorage.setItem(KEY, t);
     } catch {
       /* UI preference only */
     }

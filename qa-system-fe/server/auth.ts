@@ -637,7 +637,7 @@ export function createAuth(deps: AuthDeps) {
     throw new HttpError(404, 'NOT_FOUND', 'Unknown API route');
   }
 
-  return { migrate, ensureOperatorAccounts, loadSessions, demoInfo: () => (!deps.demo ? { demo: false } : deps.demo.password ? { demo: true, username: DEMO_USERNAME, password: deps.demo.password } : { demo: true }), route, requireSession, checkOrigin, checkDataAccess, sanitizePlatformPut, assertAdminRemains };
+  return { migrate, ensureOperatorAccounts, loadSessions, demoInfo: () => (!deps.demo ? { demo: false } : deps.demo.password ? { demo: true, username: DEMO_USERNAME } : { demo: true }), route, requireSession, checkOrigin, checkDataAccess, sanitizePlatformPut, assertAdminRemains };
 }
 
 export type Auth = ReturnType<typeof createAuth>;

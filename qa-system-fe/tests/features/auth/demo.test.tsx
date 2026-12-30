@@ -14,7 +14,7 @@ import { TopBar } from '@/app/TopBar';
 import { BreadcrumbProvider } from '@/app/layout';
 import { ThemeProvider } from '@/app/theme';
 
-const demo = vi.hoisted(() => ({ info: { demo: false } as { demo: boolean; username?: string; password?: string } }));
+const demo = vi.hoisted(() => ({ info: { demo: false } as { demo: boolean; username?: string } }));
 vi.mock('@/data/hooks', () => ({
   useChangePassword: () => ({ isPending: false, mutateAsync: () => Promise.resolve() }),
   useDemo: () => ({ data: demo.info, isError: false, isPending: false }),
@@ -48,22 +48,13 @@ beforeEach(() => {
 });
 
 describe('D-34: demo mode on the login page', () => {
-  it('the demo card is hidden when not in demo mode', async () => {
+  it('shows no demo card, even in demo mode, and no credentials', async () => {
+    demo.info = { demo: true, username: 'demo' };
     wrap(<LoginPage />);
     await screen.findByRole('heading', { name: 'Sign in' });
     expect(screen.queryByTestId('demo-card')).toBeNull();
-  });
-
-  it('shows the credentials in demo mode and Fill in fills both fields', async () => {
-    demo.info = { demo: true, username: 'demo', password: 'Demo#Pass-2026' };
-    wrap(<LoginPage />);
-    const card = await screen.findByTestId('demo-card');
-    expect(card).toHaveTextContent('Try the demo');
-    expect(card).toHaveTextContent('Demo#Pass-2026');
-    expect(card).toHaveTextContent('resets on every restart');
-    fireEvent.click(screen.getByRole('button', { name: 'Fill in' }));
-    expect(screen.getByLabelText(/^Username/)).toHaveValue('demo');
-    expect(screen.getByLabelText(/^Password/)).toHaveValue('Demo#Pass-2026');
+    expect(screen.queryByText(/Try the demo/)).toBeNull();
+    expect(screen.queryByRole('button', { name: 'Fill in' })).toBeNull();
   });
 });
 
@@ -88,7 +79,7 @@ describe('demo account restrictions', () => {
   });
 
   it('shows a Demo badge next to the lockup in demo mode', async () => {
-    demo.info = { demo: true, username: 'demo', password: 'x' };
+    demo.info = { demo: true, username: 'demo' };
     topbar(user('nadia'));
     expect(await screen.findByTestId('demo-badge')).toHaveTextContent('Demo');
   });

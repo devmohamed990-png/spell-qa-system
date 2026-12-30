@@ -15,7 +15,7 @@ const base = arg('base', 'http://127.0.0.1:5181');
 const path = arg('path', '/');
 const [w, h] = arg('size', '1440x900').split('x').map(Number);
 const lang = arg('lang', 'en');
-const theme = arg('theme', 'light');
+const theme = arg('theme', ''); // empty: leave the stored theme unset (the app default applies)
 const out = arg('out', 'docs/screenshots/shot.png');
 const anon = process.argv.includes('--anon');
 // --mock-license unlicensed|expired: answers GET /api/license with a fake status (browser-side only; the server is untouched)
@@ -80,7 +80,7 @@ try {
   // preferences are read before first paint, so set them on the origin first
   await send('Page.navigate', { url: `${base}/favicon.svg` });
   await waitEvent('Page.loadEventFired');
-  await send('Runtime.evaluate', { expression: `localStorage.setItem('qa.lang','${lang}');localStorage.setItem('qa.theme','${theme}');localStorage.removeItem('qa.sidebar')` });
+  await send('Runtime.evaluate', { expression: `localStorage.setItem('qa.lang','${lang}');${theme ? `localStorage.setItem('qa.theme','${theme}');` : `localStorage.removeItem('qa.theme');`}localStorage.removeItem('qa.sidebar')` });
   await send('Page.navigate', { url: base + path });
   await waitEvent('Page.loadEventFired');
   await sleep(1800); // network idle: queries settle, entrance animations finish

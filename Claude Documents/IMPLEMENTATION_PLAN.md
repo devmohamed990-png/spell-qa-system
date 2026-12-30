@@ -28,6 +28,7 @@
 | D-24 | Colours and themes are the **Smart Inventory ERP** tokens, copied from `..\ERP System\Inventory Management\frontend-react\src\index.css` + `src/lib/theme.tsx`: themes light (default, light sidebar), dark, midnight, graphite (dark sidebar), ocean (teal sidebar) + system, with the same theme menu and swatches. The company colour only tints the company logo tile, the company mark and the printed forms; it no longer overrides the UI primary | User request 2026-12-30: same colours as the inventory management system |
 | D-25 | Exports are Excel `.xlsx` files written in the browser with `write-excel-file` 4.1.18 (pinned; MIT; npm audit clean; 4.1.16..4.1.17 had advisories in a transitive dependency). CSV export is removed | User request 2026-12-30 |
 | D-26..D-31 | License activation like the ERP: shared Spell Ed25519 public key compiled in, private key never in the project, installation ID `QA-…` in git-ignored `data/license.json`, API gate `LICENSE_REQUIRED`, renewal by platform admin, test key injection only | User request 2026-12-30; `LICENSE_DESIGN.md` |
+| D-24a | Default theme is **Midnight** (ERP `midnight`) when the user has not chosen one; an explicit choice, including System, is kept | User request 2026-12-30 |
 | D-15 | Optimistic concurrency with a `revision` per file (409 `STALE_REVISION`) | Two browsers can edit the same files |
 
 ## 2. Work packages

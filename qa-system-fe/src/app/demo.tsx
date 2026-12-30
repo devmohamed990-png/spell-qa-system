@@ -4,7 +4,6 @@ import { useDemo as useDemoQuery } from '@/data/hooks';
 export interface DemoInfo {
   demo: boolean;
   username?: string;
-  password?: string;
 }
 export const DEMO_USERNAME = 'demo';
 

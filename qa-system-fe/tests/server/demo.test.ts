@@ -52,11 +52,11 @@ describe('D-33: seed filter', () => {
 });
 
 describe('D-34: demo user, admin password', () => {
-  it('GET /api/demo is public and only reveals the password in demo mode (even while unlicensed)', async () => {
+  it('GET /api/demo is public, shows the username only in demo mode and never a password (even while unlicensed)', async () => {
     const off = await start({ licensed: false });
     expect((await api(off.url, 'GET', '/api/demo')).json).toEqual({ demo: false });
     const on = await start({ licensed: false, demo: true, demoPassword: DEMO_PW });
-    expect((await api(on.url, 'GET', '/api/demo')).json).toEqual({ demo: true, username: 'demo', password: DEMO_PW });
+    expect((await api(on.url, 'GET', '/api/demo')).json).toEqual({ demo: true, username: 'demo' }); // the password is never returned
   });
 
   it('the demo user signs in without a forced change, is QA_MANAGER of nova-labs only, and cannot be altered (DEMO_ACCOUNT)', async () => {

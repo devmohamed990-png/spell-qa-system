@@ -52,20 +52,20 @@ Spell QA runs only with a license bound to this installation (same Ed25519 schem
 
 | Variable | Meaning | Secret |
 |---|---|---|
-| `QA_DEMO=1` | demo mode: seeds only `nova-labs`, creates the user `demo` (QA manager of Nova Labs, never forced to change its password, cannot be changed: 403 `DEMO_ACCOUNT`); `GET /api/demo` shows the demo credentials to the login page. Without `QA_DEMO_PASSWORD` there is no demo user and no credentials are shown | no |
+| `QA_DEMO=1` | demo mode: seeds only `nova-labs`, creates the user `demo` (QA manager of Nova Labs, never forced to change its password, cannot be changed: 403 `DEMO_ACCOUNT`); `GET /api/demo` returns only `{demo, username}`, never the password. Without `QA_DEMO_PASSWORD` there is no demo user | no |
 | `QA_SEED_COMPANIES` | comma-separated companies to seed on first start (default `nova-labs` in demo mode) | no |
 | `QA_INSTALLATION_ID` | fixed installation ID (`QA-UTLR-4VRL-QYNY-NEC2` for the demo) | no |
 | `QA_DATA_DIR` | data folder (`/data`, the volume mount path) | no |
 | `QA_LICENSE_KEY` | license key for that ID. The environment wins over `data/license.json` after every restart; a key activated through the UI replaces it only until the next restart | yes |
 | `QA_ADMIN_PASSWORD` | password of `admin`, applied on every start (chosen by the owner) | yes |
-| `QA_DEMO_PASSWORD` | the demo user's password, shared on purpose but never committed | yes |
+| `QA_DEMO_PASSWORD` | the demo user's password; the owner shares it privately, it is not shown in the app and never committed | yes |
 | `QA_ALLOWED_HOSTS` | extra host names for a custom domain (`.up.railway.app` is always allowed); `PORT` is also honoured | no |
 
 Passwords exist only in the host's variables, never in the repository.
 
 Troubleshooting: "Something went wrong. The server returned data in an unexpected format" or "The app server is not running behind this address" means `/api/*` answered with a web page. The service is being served as a static site instead of by the Dockerfile: check Settings > Build that the builder is Dockerfile (path `Dockerfile`, Root Directory `qa-system-fe`) and that no custom start command overrides it, then redeploy.
 
-Owner steps: 1) on the vendor machine run `node keygen.mjs issue QA-UTLR-4VRL-QYNY-NEC2 --name "Spell QA demo" --expires 2027-12-31`; 2) railway.com > sign in with GitHub > New Project > Deploy from GitHub repo > `spell-qa-system`; 3) Service > Settings: Root Directory `qa-system-fe`, branch `main`; 4) Service > Variables: add the table above; 5) right-click the service > Attach Volume, mount path `/data`; 6) Settings > Networking > Generate Domain, then share `https://<name>.up.railway.app` with the demo username and password. Railway offers a trial credit, then the Hobby plan (check railway.com for the price). Behind Railway's proxy the session cookie is `Secure` and the Origin check uses `X-Forwarded-Host`.
+Owner steps: 1) on the vendor machine run `node keygen.mjs issue QA-UTLR-4VRL-QYNY-NEC2 --name "Spell QA demo" --expires 2027-12-31`; 2) railway.com > sign in with GitHub > New Project > Deploy from GitHub repo > `spell-qa-system`; 3) Service > Settings: Root Directory `qa-system-fe`, branch `main`; 4) Service > Variables: add the table above; 5) right-click the service > Attach Volume, mount path `/data`; 6) Settings > Networking > Generate Domain, then share `https://<name>.up.railway.app` and, privately, the demo username and password. Railway offers a trial credit, then the Hobby plan (check railway.com for the price). Behind Railway's proxy the session cookie is `Secure` and the Origin check uses `X-Forwarded-Host`.
 
 ## Seeds
 `python scripts/import-workbook.py [workbook.xlsx]` (needs `pip install openpyxl`) rebuilds `data/seed/adwia`, `data/seed/nova-labs` and `data/seed/platform.json`, and checks 500 lots / 490 Conform / 9 Reject / 1 Hold and the score sum.

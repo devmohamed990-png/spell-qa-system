@@ -4,11 +4,9 @@ import { useTranslation } from 'react-i18next';
 import { BadgeCheck, Info, LogIn, ScanSearch, Sparkles } from 'lucide-react';
 import { SpellLogo, SpellMark } from '@/components/brand/SpellLogo';
 import { clearSignOutFlag, safeNext, useAuth } from '@/app/auth';
-import { useDemo } from '@/app/demo';
 import { Button, Checkbox, Field, Input } from '@/components/ui';
 import { HeroLockup, LanguageSwitch } from './AuthBrand';
 import { PasswordField } from './PasswordField';
-import { DemoCard } from './DemoCard';
 
 export const LAST_USERNAME_KEY = 'qa.lastUsername'; // UI preference only, never the password
 function readLast(): string {
@@ -70,7 +68,6 @@ export function LoginPage() {
   const { t: tc } = useTranslation();
   const [params] = useSearchParams();
   const { user, mustChangePassword, signIn, loading } = useAuth();
-  const demo = useDemo();
   const next = safeNext(params.get('next'));
   const [username, setUsername] = useState(readLast);
   const [remember, setRemember] = useState(() => readLast() !== '');
@@ -152,10 +149,6 @@ export function LoginPage() {
           </div>
           <h2 className="text-2xl font-semibold tracking-tight text-fg max-lg:text-center">{t('login.title')}</h2>
           <p className="mt-1.5 text-sm text-fg-subtle max-lg:text-center">{t('login.body')}</p>
-
-          {demo.demo && demo.username && demo.password && (
-            <DemoCard username={demo.username} password={demo.password} onFill={() => { setUsername(demo.username!); setPassword(demo.password!); setRemember(false); }} />
-          )}
 
           <form onSubmit={(e) => void submit(e)} className="mt-7 space-y-4" noValidate aria-busy={busy}>
             {failed && error != null && (

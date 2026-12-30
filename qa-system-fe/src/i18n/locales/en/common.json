@@ -155,7 +155,8 @@
     "switchToLight": "Switch to light theme",
     "midnight": "Midnight",
     "graphite": "Graphite",
-    "ocean": "Ocean"
+    "ocean": "Ocean",
+    "default": "(default)"
   },
   "language": {
     "switchToAr": "Switch to Arabic (العربية)",

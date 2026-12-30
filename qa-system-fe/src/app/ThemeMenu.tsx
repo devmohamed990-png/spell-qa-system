@@ -3,7 +3,7 @@ import { Menu, MenuButton, MenuItem, MenuItems } from '@headlessui/react';
 import { Check, Palette } from 'lucide-react';
 import { IconButton } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
-import { getThemeDef, THEMES, useTheme, type ThemeChoice } from './theme';
+import { DEFAULT_THEME, getThemeDef, THEMES, useTheme, type ThemeChoice } from './theme';
 
 const SYSTEM_SPLIT = 'linear-gradient(135deg, #fbfbfc 50%, #15171c 50%)';
 
@@ -25,7 +25,7 @@ export function ThemeSwatch({ choice, className }: { choice: ThemeChoice; classN
 export function ThemeMenu() {
   const { t } = useTranslation();
   const { theme, setTheme } = useTheme();
-  const rows: ThemeChoice[] = [...THEMES.map((d) => d.id), 'system'];
+  const rows: ThemeChoice[] = [DEFAULT_THEME, ...THEMES.map((d) => d.id).filter((id) => id !== DEFAULT_THEME), 'system'];
   return (
     <Menu as="div" className="relative">
       <MenuButton as={IconButton} label={t('theme.label')}>
@@ -37,7 +37,7 @@ export function ThemeMenu() {
           <MenuItem key={id}>
             <button type="button" onClick={() => setTheme(id)} aria-pressed={theme === id} className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-fg data-[focus]:bg-sunken">
               <ThemeSwatch choice={id} />
-              <span className="flex-1 text-start">{t(`theme.${id}`)}</span>
+              <span className="flex-1 text-start">{t(`theme.${id}`)}{id === DEFAULT_THEME && <span className="ms-1.5 text-xs text-fg-subtle">{t('theme.default')}</span>}</span>
               {theme === id && <Check className="size-4 text-brand-ink" aria-hidden />}
             </button>
           </MenuItem>

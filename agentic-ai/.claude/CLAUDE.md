@@ -20,7 +20,7 @@ Spell QA is a **generic, multi-company** quality-assurance product for raw-mater
 - Open business questions: BRD Q1..Q11 (Q1 historic lots scored on Quality only; Q9 workbook score inconsistency on serial 331; Q11 force the bootstrap admin to change its password).
 
 ## UI conventions (decided with the user)
-- Colours and themes = Smart Inventory ERP tokens (`D:\Work\Projects\ERP System\Inventory Management\frontend-react\src\index.css`, `src/lib/theme.tsx`): light (default, light sidebar), dark, midnight, graphite, ocean, system (D-24). Company colour only tints the company tile/mark and printouts.
+- Colours and themes = Smart Inventory ERP tokens (`D:\Work\Projects\ERP System\Inventory Management\frontend-react\src\index.css`, `src/lib/theme.tsx`): midnight (default, D-24a), light (light sidebar), dark, graphite, ocean, system (D-24). Company colour only tints the company tile/mark and printouts.
 - Brand: Spell logo `src/assets/brand/spell-mark.svg` via `SpellMark`/`SpellLogo`; lockup "Spell | QA System" (ar "نظام ضمان الجودة"), gradient product name.
 - Dropdowns = pill `SearchSelect` / `MultiSelect` like the Employee Portal and HR System. Grids = relaxed `DataTable` rows (no wrapping, two-line cells, density toggle).
 - Dashboard ranking charts (top suppliers, origin countries) use the same `TrendChart` as "Lots by manufacturing month".
