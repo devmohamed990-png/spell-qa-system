@@ -6,6 +6,7 @@ import type { AdminUser } from '@/domain/schemas';
 import { formatDate } from '@/i18n';
 import { PageContainer, useBreadcrumbs } from '@/app/layout';
 import { Badge, Button, DataTable, EmptyState, ErrorState, FilterBar, IconButton, PageHeader, Skeleton, useErrorMessage, useToast, type Column, type ToneName } from '@/components/ui';
+import { isDemoUser } from '@/app/demo';
 import { statusesOf, type UserStatus } from './memberships';
 import { EditUserDialog, NewUserDialog, RolesDialog, SetPasswordDialog } from './UserDialogs';
 
@@ -63,7 +64,10 @@ export function UsersPage() {
       sortValue: (u) => u.name,
       cell: (u) => (
         <span className="block min-w-0">
-          <span className="block truncate font-medium text-fg">{u.name}</span>
+          <span className="flex items-center gap-1.5 font-medium text-fg">
+            <span className="truncate">{u.name}</span>
+            {isDemoUser(u) && <Badge tone="info" size="sm" dot={false}>{tc('demo.chip')}</Badge>}
+          </span>
           <span className="block truncate text-xs text-fg-subtle">{u.title}</span>
         </span>
       ),
@@ -117,8 +121,8 @@ export function UsersPage() {
       cell: (u) => (
         <span className="flex justify-end gap-0.5">
           <IconButton size="sm" label={`${t('accounts.action.edit')}: ${u.name}`} onClick={() => setDialog({ kind: 'edit', user: u })}><UserPen className="size-4" aria-hidden /></IconButton>
-          <IconButton size="sm" label={`${t('accounts.action.roles')}: ${u.name}`} onClick={() => setDialog({ kind: 'roles', user: u })}><UserCog className="size-4" aria-hidden /></IconButton>
-          <IconButton size="sm" label={`${t('accounts.action.password')}: ${u.name}`} onClick={() => setDialog({ kind: 'password', user: u })}><KeyRound className="size-4" aria-hidden /></IconButton>
+          <IconButton size="sm" label={`${t('accounts.action.roles')}: ${u.name}`} disabled={isDemoUser(u)} title={isDemoUser(u) ? tc('demo.locked') : undefined} onClick={() => setDialog({ kind: 'roles', user: u })}><UserCog className="size-4" aria-hidden /></IconButton>
+          <IconButton size="sm" label={`${t('accounts.action.password')}: ${u.name}`} disabled={isDemoUser(u)} title={isDemoUser(u) ? tc('demo.locked') : undefined} onClick={() => setDialog({ kind: 'password', user: u })}><KeyRound className="size-4" aria-hidden /></IconButton>
           {u.lockedUntil && Date.parse(u.lockedUntil) > now && <UnlockButton user={u} />}
         </span>
       ),

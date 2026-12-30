@@ -21,7 +21,7 @@ afterEach(() => vi.useRealTimers());
 describe('QA-41: installation id and status', () => {
   it('creates QA-XXXX-XXXX-XXXX-XXXX once and keeps it across restarts; status is MISSING without a key', async () => {
     expect(id).toMatch(/^QA-[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{4}(-[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{4}){3}$/);
-    expect((await get()).json).toEqual({ installationId: id, licensed: false, failure: 'MISSING', licensee: null, issued: null, expires: null, daysLeft: null });
+    expect((await get()).json).toEqual({ installationId: id, source: 'file', licensed: false, failure: 'MISSING', licensee: null, issued: null, expires: null, daysLeft: null });
     const file = JSON.parse(fs.readFileSync(path.join(s.dir, 'license.json'), 'utf8'));
     expect(file).toEqual({ installationId: id, key: null, activatedAt: null, activatedBy: null });
     s = await s.restart();

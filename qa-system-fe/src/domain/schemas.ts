@@ -234,6 +234,7 @@ export type CreateCompanyBody = z.infer<typeof createCompanyBodySchema>;
 /** GET /api/license (LICENSE_DESIGN §3). */
 export interface LicenseStatus {
   installationId: string;
+  source: 'env' | 'file';
   licensed: boolean;
   failure: 'MISSING' | 'INVALID' | 'OTHER_INSTALLATION' | 'EXPIRED' | null;
   licensee: string | null;

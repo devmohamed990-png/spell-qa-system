@@ -25,7 +25,7 @@ Source: BRD §5, BR-001, QA-20, QA-21. Fixed roles in the MVP (no role editor). 
 ## Users (synthetic)
 | User | Username | Platform admin | Memberships | Password |
 |---|---|---|---|---|
-| System Administrator | `admin` | yes | - | `Aa@11223344` (bootstrap, D-20) |
+| System Administrator | `admin` | yes | - | owner-chosen bootstrap password (D-20; not in the repository, D-38) |
 | Nadia Farouk | `nadia.farouk` | no | adwia: QA_MANAGER | not set: the admin sets a temporary one |
 | Omar Hassan | `omar.hassan` | no | adwia: QA_OFFICER | not set |
 | Mona Adel | `mona.adel` | no | adwia: VIEWER | not set |

@@ -106,7 +106,7 @@ A user can belong to several companies with a role in each. Sign-in is by userna
 | BR-019 | Company workspaces: create (wizard: details → branding → template → users → optional import), list, switch, deactivate | Must |
 | BR-020 | Evaluation template per company: criteria (name en/ar, weight, options with points), decision list (name, colour, linked points), class bands. Start from a library template (ADWIA FQA-P-050 "Pharma RM standard 100") or blank | Must |
 | BR-021 | Spreadsheet import of consignments and suppliers (XLSX/CSV): upload, map columns, preview with errors, import valid rows | Should |
-| BR-023 | Sign-in page with username and password; sign out; a bootstrap administrator `admin` with the initial password `Aa@11223344` | Must |
+| BR-023 | Sign-in page with username and password; sign out; a bootstrap administrator `admin` with the initial an owner-chosen password | Must |
 | BR-024 | The administrator creates users (name, title, username, temporary password) and assigns company roles and the platform-admin flag; activates and deactivates users; unlocks locked users | Must |
 | BR-025 | The administrator sets a user's password at any time | Must |
 | BR-026 | On first sign-in, and after every password set by the administrator, the user must choose a new password before doing anything else | Must |
@@ -202,5 +202,5 @@ F1 sign in and choose company · F2 register and score a consignment · F3 print
 | Q7 | Who signs the printed forms? | Prepared by and Reviewed by |
 | Q9 | Workbook inconsistency: serial 331 (`R 162/26`, Reject, also noted as "reprinted") has QC Point 0 but T.Score 50, so column R sums 24,550 against 24,500 for column N. Which is right? | R-3 applies: Reject = 0. The seed totals 24,500 |
 | Q10 | The SAP master has two duplicate supplier names ("gemini exports", "ibe"). Merge them? | Keep both rows (different SAP codes); register lots link to the first match |
-| Q11 | Should the bootstrap administrator also be forced to change `Aa@11223344` on first sign-in? | No in the MVP (the owner chose it); **yes recommended before any shared or production use** |
+| Q11 | Should the bootstrap administrator also be forced to change the bootstrap admin password on first sign-in? | No in the MVP (the owner chose it); **yes recommended before any shared or production use** |
 | Q8 | Is the product sold to each company as its own installation or hosted for many companies? | MVP supports both: one installation can hold many workspaces; each workspace is a separate folder that can be moved |

@@ -5,7 +5,7 @@
 | Date | 2026-12-30 |
 | Planned by | Claude Opus 5.5 |
 | Implemented by | Claude Sonnet 5.5 agents F (server + data) and G (UI) in parallel |
-| User request | "Login page; the admin user has the password `Aa@11223344`, can add users, assign roles and change users' passwords. On first login, and after every admin password change, the user must reset the password himself." |
+| User request | "Login page; the admin user has the an owner-chosen password, can add users, assign roles and change users' passwords. On first login, and after every admin password change, the user must reset the password himself." |
 | BRD | v0.3: BR-023..BR-027, R-15..R-20, Q11 |
 
 ## 1. Decisions
@@ -15,7 +15,7 @@
 | D-17 | Authentication runs in the JSON file-store Vite plugin (server side, Node `crypto.scrypt`); the browser never sees password hashes |
 | D-18 | Session = random 32-byte id in an **HttpOnly, SameSite=Strict, Path=/** cookie `qa_session`; sessions kept in memory in the plugin (restart = sign in again); idle timeout 8 h. No tokens or passwords in browser storage |
 | D-19 | Credentials in a separate git-ignored file `data/credentials.json`; `platform.json` keeps profile + memberships only and never contains hashes |
-| D-20 | Bootstrap admin: username `admin`, password `Aa@11223344` (user request), stored in `data/seed/credentials.json` as an scrypt hash only. Not forced to change on first sign-in (the owner chose it); see Q11 |
+| D-20 | Bootstrap admin: username `admin`, an owner-chosen password (user request), stored in `data/seed/credentials.json` as an scrypt hash only. Not forced to change on first sign-in (the owner chose it); see Q11 |
 | D-21 | Users created by the admin, and users whose password the admin sets, get `mustChangePassword = true` and must set their own password before any other action |
 | D-22 | User management (create user, roles, set password, activate/deactivate) is in **Platform → Users** for PLATFORM_ADMIN. A company's QA_MANAGER can change roles of members **of that company only** (Settings → Users); password setting is admin only |
 | D-24b | **Remember me** (user request): unchecked → browser-session cookie (no Max-Age), idle timeout 8 h; checked → persistent cookie `Max-Age` 30 days, session expires 30 days after sign-in (absolute). Sessions are persisted in git-ignored `data/sessions.json` storing only the SHA-256 of the session id, so remembered sign-ins survive a restart. Password change, admin password set, deactivation and sign-out revoke them. The last username is pre-filled only when Remember me was used (UI preference) |
@@ -40,7 +40,7 @@
 data/platform.json        { revision, updatedAt, companies[], users[] }      users: id, username, name, title, platformAdmin, active, memberships[]
 data/credentials.json     { revision, updatedAt, items: [ { userId, passwordHash, salt, mustChangePassword, passwordChangedAt, failedAttempts, lockedUntil } ] }   (git-ignored)
 data/seed/platform.json   admin user "System Administrator" (username admin, platformAdmin) + demo users with usernames
-data/seed/credentials.json  admin only: scrypt hash of Aa@11223344, mustChangePassword false
+data/seed/credentials.json  admin only: scrypt hash of the owner-chosen password, mustChangePassword false
 ```
 Hash: `scrypt(password, salt16, 64, { N: 16384, r: 8, p: 1 })`, hex; compare with `timingSafeEqual`.
 Migration on start: if live `platform.json` users have no `username`/`active`, fill them from the seed by id (default `active: true`); if `credentials.json` is missing, copy it from the seed. Demo users (nadia.farouk, omar.hassan, mona.adel, karim.nabil) have **no password** until the admin sets one.

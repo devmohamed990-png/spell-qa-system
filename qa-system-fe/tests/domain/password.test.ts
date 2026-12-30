@@ -3,7 +3,7 @@ import { checkPassword, generatePassword, USERNAME_RE } from '../../src/domain/p
 
 describe('QA-32: password policy', () => {
   it('accepts a strong password', () => {
-    expect(checkPassword('Aa@11223344', 'admin')).toEqual({ ok: true, failed: [] });
+    expect(checkPassword('Str0ng!Sample', 'admin')).toEqual({ ok: true, failed: [] });
   });
   it('reports every failed check', () => {
     expect(checkPassword('abc').failed).toEqual(['length', 'upper', 'digit', 'special']);

@@ -1,6 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import type { LicenseStatus } from '@/domain/schemas';
-import { licenseRepo } from '../repositories';
+import { demoRepo, licenseRepo, type DemoInfo } from '../repositories';
 import { qk } from '../keys';
 import type { DomainError } from '../errors';
 
@@ -21,4 +21,11 @@ export function useActivateLicense() {
       return Promise.all([qc.invalidateQueries({ queryKey: qk.license }), qc.invalidateQueries({ queryKey: qk.me })]);
     },
   });
+}
+
+export type { DemoInfo } from '../repositories';
+
+/** D-34: demo mode and the public demo credentials (only filled when the server runs with QA_DEMO=1). */
+export function useDemo() {
+  return useQuery<DemoInfo, DomainError>({ queryKey: qk.demo, queryFn: demoRepo.get, staleTime: Infinity, retry: false });
 }

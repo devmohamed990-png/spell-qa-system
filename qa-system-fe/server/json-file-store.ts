@@ -30,6 +30,16 @@ export interface StoreOptions {
   seedDir?: string;
   /** Tests only: raw 32-byte Ed25519 public key (base64) used instead of the compiled-in Spell key. Production never passes it. */
   licensePublicKey?: string;
+  /** D-33: only these seed companies are copied on first start (QA_SEED_COMPANIES). Defaults to nova-labs in demo mode. */
+  seedCompanies?: string[];
+  /** D-34: hosted demo mode (QA_DEMO=1) with the public demo password (QA_DEMO_PASSWORD). */
+  demo?: boolean;
+  demoPassword?: string;
+  /** D-34: password of the bootstrap admin (QA_ADMIN_PASSWORD). */
+  adminPassword?: string;
+  /** D-35: fixed installation ID (QA_INSTALLATION_ID) and license key (QA_LICENSE_KEY) for hosts without a persistent disk. */
+  installationId?: string;
+  licenseKey?: string;
 }
 
 const FILES: Record<CollectionName, string> = {
@@ -45,6 +55,14 @@ export interface Store {
   handle: (req: IncomingMessage, res: ServerResponse, next: (err?: unknown) => void) => void;
   ensureSeeds: () => Promise<void>;
   dataDir: string;
+}
+
+/** D-33: keep only the listed companies, their memberships, and users that still belong somewhere (or are platform admins). */
+function filterPlatform(doc: { companies: { id: string }[]; users: AppUser[] }, only: string[]) {
+  const users = doc.users
+    .map((u) => ({ ...u, memberships: u.memberships.filter((m) => only.includes(m.companyId)) }))
+    .filter((u) => u.platformAdmin || u.memberships.length > 0);
+  return { ...doc, companies: doc.companies.filter((c) => only.includes(c.id)), users };
 }
 
 export function createStore(opts: StoreOptions): Store {
@@ -99,8 +117,9 @@ export function createStore(opts: StoreOptions): Store {
     return r.data;
   }
 
-  const license = createLicense({ dataDir, publicKeyB64: opts.licensePublicKey, readJson, writeAtomic, exists, lock });
-  const auth = createAuth({ dataDir, seedDir, platformFile, readJson, writeAtomic, exists, lock });
+  const license = createLicense({ dataDir, publicKeyB64: opts.licensePublicKey, installationId: opts.installationId, licenseKey: opts.licenseKey, readJson, writeAtomic, exists, lock });
+  const auth = createAuth({ dataDir, seedDir, platformFile, readJson, writeAtomic, exists, lock, demo: opts.demo ? { password: opts.demoPassword } : undefined, adminPassword: opts.adminPassword });
+  const onlyCompanies = opts.seedCompanies?.length ? opts.seedCompanies : opts.demo ? ['nova-labs'] : null;
 
   /** Copies seed files to live data where missing (first start), then migrates users and credentials. */
   async function ensureSeeds() {
@@ -108,14 +127,17 @@ export function createStore(opts: StoreOptions): Store {
     if (!(await exists(seedDir))) return;
     await fsp.mkdir(companiesDir, { recursive: true });
     if (!(await exists(platformFile)) && (await exists(path.join(seedDir, 'platform.json')))) {
-      await fsp.copyFile(path.join(seedDir, 'platform.json'), platformFile);
+      if (!onlyCompanies) await fsp.copyFile(path.join(seedDir, 'platform.json'), platformFile);
+      else await writeAtomic(platformFile, filterPlatform(await readJson(path.join(seedDir, 'platform.json')), onlyCompanies));
     }
     for (const entry of await fsp.readdir(seedDir, { withFileTypes: true })) {
       if (!entry.isDirectory() || !COMPANY_ID_RE.test(entry.name)) continue;
+      if (onlyCompanies && !onlyCompanies.includes(entry.name)) continue;
       const target = path.join(companiesDir, entry.name);
       if (!(await exists(target))) await fsp.cp(path.join(seedDir, entry.name), target, { recursive: true });
     }
     await auth.migrate();
+    await auth.ensureOperatorAccounts();
     await auth.loadSessions();
   }
 
@@ -303,12 +325,14 @@ export function createStore(opts: StoreOptions): Store {
     const url = new URL(req.url ?? '/', 'http://localhost');
     const isData = url.pathname === '/api/data' || url.pathname.startsWith('/api/data/');
     const isAuth = /^\/api\/(auth|admin)(\/|$)/.test(url.pathname);
+    const isDemo = url.pathname === '/api/demo';
     const isLicense = url.pathname === '/api/license' || url.pathname === '/api/license/activate';
     if (!url.pathname.startsWith('/api/')) return next();
     const method = (req.method ?? 'GET').toUpperCase();
     const segments = (prefix: string) => url.pathname.slice(prefix.length).split('/').filter(Boolean).map(decodeURIComponent);
     ready()
       .then(async () => {
+        if (isDemo) return method === 'GET' ? { status: 200, body: auth.demoInfo() } : Promise.reject(new HttpError(405, 'NOT_FOUND', 'Method not allowed'));
         if (isLicense) {
           auth.checkOrigin(req);
           return license.route(method, segments('/api'), req, () => auth.requireSession(req));

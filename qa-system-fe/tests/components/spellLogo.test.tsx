@@ -1,5 +1,6 @@
 // @vitest-environment jsdom
 import { render, screen } from '@testing-library/react';
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { MemoryRouter } from 'react-router-dom';
 import { describe, expect, it } from 'vitest';
 import '@/i18n';
@@ -27,9 +28,11 @@ describe('Spell logo', () => {
   });
   it('the login page shows the logo', () => {
     const { container } = render(
-      <AuthContext.Provider value={{ user: null, signIn: () => undefined, signOut: () => undefined, loading: false }}>
-        <MemoryRouter><LoginPage /></MemoryRouter>
-      </AuthContext.Provider>,
+      <QueryClientProvider client={new QueryClient()}>
+        <AuthContext.Provider value={{ user: null, signIn: () => undefined, signOut: () => undefined, loading: false }}>
+          <MemoryRouter><LoginPage /></MemoryRouter>
+        </AuthContext.Provider>
+      </QueryClientProvider>,
     );
     expect(container.querySelectorAll('svg linearGradient').length).toBeGreaterThanOrEqual(1);
     expect(screen.getAllByText('Spell').length).toBeGreaterThanOrEqual(1);

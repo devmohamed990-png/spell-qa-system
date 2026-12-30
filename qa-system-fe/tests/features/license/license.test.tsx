@@ -24,7 +24,7 @@ vi.mock('@/data/hooks', () => ({
   }),
 }));
 
-const base: LicenseStatus = { installationId: 'QA-ABCD-EFGH-JKLM-NPQR', licensed: true, failure: null, licensee: 'ADWIA Pharmaceuticals', issued: '2026-01-01', expires: '2027-12-31', daysLeft: 300 };
+const base: LicenseStatus = { installationId: 'QA-ABCD-EFGH-JKLM-NPQR', source: 'file', licensed: true, failure: null, licensee: 'ADWIA Pharmaceuticals', issued: '2026-01-01', expires: '2027-12-31', daysLeft: 300 };
 const admin: AppUser = { id: 'a', username: 'admin', name: 'Admin', title: '', platformAdmin: true, active: true, memberships: [] };
 const manager: AppUser = { ...admin, id: 'm', platformAdmin: false, memberships: [{ companyId: 'adwia', role: 'QA_MANAGER' }] };
 

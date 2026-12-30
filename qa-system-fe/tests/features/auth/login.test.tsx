@@ -1,5 +1,6 @@
 // @vitest-environment jsdom
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { MemoryRouter, Route, Routes, useLocation } from 'react-router-dom';
 import { beforeEach, describe, expect, it } from 'vitest';
 import '@/i18n';
@@ -27,6 +28,7 @@ const failWith = (e: unknown) => {
 };
 function renderLogin(value: Partial<AuthValue> = {}, at = '/login') {
   return render(
+    <QueryClientProvider client={new QueryClient({ defaultOptions: { queries: { retry: false } } })}>
     <AuthContext.Provider value={{ user: null, signIn, signOut: () => undefined, loading: false, ...value }}>
       <MemoryRouter initialEntries={[at]}>
         <Routes>
@@ -35,7 +37,8 @@ function renderLogin(value: Partial<AuthValue> = {}, at = '/login') {
           <Route path="*" element={<Where />} />
         </Routes>
       </MemoryRouter>
-    </AuthContext.Provider>,
+    </AuthContext.Provider>
+    </QueryClientProvider>,
   );
 }
 async function submit(name = 'nadia', pw = 'wrong-pass') {

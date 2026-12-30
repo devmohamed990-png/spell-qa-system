@@ -8,6 +8,7 @@ import { IconButton } from '@/components/ui/Button';
 import { cn } from '@/components/ui/cn';
 import { SpellLogo, SpellMark } from '@/components/brand/SpellLogo';
 import { accountPasswordPath, useAuth } from './auth';
+import { DemoBadge, isDemoUser } from './demo';
 import { useBreadcrumbItems } from './layout';
 import { ThemeMenu } from './ThemeMenu';
 
@@ -44,6 +45,7 @@ export function TopBar({ companyId, rootLabel, rootTo, collapsed, onToggleCollap
       <Link to={rootTo} aria-label={t('brand.full')} className="flex shrink-0 items-center gap-2 rounded-lg lg:hidden">
         <SpellMark size={28} />
         <span className="hidden min-[380px]:inline"><SpellLogo size="sm" hideMark short className="text-fg" /></span>
+        <DemoBadge />
       </Link>
       <span aria-hidden className="flex-1 sm:hidden" />
       <nav aria-label={t('shell.breadcrumbs')} className="hidden min-w-0 flex-1 sm:block">
@@ -114,12 +116,14 @@ export function TopBar({ companyId, rootLabel, rootTo, collapsed, onToggleCollap
               </p>
             </div>
             <div className="my-1 h-px bg-line" />
+            {!isDemoUser(user) && (
             <MenuItem>
               <button type="button" onClick={() => nav(accountPasswordPath(user, companyId || undefined))} className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-fg data-[focus]:bg-sunken">
                 <KeyRound className="size-4 text-fg-subtle" aria-hidden />
                 {t('auth.changePassword')}
               </button>
             </MenuItem>
+            )}
             <MenuItem>
               <button type="button" onClick={() => void signOut()} className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-fg data-[focus]:bg-sunken">
                 <LogOut className="size-4 text-fg-subtle" aria-hidden />

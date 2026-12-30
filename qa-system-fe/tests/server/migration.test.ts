@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
-import { api, call, login, startStore, ADMIN_PASSWORD, type TestServer } from './helpers';
+import { api, call, login, patchSeedCredentials, startStore, ADMIN_PASSWORD, type TestServer } from './helpers';
 
 const dirs: string[] = [];
 const servers: TestServer[] = [];
@@ -15,6 +15,7 @@ function oldDataDir(): string {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'qa-mig-'));
   dirs.push(dir);
   fs.cpSync(path.resolve('data/seed'), path.join(dir, 'seed'), { recursive: true });
+  patchSeedCredentials(path.join(dir, 'seed'));
   // The previous format: no username, no active, the admin was "Sara Platform"
   const seed = JSON.parse(fs.readFileSync(path.join(dir, 'seed', 'platform.json'), 'utf8'));
   const old = {

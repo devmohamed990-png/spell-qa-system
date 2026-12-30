@@ -98,7 +98,8 @@
     "WRONG_PASSWORD": "The current password is not correct.",
     "USERNAME_TAKEN": "This username is already in use.",
     "LAST_ADMIN": "There must be at least one active platform administrator.",
-    "LAST_MANAGER": "A company needs at least one QA Manager."
+    "LAST_MANAGER": "A company needs at least one QA Manager.",
+    "DEMO_ACCOUNT": "The demo account's password cannot be changed."
   },
   "nav": {
     "groups": {
@@ -229,5 +230,10 @@
   },
   "license": {
     "licensedTo": "Licensed to {{name}}"
+  },
+  "demo": {
+    "badge": "Demo",
+    "chip": "Demo",
+    "locked": "The demo account cannot be changed."
   }
 }

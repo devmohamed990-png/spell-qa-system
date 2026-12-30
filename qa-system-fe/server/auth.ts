@@ -14,6 +14,8 @@ import { HttpError, readBody, type Result } from './http.ts';
  * Request bodies are never logged.
  */
 export const SESSION_COOKIE = 'qa_session';
+export const DEMO_USERNAME = 'demo';
+export const DEMO_COMPANY = 'nova-labs';
 export const IDLE_MS = 8 * 60 * 60 * 1000;
 export const REMEMBER_MS = 30 * 24 * 60 * 60 * 1000;
 const SEEN_WRITE_MS = 60_000;
@@ -68,6 +70,10 @@ export interface AuthDeps {
   exists: (p: string) => Promise<boolean>;
   /** The store's single write queue. Never call lock() from inside a lock() job. */
   lock: <T>(job: () => Promise<T>) => Promise<T>;
+  /** D-34 demo mode: the account `demo` is created from `password` on every start and cannot be changed. */
+  demo?: { password?: string };
+  /** D-34: when set, the bootstrap admin's password is taken from here on every start (never logged). */
+  adminPassword?: string;
 }
 
 const scrypt = (pw: string, salt: Buffer) =>
@@ -134,6 +140,8 @@ export function createAuth(deps: AuthDeps) {
   const sessionsFile = path.join(deps.dataDir, 'sessions.json');
   /** Keyed by sha256(session id): the raw id exists only in the browser cookie. */
   const sessions = new Map<string, Session>();
+  const isDemoUser = (u: { username: string }) => !!deps.demo && u.username === DEMO_USERNAME;
+  const demoRefused = () => new HttpError(403, 'DEMO_ACCOUNT', 'The demo account cannot be changed');
   const hashSid = (sid: string) => crypto.createHash('sha256').update(sid).digest('hex');
 
   /** Remembered sessions survive a restart (D-24b); browser-session sign-ins stay in memory only. */
@@ -230,6 +238,40 @@ export function createAuth(deps: AuthDeps) {
     }
   }
 
+  /** Demo user and env-supplied admin password (D-34); run on every start, after migrate(). */
+  async function ensureOperatorAccounts(): Promise<void> {
+    if (!(await exists(platformFile))) return;
+    const setCred = async (userId: string, password: string) => {
+      const cur = (await readCreds()).items.find((i) => i.userId === userId);
+      if (cur && !cur.mustChangePassword && (await verifyPassword(password, cur))) return;
+      const hashed = await hashPassword(password);
+      await updateCreds((doc) => {
+        const item: CredentialItem = { userId, ...hashed, mustChangePassword: false, passwordChangedAt: new Date().toISOString(), failedAttempts: 0, lockedUntil: null };
+        const i = doc.items.findIndex((x) => x.userId === userId);
+        if (i >= 0) doc.items[i] = item;
+        else doc.items.push(item);
+      });
+    };
+    if (deps.adminPassword) {
+      const admin = (await readPlatform()).users.find((u) => u.username === 'admin' && u.platformAdmin);
+      if (admin) await setCred(admin.id, deps.adminPassword);
+    }
+    if (deps.demo?.password) {
+      const id = await lock(async () => {
+        const platform = await readPlatform();
+        const user = platform.users.find((u) => u.username === DEMO_USERNAME);
+        const memberships = platform.companies.some((c) => c.id === DEMO_COMPANY) ? [{ companyId: DEMO_COMPANY, role: 'QA_MANAGER' as Role }] : [];
+        const next: AppUser = { id: user?.id ?? 'u-demo', username: DEMO_USERNAME, name: 'Demo User', title: 'QA Manager (demo)', platformAdmin: false, active: true, memberships };
+        if (!user) platform.users.push(next);
+        else if (JSON.stringify(user) !== JSON.stringify(next)) Object.assign(user, next);
+        else return next.id;
+        await writePlatform(platform);
+        return next.id;
+      });
+      await setCred(id, deps.demo.password);
+    }
+  }
+
   /* ------------------------------------------------------------ sessions */
   function cookieSid(req: IncomingMessage): string | null {
     const raw = req.headers.cookie;
@@ -240,7 +282,7 @@ export function createAuth(deps: AuthDeps) {
     }
     return null;
   }
-  const isHttps = (req: IncomingMessage) => (req.socket as { encrypted?: boolean }).encrypted === true || req.headers['x-forwarded-proto'] === 'https';
+  const isHttps = (req: IncomingMessage) => (req.socket as { encrypted?: boolean }).encrypted === true || String(req.headers['x-forwarded-proto'] ?? '').split(',')[0]!.trim() === 'https';
   const cookieHeader = (req: IncomingMessage, value: string, maxAge?: number) =>
     `${SESSION_COOKIE}=${value}; HttpOnly; SameSite=Strict; Path=/${maxAge === undefined ? '' : `; Max-Age=${maxAge}`}${isHttps(req) ? '; Secure' : ''}`;
 
@@ -268,7 +310,8 @@ export function createAuth(deps: AuthDeps) {
     } catch {
       /* invalid origin */
     }
-    if (host !== req.headers.host) throw new HttpError(403, 'FORBIDDEN', 'Cross-origin request refused');
+    const expected = String(req.headers['x-forwarded-host'] ?? req.headers.host ?? '').split(',')[0]!.trim();
+    if (host !== expected) throw new HttpError(403, 'FORBIDDEN', 'Cross-origin request refused');
   }
 
   /** Valid session (idle timeout applied) or 401. Unless `allowPending`, a user who must change the password gets 403. */
@@ -328,7 +371,9 @@ export function createAuth(deps: AuthDeps) {
       throw bad('Users cannot be added or removed here; use the user administration');
     }
     for (const u of incoming.users) {
-      if (u.username !== cur.get(u.id)!.username) throw bad('Usernames cannot be changed here');
+      const before = cur.get(u.id)!;
+      if (u.username !== before.username) throw bad('Usernames cannot be changed here');
+      if (isDemoUser(before) && (u.platformAdmin !== before.platformAdmin || JSON.stringify(u.memberships) !== JSON.stringify(before.memberships))) throw demoRefused();
     }
     const users = incoming.users.map((u) => ({ ...u, active: cur.get(u.id)!.active }));
     assertAdminRemains(users);
@@ -391,6 +436,7 @@ export function createAuth(deps: AuthDeps) {
 
   async function changePassword(req: IncomingMessage, sess: SessionInfo): Promise<Result> {
     const body = parse(changeBody, await readBody(req, MAX_AUTH_BODY));
+    if (isDemoUser(sess.user)) throw demoRefused();
     const item = (await readCreds()).items.find((i) => i.userId === sess.user.id);
     if (!item || !(await verifyPassword(body.currentPassword, item))) throw new HttpError(400, 'WRONG_PASSWORD', 'The current password is wrong');
     weak(body.newPassword, sess.user.username);
@@ -484,6 +530,7 @@ export function createAuth(deps: AuthDeps) {
   async function updateUser(req: IncomingMessage, id: string): Promise<Result> {
     const body = parse(updateBody, await readBody(req, MAX_AUTH_BODY));
     const view = await editUser(id, (user, platform) => {
+      if (isDemoUser(user)) throw demoRefused();
       Object.assign(user, body);
       assertAdminRemains(platform.users);
       return user;
@@ -499,6 +546,7 @@ export function createAuth(deps: AuthDeps) {
     const managed = isManagerOf(caller);
     if (!caller.platformAdmin && managed.length === 0) throw new HttpError(403, 'FORBIDDEN', 'Not allowed');
     const user = await editUser(id, (target, platform) => {
+      if (isDemoUser(target)) throw demoRefused();
       validMemberships(platform, memberships);
       let next = memberships;
       if (!caller.platformAdmin) {
@@ -529,6 +577,7 @@ export function createAuth(deps: AuthDeps) {
     const platform = await readPlatform();
     const user = platform.users.find((u) => u.id === id);
     if (!user) throw new HttpError(404, 'NOT_FOUND', 'User not found');
+    if (isDemoUser(user)) throw demoRefused();
     weak(password, user.username);
     const hashed = await hashPassword(password);
     await updateCreds((doc) => {
@@ -588,7 +637,7 @@ export function createAuth(deps: AuthDeps) {
     throw new HttpError(404, 'NOT_FOUND', 'Unknown API route');
   }
 
-  return { migrate, loadSessions, route, requireSession, checkOrigin, checkDataAccess, sanitizePlatformPut, assertAdminRemains };
+  return { migrate, ensureOperatorAccounts, loadSessions, demoInfo: () => (!deps.demo ? { demo: false } : deps.demo.password ? { demo: true, username: DEMO_USERNAME, password: deps.demo.password } : { demo: true }), route, requireSession, checkOrigin, checkDataAccess, sanitizePlatformPut, assertAdminRemains };
 }
 
 export type Auth = ReturnType<typeof createAuth>;

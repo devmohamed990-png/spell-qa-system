@@ -8,7 +8,8 @@ import { createStore } from '../../server/json-file-store';
 
 export interface TestServer { url: string; dir: string; close: () => Promise<void>; restart: () => Promise<TestServer> }
 
-export const ADMIN_PASSWORD = 'Aa@11223344';
+/** Throwaway password of the test `admin`: the seed hash of the real bootstrap password is replaced in every temp seed copy. */
+export const ADMIN_PASSWORD = 'Test-Only-Pass-1!';
 export const TEMP_PASSWORD = 'Temp@Pass1234';
 export const FINAL_PASSWORD = 'Final@Pass5678';
 
@@ -30,16 +31,38 @@ export function issueRaw(payload: unknown, opts: { sigLength?: number } = {}): s
   return `${body.toString('base64url')}.${sig.toString('base64url')}`;
 }
 
-export interface StartOptions { /** default true: the temp installation is pre-activated with a key signed by the test pair */ licensed?: boolean }
+export interface StartOptions extends Partial<Pick<import('../../server/json-file-store').StoreOptions, 'seedDir' | 'seedCompanies' | 'demo' | 'demoPassword' | 'adminPassword' | 'installationId' | 'licenseKey'>> { /** default true: the temp installation is pre-activated with a key signed by the test pair */ licensed?: boolean }
+
+/** Replaces the admin credential of a (temp) seed folder with the hash of ADMIN_PASSWORD. */
+export function patchSeedCredentials(seedDir: string): void {
+  const file = path.join(seedDir, 'credentials.json');
+  const doc = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const salt = crypto.randomBytes(16);
+  doc.items[0].salt = salt.toString('hex');
+  doc.items[0].passwordHash = crypto.scryptSync(ADMIN_PASSWORD, salt, 64, { N: 16384, r: 8, p: 1 }).toString('hex');
+  fs.writeFileSync(file, JSON.stringify(doc, null, 2));
+}
+
+/** A temp copy of data/seed that the test admin can sign in with. */
+export function makeSeedDir(): string {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'qa-seed-'));
+  fs.cpSync(path.resolve('data/seed'), dir, { recursive: true });
+  patchSeedCredentials(dir);
+  return dir;
+}
 
 export async function startStore(dir?: string, opts: StartOptions = {}): Promise<TestServer> {
   const dataDir = dir ?? fs.mkdtempSync(path.join(os.tmpdir(), 'qa-store-'));
-  if (!dir) fs.cpSync(path.resolve('data/seed'), path.join(dataDir, 'seed'), { recursive: true });
+  if (!dir && !opts.seedDir) {
+    fs.cpSync(path.resolve('data/seed'), path.join(dataDir, 'seed'), { recursive: true });
+    patchSeedCredentials(path.join(dataDir, 'seed'));
+  }
   const licenseFile = path.join(dataDir, 'license.json');
   if (opts.licensed !== false && !fs.existsSync(licenseFile)) {
     fs.writeFileSync(licenseFile, JSON.stringify({ installationId: TEST_INSTALLATION, key: issueKey({ d: TEST_INSTALLATION }), activatedAt: '2026-01-01T00:00:00.000Z', activatedBy: 'test' }));
   }
-  const store = createStore({ dataDir, licensePublicKey: TEST_PUBLIC_KEY });
+  const { licensed: _licensed, ...storeOpts } = opts;
+  const store = createStore({ dataDir, licensePublicKey: TEST_PUBLIC_KEY, ...storeOpts });
   const server = http.createServer((req, res) => store.handle(req, res, () => { res.statusCode = 404; res.end(); }));
   await new Promise<void>((r) => server.listen(0, '127.0.0.1', r));
   const url = `http://127.0.0.1:${(server.address() as AddressInfo).port}`;

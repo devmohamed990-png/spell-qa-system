@@ -11,6 +11,7 @@ import { HttpError, readBody, type Result } from './http.ts';
  */
 /** Raw 32-byte Ed25519 public key (base64). Compiled in on purpose; tests inject their own through the plugin options. */
 export const PUBLIC_KEY_B64 = 'm0F2kjWEY0fUYhtW8yDUCkWTiGRXkHBn0R1YTAzH+rQ=';
+export const INSTALLATION_RE = /^QA-[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{4}(-[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{4}){3}$/;
 export const INSTALLATION_PREFIX = 'QA-';
 const ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 
@@ -19,6 +20,8 @@ export interface LicenseInfo { installationId: string; licensee: string; issued:
 export interface LicenseVerdict { info: LicenseInfo | null; failure: LicenseFailure | null }
 export interface LicenseStatus {
   installationId: string;
+  /** 'env' while the key comes from QA_LICENSE_KEY, 'file' for a key stored in data/license.json. */
+  source: 'env' | 'file';
   licensed: boolean;
   failure: 'MISSING' | LicenseFailure | null;
   licensee: string | null;
@@ -98,6 +101,9 @@ export function newInstallationId(): string {
 export interface LicenseDeps {
   dataDir: string;
   publicKeyB64?: string;
+  /** D-35: environment overrides (QA_INSTALLATION_ID, QA_LICENSE_KEY). */
+  installationId?: string;
+  licenseKey?: string;
   readJson: <T = any>(file: string) => Promise<T>;
   writeAtomic: (file: string, data: unknown) => Promise<void>;
   exists: (p: string) => Promise<boolean>;
@@ -107,12 +113,24 @@ export interface LicenseDeps {
 export function createLicense(deps: LicenseDeps) {
   const file = path.join(deps.dataDir, 'license.json');
   const publicKey = publicKeyFromB64(deps.publicKeyB64 ?? PUBLIC_KEY_B64);
+  if (deps.installationId && !INSTALLATION_RE.test(deps.installationId)) throw new Error('QA_INSTALLATION_ID must look like QA-XXXX-XXXX-XXXX-XXXX');
   let state: LicenseFile | null = null;
+  let source: 'env' | 'file' = 'file';
   let cache: { key: string | null; day: string; verdict: LicenseVerdict } | null = null;
 
   /** Creates data/license.json with a new installation ID on first start. */
   async function init(): Promise<void> {
     if (state) return;
+    await load();
+    // Environment wins over the file (hosts without a persistent disk); a UI activation replaces it until the next restart.
+    if (deps.installationId) state = { ...state!, installationId: deps.installationId };
+    if (deps.licenseKey) {
+      state = { ...state!, key: deps.licenseKey.replace(/\s+/g, '') };
+      source = 'env';
+    }
+  }
+
+  async function load(): Promise<void> {
     if (await deps.exists(file)) {
       const f = await deps.readJson<Partial<LicenseFile>>(file);
       if (typeof f.installationId === 'string' && f.installationId) {
@@ -120,7 +138,7 @@ export function createLicense(deps: LicenseDeps) {
         return;
       }
     }
-    state = { installationId: newInstallationId(), key: null, activatedAt: null, activatedBy: null };
+    state = { installationId: deps.installationId ?? newInstallationId(), key: null, activatedAt: null, activatedBy: null };
     await deps.writeAtomic(file, state);
   }
 
@@ -136,11 +154,12 @@ export function createLicense(deps: LicenseDeps) {
 
   function status(): LicenseStatus {
     const s = state!;
-    if (!s.key) return { installationId: s.installationId, licensed: false, failure: 'MISSING', licensee: null, issued: null, expires: null, daysLeft: null };
+    if (!s.key) return { installationId: s.installationId, source, licensed: false, failure: 'MISSING', licensee: null, issued: null, expires: null, daysLeft: null };
     const v = verdict();
     const exp = v.info?.expires ? dayNumber(v.info.expires) : null;
     return {
       installationId: s.installationId,
+      source,
       licensed: v.failure === null,
       failure: v.failure,
       licensee: v.info?.licensee ?? null,
@@ -173,6 +192,7 @@ export function createLicense(deps: LicenseDeps) {
         throw new HttpError(422, code, 'License key rejected');
       }
       await deps.lock(async () => {
+        source = 'file';
         state = { ...state!, key, activatedAt: new Date().toISOString(), activatedBy: by };
         await deps.writeAtomic(file, state);
       });

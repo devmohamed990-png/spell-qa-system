@@ -60,3 +60,6 @@ export const licenseRepo = {
   get: () => authRequest<LicenseStatus>('GET', '/api/license'),
   activate: (key: string) => authRequest<LicenseStatus>('POST', '/api/license/activate', { key }),
 };
+
+export interface DemoInfo { demo: boolean; username?: string; password?: string }
+export const demoRepo = { get: () => authRequest<DemoInfo>('GET', '/api/demo') };

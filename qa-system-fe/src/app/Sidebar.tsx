@@ -9,6 +9,7 @@ import { useLicense, usePlatform } from '@/data/hooks';
 import { cn } from '@/components/ui/cn';
 import { CompanyMark } from '@/components/ui/CompanyMark';
 import { useAuth } from './auth';
+import { DemoBadge } from './demo';
 import { NAV_GROUPS, PLATFORM_NAV, hrefOf, type NavGroup } from './nav';
 
 export interface SidebarProps {
@@ -104,6 +105,7 @@ export function Sidebar(props: SidebarProps) {
           className="flex min-w-0 items-center rounded-lg px-1.5 py-1 transition-colors hover:bg-nav-hover focus-visible:outline-brand"
         >
           {collapsed ? <SpellMark size={32} /> : <SpellLogo size="sm" onNav />}
+          {!collapsed && <DemoBadge className="ms-2" />}
         </Link>
       </div>
       <div className={cn('p-3', collapsed && 'px-2')}>

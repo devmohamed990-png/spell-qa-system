@@ -1,9 +1,10 @@
 import { useState, type FormEvent } from 'react';
 import { Navigate, useNavigate, useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { KeyRound, LogOut, ShieldAlert } from 'lucide-react';
+import { Info, KeyRound, LogOut, ShieldAlert } from 'lucide-react';
 import { useChangePassword } from '@/data/hooks';
 import { checkPassword } from '@/domain/password';
+import { isDemoUser } from '@/app/demo';
 import { accountPasswordPath, AuthLoading, safeNext, useAuth } from '@/app/auth';
 import { PageContainer, useBreadcrumbs } from '@/app/layout';
 import { Button, Card, Field, PageHeader, useErrorMessage, useToast } from '@/components/ui';
@@ -121,7 +122,14 @@ export function ChangePasswordPage() {
     <PageContainer narrow>
       <PageHeader title={t('change.voluntaryTitle')} description={t('change.voluntaryBody')} />
       <Card>
-        <ChangePasswordForm username={user.username} next={safeNext(params.get('next'))} required={false} />
+        {isDemoUser(user) ? (
+          <p role="status" data-testid="demo-no-change" className="flex items-start gap-2.5 text-sm text-fg-muted">
+            <Info className="mt-0.5 size-4 shrink-0" aria-hidden />
+            {t('change.demoLocked')}
+          </p>
+        ) : (
+          <ChangePasswordForm username={user.username} next={safeNext(params.get('next'))} required={false} />
+        )}
       </Card>
     </PageContainer>
   );

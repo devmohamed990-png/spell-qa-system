@@ -5,6 +5,7 @@ import { useCreateUser, useSetUserPassword, useUpdateMemberships, useUpdateUser 
 import { checkPassword, generatePassword, USERNAME_RE } from '@/domain/password';
 import type { AdminUser, CompanySummary } from '@/domain/schemas';
 import { Button, Checkbox, ConfirmDialog, Dialog, Field, Input, useErrorMessage, useToast } from '@/components/ui';
+import { isDemoUser } from '@/app/demo';
 import { PasswordField } from '@/features/auth/PasswordField';
 import { PasswordPolicy } from '@/features/auth/PasswordPolicy';
 import { MembershipsEditor } from './MembershipsEditor';
@@ -177,7 +178,7 @@ export function EditUserDialog({ user, onClose }: { user: AdminUser; onClose: ()
           <Field label={t('accounts.new_.name')} required><Input value={name} onChange={(e) => setName(e.target.value)} autoComplete="off" /></Field>
           <Field label={t('accounts.new_.jobTitle')}><Input value={jobTitle} onChange={(e) => setJobTitle(e.target.value)} autoComplete="off" /></Field>
           <Checkbox checked={platformAdmin} onChange={(e) => setPlatformAdmin(e.target.checked)} label={t('accounts.new_.platformAdmin')} description={t('accounts.new_.platformAdminHint')} />
-          <Checkbox checked={active} onChange={(e) => setActive(e.target.checked)} label={t('accounts.edit.active')} description={t('accounts.edit.activeHint')} />
+          <Checkbox checked={active} disabled={isDemoUser(user)} onChange={(e) => setActive(e.target.checked)} label={t('accounts.edit.active')} description={isDemoUser(user) ? tc('demo.locked') : t('accounts.edit.activeHint')} />
         </div>
       </Dialog>
       <ConfirmDialog
