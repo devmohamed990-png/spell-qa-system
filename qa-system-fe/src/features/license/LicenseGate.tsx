@@ -1,3 +1,4 @@
+import { Copyright } from '@/components/brand/Copyright';
 import type { ReactNode } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -76,7 +77,7 @@ export function ActivationPage({ status }: { status: LicenseStatus }) {
             ))}
           </ul>
         </div>
-        <p className="text-xs text-[#9db0d8]">{tc('auth.footer')}</p>
+        <Copyright className="!text-[#9db0d8]" />
       </section>
 
       <main className="flex min-w-0 flex-col bg-bg px-5 py-8 sm:px-10">
@@ -95,6 +96,7 @@ export function ActivationPage({ status }: { status: LicenseStatus }) {
             <InstallationId id={status.installationId} />
             <LicenseKeyForm submitLabel={t('activate')} onActivated={() => nav('/login', { replace: true })} />
           </div>
+          <Copyright className="mt-8 text-center lg:hidden" />
         </div>
       </main>
     </div>

@@ -1,3 +1,4 @@
+import { Copyright } from '@/components/brand/Copyright';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { ArrowRight, Building, LogOut } from 'lucide-react';
@@ -74,6 +75,7 @@ export function CompanyPickerPage() {
             </Link>
           </div>
         )}
+        <Copyright className="mt-10 text-center" />
       </main>
     </div>
   );

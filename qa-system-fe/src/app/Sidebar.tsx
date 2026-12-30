@@ -1,3 +1,4 @@
+import { Copyright } from '@/components/brand/Copyright';
 import { Fragment } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -153,6 +154,7 @@ export function Sidebar(props: SidebarProps) {
         <div className="border-t border-nav-line p-3">
           <p className="px-1 text-[11px] text-nav-muted">{t('app.mvpShort')}</p>
           {license.data?.licensee && <p className="truncate px-1 text-[11px] text-nav-muted" title={license.data.licensee}>{t('license.licensedTo', { name: license.data.licensee })}</p>}
+          <Copyright nav className="mt-0.5 px-1 !text-[11px]" />
         </div>
       )}
     </div>

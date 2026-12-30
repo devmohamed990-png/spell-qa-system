@@ -1,6 +1,8 @@
 {
   "name": "qa-system-fe",
   "private": true,
+  "license": "UNLICENSED",
+  "author": "Spell Software",
   "version": "0.1.0",
   "type": "module",
   "engines": { "node": ">=22" },

@@ -1,3 +1,4 @@
+import { Copyright } from '@/components/brand/Copyright';
 import { useState, type FormEvent } from 'react';
 import { Navigate, useNavigate, useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -106,6 +107,7 @@ export function ChangePasswordRoute() {
         <Card>
           <ChangePasswordForm username={user.username} next={next} required />
         </Card>
+        <Copyright className="mt-8 text-center" />
       </main>
     </div>
   );

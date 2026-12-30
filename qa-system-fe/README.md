@@ -75,3 +75,5 @@ Platform admin: **Platform > Companies > New** (wizard: details, branding, templ
 
 ## Layout
 `src/domain` pure rules and zod schemas, `src/data` repositories and TanStack Query hooks, `server` file store plugin, `src/features/*` screens, `src/components` design system, `tests` Vitest.
+
+© 2026 Spell Software. All rights reserved. See `../LICENSE`.

@@ -1,3 +1,4 @@
+import { Copyright } from '@/components/brand/Copyright';
 import { useEffect, useState, type FormEvent } from 'react';
 import { Navigate, useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -134,7 +135,7 @@ export function LoginPage() {
             ))}
           </ul>
         </div>
-        <p className="text-xs text-[#9db0d8]">{tc('auth.footer')}</p>
+        <Copyright className="!text-[#9db0d8]" />
       </section>
 
       <main className="flex min-w-0 flex-col bg-bg px-5 py-8 sm:px-10">
@@ -188,6 +189,7 @@ export function LoginPage() {
               {tc('auth.mvpBody')}
             </p>
           </div>
+          <Copyright className="mt-6 text-center lg:hidden" />
         </div>
       </main>
     </div>

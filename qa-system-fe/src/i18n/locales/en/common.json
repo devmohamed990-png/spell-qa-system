@@ -181,7 +181,6 @@
     "f3Body": "Average performance and bands per supplier, material and period.",
     "mvpTitle": "MVP notice",
     "mvpBody": "This is a demonstration version. It is not a validated GxP record system and must not be used as the official quality record.",
-    "footer": "Spell QA MVP. Not a validated GxP system.",
     "changePassword": "Change password",
     "signedInAs": "Signed in as",
     "username": "Username",
@@ -228,7 +227,8 @@
   "brand": {
     "product": "QA System",
     "productShort": "QA",
-    "full": "Spell QA System"
+    "full": "Spell QA System",
+    "copyright": "© {{year}} Spell Software. All rights reserved."
   },
   "license": {
     "licensedTo": "Licensed to {{name}}"
