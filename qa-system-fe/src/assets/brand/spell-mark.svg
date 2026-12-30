@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="147 147 730 730" width="730" height="730" role="img" aria-labelledby="spell-mark-title">
+  <title id="spell-mark-title">Spell</title>
+  <defs>
+    <linearGradient id="spell-bg" x1="170" y1="160" x2="860" y2="870" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1E44D6"/>
+      <stop offset="0.5" stop-color="#1680D6"/>
+      <stop offset="1" stop-color="#0AB8D2"/>
+    </linearGradient>
+  </defs>
+  <rect x="147" y="147" width="730" height="730" rx="186" fill="url(#spell-bg)"/>
+  <path d="M632 391C592 358 548 343 512 343C442 343 385 377 385 436C385 497 452 516 512 529C590 546 635 572 635 631C635 691 580 721 512 721C450 721 405 700 373 669"
+        fill="none" stroke="#FFFFFF" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="698" cy="341" r="46" fill="#E6F1FC"/>
+</svg>

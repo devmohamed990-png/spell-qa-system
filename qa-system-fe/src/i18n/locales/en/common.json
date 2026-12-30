@@ -1,0 +1,233 @@
+{
+  "app": {
+    "name": "Spell QA",
+    "tagline": "Supplier Quality Intelligence",
+    "mvpShort": "MVP, not a validated GxP system"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "search": "Search",
+    "clear": "Clear",
+    "print": "Print",
+    "export": "Export",
+    "import": "Import",
+    "retry": "Try again",
+    "add": "Add",
+    "apply": "Apply",
+    "reset": "Reset",
+    "upload": "Upload",
+    "remove": "Remove",
+    "download": "Download",
+    "view": "View",
+    "toggleOptions": "Show options"
+  },
+  "status": {
+    "loading": "Loading",
+    "saving": "Saving",
+    "noResults": "No results found"
+  },
+  "table": {
+    "pagination": "Pagination",
+    "range": "{{from}}-{{to}} of {{total}}",
+    "pageOf": "Page {{page}} of {{pages}}",
+    "density": "Row density",
+    "comfortable": "Comfortable",
+    "compact": "Compact",
+    "emptyTitle": "Nothing to show",
+    "emptyBody": "No rows match the current view.",
+    "rowsPerPage": "Rows per page"
+  },
+  "filters": {
+    "all": "All",
+    "clear": "Clear filters",
+    "results_one": "{{count}} result",
+    "results_other": "{{count}} results",
+    "pick": {
+      "all": "All",
+      "search": "Search...",
+      "noResults": "No results found",
+      "selected": "{{n}} selected",
+      "count": "{{n}} results",
+      "clearValue": "Clear",
+      "done": "Done",
+      "selectAll": "Select all",
+      "selectAllResults": "Select all results",
+      "select": "Select"
+    }
+  },
+  "states": {
+    "emptyTitle": "Nothing here yet",
+    "emptyBody": "There is nothing to show in this view.",
+    "errorTitle": "Something went wrong",
+    "errorBody": "The data could not be loaded. Please try again.",
+    "forbiddenTitle": "You do not have access",
+    "forbiddenBody": "Your role does not allow this page. Ask a QA Manager if you need access.",
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "The page you are looking for does not exist or was moved.",
+    "goHome": "Go to start"
+  },
+  "errors": {
+    "STALE_REVISION_TITLE": "Someone else saved first",
+    "STALE_REVISION": "This record was changed by another user after you opened it. The latest version has been reloaded; review it and apply your changes again.",
+    "reload": "Reload latest",
+    "VALIDATION_FAILED": "Some values are not valid. Check the highlighted fields.",
+    "NOT_FOUND": "The requested record was not found.",
+    "COMPANY_EXISTS": "A company with this id already exists.",
+    "CORRUPT_FILE": "A data file is damaged and could not be read.",
+    "INVALID_RESPONSE": "The server returned data in an unexpected format.",
+    "NETWORK": "The server could not be reached. Check that the app is running.",
+    "INTERNAL": "An unexpected error occurred.",
+    "UNKNOWN": "An unknown error occurred.",
+    "UNAUTHENTICATED": "Your session has ended. Please sign in again.",
+    "FORBIDDEN": "You do not have permission to do this.",
+    "PASSWORD_CHANGE_REQUIRED": "You must change your password before continuing.",
+    "INVALID_CREDENTIALS": "The username or password is not correct.",
+    "ACCOUNT_LOCKED": "The account is locked after too many failed attempts.",
+    "ACCOUNT_DISABLED": "This account has been disabled.",
+    "WEAK_PASSWORD": "The password does not meet the password policy.",
+    "SAME_PASSWORD": "The new password must be different from the current one.",
+    "WRONG_PASSWORD": "The current password is not correct.",
+    "USERNAME_TAKEN": "This username is already in use.",
+    "LAST_ADMIN": "There must be at least one active platform administrator.",
+    "LAST_MANAGER": "A company needs at least one QA Manager."
+  },
+  "nav": {
+    "groups": {
+      "overview": "Overview",
+      "quality": "Quality",
+      "masterData": "Master data",
+      "reports": "Reports",
+      "administration": "Administration",
+      "platform": "Platform"
+    },
+    "dashboard": "Dashboard",
+    "consignments": "Consignments",
+    "materials": "Materials",
+    "evaluations": "Supplier evaluations",
+    "suppliers": "Suppliers",
+    "reports": "Reports",
+    "import": "Import",
+    "settings": "Settings",
+    "companies": "Companies",
+    "platform": "Platform",
+    "users": "Users",
+    "license": "License"
+  },
+  "shell": {
+    "switchCompany": "Switch company",
+    "companies": "Companies",
+    "allCompanies": "All companies",
+    "platformAdmin": "Platform administration",
+    "platform": "Platform",
+    "primaryNav": "Main navigation",
+    "breadcrumbs": "Breadcrumbs",
+    "openMenu": "Open menu",
+    "collapseSidebar": "Collapse sidebar",
+    "expandSidebar": "Expand sidebar",
+    "userMenu": "User menu",
+    "skipToContent": "Skip to content",
+    "userMenuUsername": "@{{username}}"
+  },
+  "palette": {
+    "label": "Command palette",
+    "placeholder": "Go to a page or run a command...",
+    "placeholderShort": "Search...",
+    "navigate": "Go to",
+    "actions": "Actions"
+  },
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "switchToDark": "Switch to dark theme",
+    "switchToLight": "Switch to light theme",
+    "midnight": "Midnight",
+    "graphite": "Graphite",
+    "ocean": "Ocean"
+  },
+  "language": {
+    "switchToAr": "Switch to Arabic (العربية)",
+    "switchToEn": "Switch to English"
+  },
+  "roles": {
+    "PLATFORM_ADMIN": "Platform admin",
+    "QA_MANAGER": "QA Manager",
+    "QA_OFFICER": "QA Officer",
+    "VIEWER": "Viewer"
+  },
+  "auth": {
+    "signOut": "Sign out",
+    "allCompanies": "All companies",
+    "heroTitle": "Supplier Quality Intelligence",
+    "heroBody": "One workspace for every raw-material consignment and supplier performance evaluation, scored consistently from your own template.",
+    "f1Title": "Evaluate every consignment",
+    "f1Body": "Score batches against your company criteria and record the QC decision.",
+    "f2Title": "Controlled forms, printed",
+    "f2Body": "Consignment and supplier sheets reproduce your own form codes on A4.",
+    "f3Title": "See supplier trends",
+    "f3Body": "Average performance and bands per supplier, material and period.",
+    "mvpTitle": "MVP notice",
+    "mvpBody": "This is a demonstration version. It is not a validated GxP record system and must not be used as the official quality record.",
+    "footer": "Spell QA MVP. Not a validated GxP system.",
+    "changePassword": "Change password",
+    "signedInAs": "Signed in as",
+    "username": "Username",
+    "disabledBadge": "Disabled",
+    "heroAccent": "Intelligence",
+    "remember": "Remember me",
+    "rememberHint": "Stay signed in for 30 days on this device"
+  },
+  "picker": {
+    "title": "Welcome, {{name}}",
+    "body": "Choose the company workspace you want to open.",
+    "inactive": "Inactive",
+    "noneTitle": "No company access",
+    "noneBody": "Your user is not a member of any company yet. Ask a platform administrator.",
+    "managePlatform": "Manage companies"
+  },
+  "comingSoon": {
+    "title": "Coming soon",
+    "body": "{{area}} is being built and will appear here shortly."
+  },
+  "print": {
+    "print": "Print",
+    "back": "Back",
+    "preparedBy": "Prepared by",
+    "reviewedBy": "Reviewed by",
+    "formCode": "Form code",
+    "issueNo": "Issue no.",
+    "issueDate": "Issue date",
+    "page": "Page"
+  },
+  "form": {
+    "required": "Required",
+    "chooseColor": "Choose colour",
+    "hex": "Hex colour",
+    "contrastOk": "Contrast with white: {{ratio}}:1 (passes AA)",
+    "contrastLow": "Contrast {{ratio}}:1 is below 4.5:1. The default teal will be used instead.",
+    "logo": "Logo",
+    "logoHint": "PNG, JPG, SVG or WebP, up to 512 KB.",
+    "logoTooBig": "The image is larger than 512 KB.",
+    "logoType": "Use a PNG, JPG, SVG or WebP image.",
+    "chooseFile": "Choose image",
+    "removeLogo": "Remove logo"
+  },
+  "brand": {
+    "product": "QA System",
+    "productShort": "QA",
+    "full": "Spell QA System"
+  },
+  "license": {
+    "licensedTo": "Licensed to {{name}}"
+  }
+}

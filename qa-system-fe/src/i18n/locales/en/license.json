@@ -1,0 +1,61 @@
+{
+  "title": "Activate Spell QA System",
+  "help": "Send this installation ID to Spell Software to receive your license key, then paste the key below.",
+  "installationId": "Installation ID",
+  "copy": "Copy",
+  "copied": "Installation ID copied",
+  "copyFailed": "Could not copy. Select the text and copy it manually.",
+  "key": "License key",
+  "keyPlaceholder": "Paste the license key you received",
+  "activate": "Activate",
+  "activated": "License activated",
+  "checking": "Checking the license",
+  "failure": {
+    "EXPIRED": "The license expired on {{date}}. Enter a renewed key to continue.",
+    "OTHER_INSTALLATION": "The stored key was issued for a different installation. Enter a key issued for the installation ID shown here.",
+    "INVALID": "The stored key is not valid. Enter a valid key."
+  },
+  "errors": {
+    "LICENSE_INVALID": "This license key is not valid. Check that you copied the whole key.",
+    "LICENSE_OTHER_INSTALLATION": "This key was issued for a different installation. Request a key for the installation ID shown here.",
+    "LICENSE_EXPIRED": "This license key has expired. Request a renewed key.",
+    "FORBIDDEN": "Only a platform administrator can replace an active license.",
+    "NETWORK": "The server could not be reached. Try again.",
+    "OTHER": "The license could not be activated. Try again."
+  },
+  "page": {
+    "title": "License",
+    "subtitle": "The license of this installation. It covers every company workspace."
+  },
+  "card": {
+    "title": "License status",
+    "subtitle": "Issued by Spell Software for this installation.",
+    "licensee": "Licensee",
+    "issued": "Issued",
+    "expires": "Expires",
+    "perpetual": "Perpetual",
+    "daysLeft": "Days left",
+    "noExpiry": "No expiry",
+    "replace": "Replace license"
+  },
+  "badge": {
+    "active": "Active",
+    "soon": "Expires soon",
+    "expired": "Expired",
+    "invalid": "Invalid"
+  },
+  "replace": {
+    "title": "Replace license",
+    "body": "Enter the renewed license key for this installation.",
+    "hint": "The new key replaces the current one immediately.",
+    "submit": "Replace license"
+  },
+  "banner": {
+    "title": "The license expires in {{count}} days",
+    "today": "The license expires today",
+    "tomorrow": "The license expires tomorrow",
+    "body": "Valid until {{date}}. Enter a renewed key before then.",
+    "open": "Open License",
+    "dismiss": "Dismiss"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "revision": 1,
+  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "items": [
+    {
+      "id": "sup-nv-01",
+      "erpCode": "NV-1001",
+      "name": "Helio Chemicals GmbH",
+      "street": "Industriestr. 4",
+      "city": "Hamburg",
+      "country": "Germany",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-nv-02",
+      "erpCode": "NV-1002",
+      "name": "Orchid Fine Ingredients",
+      "street": "12 Harbour Rd",
+      "city": "Mumbai",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-nv-03",
+      "erpCode": "NV-1003",
+      "name": "Lumina Excipients SA",
+      "street": "Av. Central 88",
+      "city": "Barcelona",
+      "country": "Spain",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-nv-04",
+      "erpCode": "NV-1004",
+      "name": "Pacific Bio Supplies",
+      "street": "88 Nanjing Rd",
+      "city": "Shanghai",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-nv-05",
+      "erpCode": "NV-1005",
+      "name": "Delta Packaging Co.",
+      "street": "Plot 7 Free Zone",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-nv-06",
+      "erpCode": "NV-1006",
+      "name": "Cedar Pharma Trading",
+      "street": "Rue du Port 5",
+      "city": "Beirut",
+      "country": "Lebanon",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-nv-07",
+      "erpCode": "NV-1007",
+      "name": "Borealis Solvents AB",
+      "street": "Kemivagen 2",
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-nv-08",
+      "erpCode": "NV-1008",
+      "name": "Sahara Minerals Ltd",
+      "street": "14 Industrial Zone",
+      "city": "Cairo",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    }
+  ]
+}

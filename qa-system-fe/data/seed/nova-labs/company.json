@@ -1,0 +1,291 @@
+{
+  "revision": 1,
+  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "company": {
+    "id": "nova-labs",
+    "name": "Nova Labs (demo)",
+    "shortName": "Nova Labs",
+    "department": "Quality Assurance",
+    "logoDataUrl": null,
+    "primaryColor": "#5B3FD0",
+    "qcNoPattern": "NL-{n}/{yy}",
+    "materialTypes": [
+      {
+        "prefix": "10",
+        "type": "API"
+      },
+      {
+        "prefix": "20",
+        "type": "EXCIPIENT"
+      }
+    ],
+    "forms": {
+      "consignment": {
+        "title": "Incoming Material Scorecard",
+        "code": "NL-QA-021",
+        "issueNo": "3",
+        "issueDate": "2026-06-01"
+      },
+      "performance": {
+        "title": "Supplier Rating Sheet",
+        "code": "NL-QA-022",
+        "issueNo": "3",
+        "issueDate": "2026-06-01"
+      }
+    },
+    "expiryWarningDays": 90,
+    "templates": [
+      {
+        "version": 1,
+        "name": "Nova Labs supplier scorecard",
+        "criteria": [
+          {
+            "key": "quality",
+            "label": {
+              "en": "Quality",
+              "ar": "الجودة"
+            },
+            "weight": 40,
+            "options": [
+              {
+                "key": "EXCELLENT",
+                "label": {
+                  "en": "Excellent",
+                  "ar": "ممتاز"
+                },
+                "points": 40
+              },
+              {
+                "key": "ACCEPTABLE",
+                "label": {
+                  "en": "Acceptable",
+                  "ar": "مقبول"
+                },
+                "points": 25
+              },
+              {
+                "key": "POOR",
+                "label": {
+                  "en": "Poor",
+                  "ar": "ضعيف"
+                },
+                "points": 0
+              }
+            ]
+          },
+          {
+            "key": "delivery",
+            "label": {
+              "en": "Delivery",
+              "ar": "التسليم"
+            },
+            "weight": 20,
+            "options": [
+              {
+                "key": "EARLY_ON_TIME",
+                "label": {
+                  "en": "On time or early",
+                  "ar": "في الموعد أو مبكر"
+                },
+                "points": 20
+              },
+              {
+                "key": "LATE",
+                "label": {
+                  "en": "Late",
+                  "ar": "متأخر"
+                },
+                "points": 10
+              },
+              {
+                "key": "VERY_LATE",
+                "label": {
+                  "en": "Very late",
+                  "ar": "متأخر جدا"
+                },
+                "points": 0
+              }
+            ]
+          },
+          {
+            "key": "documentation",
+            "label": {
+              "en": "Documentation",
+              "ar": "المستندات"
+            },
+            "weight": 15,
+            "options": [
+              {
+                "key": "COMPLETE",
+                "label": {
+                  "en": "Complete",
+                  "ar": "مكتمل"
+                },
+                "points": 15
+              },
+              {
+                "key": "MINOR_GAPS",
+                "label": {
+                  "en": "Minor gaps",
+                  "ar": "نواقص بسيطة"
+                },
+                "points": 8
+              },
+              {
+                "key": "MISSING",
+                "label": {
+                  "en": "Missing",
+                  "ar": "مفقود"
+                },
+                "points": 0
+              }
+            ]
+          },
+          {
+            "key": "packaging",
+            "label": {
+              "en": "Packaging",
+              "ar": "التغليف"
+            },
+            "weight": 15,
+            "options": [
+              {
+                "key": "INTACT",
+                "label": {
+                  "en": "Intact",
+                  "ar": "سليم"
+                },
+                "points": 15
+              },
+              {
+                "key": "DAMAGED",
+                "label": {
+                  "en": "Damaged",
+                  "ar": "تالف"
+                },
+                "points": 0
+              }
+            ]
+          },
+          {
+            "key": "service",
+            "label": {
+              "en": "Service",
+              "ar": "الخدمة"
+            },
+            "weight": 10,
+            "options": [
+              {
+                "key": "RESPONSIVE",
+                "label": {
+                  "en": "Responsive",
+                  "ar": "متجاوب"
+                },
+                "points": 10
+              },
+              {
+                "key": "SLOW",
+                "label": {
+                  "en": "Slow",
+                  "ar": "بطيء"
+                },
+                "points": 4
+              },
+              {
+                "key": "NONE",
+                "label": {
+                  "en": "No response",
+                  "ar": "لا استجابة"
+                },
+                "points": 0
+              }
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "key": "APPROVED",
+            "label": {
+              "en": "Approved",
+              "ar": "معتمد"
+            },
+            "tone": "success",
+            "linkedCriterion": "quality",
+            "linkedOption": "EXCELLENT"
+          },
+          {
+            "key": "CONDITIONAL",
+            "label": {
+              "en": "Conditional release",
+              "ar": "إفراج مشروط"
+            },
+            "tone": "warning",
+            "linkedCriterion": "quality",
+            "linkedOption": "ACCEPTABLE"
+          },
+          {
+            "key": "REJECTED",
+            "label": {
+              "en": "Rejected",
+              "ar": "مرفوض"
+            },
+            "tone": "danger",
+            "linkedCriterion": "quality",
+            "linkedOption": "POOR"
+          },
+          {
+            "key": "QUARANTINE",
+            "label": {
+              "en": "Quarantine",
+              "ar": "حجر"
+            },
+            "tone": "neutral",
+            "linkedCriterion": null,
+            "linkedOption": null
+          }
+        ],
+        "bands": [
+          {
+            "key": "PREFERRED",
+            "label": {
+              "en": "Preferred supplier",
+              "ar": "مورد مفضل"
+            },
+            "minPercent": 90,
+            "tone": "success"
+          },
+          {
+            "key": "APPROVED",
+            "label": {
+              "en": "Approved supplier",
+              "ar": "مورد معتمد"
+            },
+            "minPercent": 75,
+            "tone": "success"
+          },
+          {
+            "key": "WATCH",
+            "label": {
+              "en": "Watch list",
+              "ar": "قائمة المراقبة"
+            },
+            "minPercent": 50,
+            "tone": "warning"
+          },
+          {
+            "key": "BLOCKED",
+            "label": {
+              "en": "Blocked",
+              "ar": "محظور"
+            },
+            "minPercent": 0,
+            "tone": "danger"
+          }
+        ]
+      }
+    ],
+    "activeTemplateVersion": 1,
+    "active": true,
+    "createdAt": "2026-12-30T00:00:00.000Z"
+  }
+}

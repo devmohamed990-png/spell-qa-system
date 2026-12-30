@@ -1,0 +1,3656 @@
+{
+  "revision": 1,
+  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "items": [
+    {
+      "id": "sup-2000265",
+      "erpCode": "2000265",
+      "name": "A.W.A. FZE",
+      "street": "Sharjah International Airport - Sai",
+      "city": "SHARJAH",
+      "country": "United Arab Emirates",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000075",
+      "erpCode": "2000075",
+      "name": "AARTI INDUSTRIES",
+      "street": "71 Udyog kshetra",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000387",
+      "erpCode": "2000387",
+      "name": "AARTI PHARMALABS LIMITED.",
+      "street": "2ND FLOOR, 204, UDYOG KSHETRA, MULU",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000177",
+      "erpCode": "2000177",
+      "name": "ACG ASSOCIATED CAPSULES",
+      "street": "131 Kandivli (West)",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000283",
+      "erpCode": "2000283",
+      "name": "ACG PAM PHARMA TECHNOLOGIES PVT LTD",
+      "street": "127 Kandivali Industrial Estate, Ka",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000261",
+      "erpCode": "2000261",
+      "name": "ADCHEM INTERNATIONAL FZCO",
+      "street": "Unit #B3SR07, Jebel Ali Free Zone -",
+      "city": "DUBAI",
+      "country": "United Arab Emirates",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000174",
+      "erpCode": "2000174",
+      "name": "AEON PROCARE PVT",
+      "street": "454 SHACHAU HIGHWAY",
+      "city": "BHUJ",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000340",
+      "erpCode": "2000340",
+      "name": "AH Biopharm Co.",
+      "street": "Lockhart road",
+      "city": "HONGKONG",
+      "country": "Hong Kong (China)",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000158",
+      "erpCode": "2000158",
+      "name": "AL WAJER PHARMACEUTICALS INDUS",
+      "street": "SOHAR INDUSTRIAL ESTATE",
+      "city": "SOHAR",
+      "country": "Oman",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000126",
+      "erpCode": "2000126",
+      "name": "ALIVIRA ANIMAL HEALTH",
+      "street": "301 Dosti Pinnacle",
+      "city": "THANE",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000160",
+      "erpCode": "2000160",
+      "name": "ALKALOIDS OF AUSTRALIA",
+      "street": "122 Arthur St.",
+      "city": "NORTH SYDNEY",
+      "country": "Australia",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000228",
+      "erpCode": "2000228",
+      "name": "ALTEQO  RENEWABLE CHEMISTRY",
+      "street": "NL-9930 AC DELFZIJL Oosterhorn",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000109",
+      "erpCode": "2000109",
+      "name": "AMI LIFESCIENCES PVT",
+      "street": "Nitco Biz Park,3rd Floor, Road No.1",
+      "city": "MAHARASHTA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000218",
+      "erpCode": "2000218",
+      "name": "Amicogen Biopharm Co. LTD",
+      "street": "Shixian",
+      "city": "SHANDONG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000053",
+      "erpCode": "2000053",
+      "name": "AMOLI ORGANICS PVT.LTD",
+      "street": "407 dalmal house jamnial bajaj road",
+      "city": "VADODARA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000390",
+      "erpCode": "2000390",
+      "name": "Anhui BBCA Pharmaceutical Co.,Ltd.",
+      "street": "No.16 Dalian Road, Baohe Industrial",
+      "city": "ANHUI",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000189",
+      "erpCode": "2000189",
+      "name": "Anhui Eapearl Chemical Co",
+      "street": "13 Beidou Star City, Tongling City",
+      "city": "ANHUI",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000168",
+      "erpCode": "2000168",
+      "name": "ANHUI SUNHERE PHARMA EXCIPIENT",
+      "street": "Economic & Technological Developing",
+      "city": "ANHUI",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000216",
+      "erpCode": "2000216",
+      "name": "Ankit Pulps & Boards Pvt. Ltd",
+      "street": "Liushi Street",
+      "city": "DONGYANG CITY",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000188",
+      "erpCode": "2000188",
+      "name": "Anmol Chemical",
+      "street": "TALOJA MIDC",
+      "city": "RAIGAD",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000262",
+      "erpCode": "2000262",
+      "name": "ANUH  Pharma",
+      "street": "Dr annie Besant road",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000202",
+      "erpCode": "2000202",
+      "name": "ANUH PHARMA LTD",
+      "street": "Dr. Annie Besant",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000091",
+      "erpCode": "2000091",
+      "name": "APEX HEALTHCARE LIMITED",
+      "street": "Gidc estate, ankleshwar",
+      "city": "GUJARAT",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000321",
+      "erpCode": "2000321",
+      "name": "Arshad Chem International",
+      "street": "TTTTTT",
+      "city": "Pakistan",
+      "country": "Pakistan",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000227",
+      "erpCode": "2000227",
+      "name": "ASHLAND INDUSTRIES EUROPE GMBH",
+      "street": "Rheinweg",
+      "city": "SCHAFFHAUSEN",
+      "country": "Switzerland",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000424",
+      "erpCode": "2000424",
+      "name": "Astron",
+      "street": "Greece",
+      "city": "GREECE",
+      "country": "Greece",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000155",
+      "erpCode": "2000155",
+      "name": "AURORE LIFE SCIENCE PVT LTD",
+      "street": "Jubilee Heights, ShilparamamHitech",
+      "city": "TELANGA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000113",
+      "erpCode": "2000113",
+      "name": "AVIK PHARMACEUTICAL",
+      "street": "Arvind Chamber, Gauri Studio Compou",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000092",
+      "erpCode": "2000092",
+      "name": "BACHEM  AG",
+      "street": "Hauptstrasse, Bubendorf 144",
+      "city": "BUBENDORF",
+      "country": "Switzerland",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000118",
+      "erpCode": "2000118",
+      "name": "BAL PHARMA LIMITED",
+      "street": "lakshmi narayan complex",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000184",
+      "erpCode": "2000184",
+      "name": "BASIS LABORATORIES PRIVATE",
+      "street": "904 Jangampally Village, Bhiknoor M",
+      "city": "TELANGA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000141",
+      "erpCode": "2000141",
+      "name": "BDR PHARMA",
+      "street": "Sharda Chambers",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000487",
+      "erpCode": "2000487",
+      "name": "Beckman Coulter",
+      "street": "22,rue Juste-olivier case postale 1",
+      "city": "SWITZERLAND",
+      "country": "SWITZERLAND",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000163",
+      "erpCode": "2000163",
+      "name": "BENEO PALATINIT",
+      "street": "Maximilianstrasse 10",
+      "city": "MANNHEIM",
+      "country": "Germany",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000154",
+      "erpCode": "2000154",
+      "name": "BHAGAT AROMATICS LIMITED",
+      "street": "NOIDA",
+      "city": "NOIDA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000159",
+      "erpCode": "2000159",
+      "name": "Biochemical & Synthetic Produc",
+      "street": "VENKATESHWARA\nCORPORATION INDUSTRI",
+      "city": "TELANGA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000234",
+      "erpCode": "2000234",
+      "name": "BIOFER S.P.A",
+      "street": "Via Barbieri Ermanno 3",
+      "city": "MEDOLLA",
+      "country": "Italy",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000279",
+      "erpCode": "2000279",
+      "name": "Biological Internation Centre",
+      "street": "To be updated",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000243",
+      "erpCode": "2000243",
+      "name": "Biomed ingredients PVT – LTD",
+      "street": "VERNA INDUSTRIAL ESTATE",
+      "city": "GOA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000241",
+      "erpCode": "2000241",
+      "name": "BRITISH PHARMACOPOEIA",
+      "street": "Norwich",
+      "city": "WORLDWIDE BOOK",
+      "country": "United Kingdom (UK)",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000058",
+      "erpCode": "2000058",
+      "name": "CAMEO HEALTHCARE (INDIA)",
+      "street": "Ganpat bhuvan",
+      "city": "CHENDANI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000231",
+      "erpCode": "2000231",
+      "name": "CAPSUGEL",
+      "street": "Suhong Middle Road, Suzhou Industri",
+      "city": "JIANGSU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000103",
+      "erpCode": "2000103",
+      "name": "CENTAUR PHARMACEUTICALS PVT. LTD.",
+      "street": "Plot No. 75, 76, 76/1 & 74, Chikhlo",
+      "city": "AMBERNATH",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000055",
+      "erpCode": "2000055",
+      "name": "CENTURY PHARMACEUTICALS LTD",
+      "street": "406 WORLD TRADE CENTRE, \nSAYAJIGUN",
+      "city": "VADODARA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000117",
+      "erpCode": "2000117",
+      "name": "CHANGZHOU QH PHARMACEUTICAL",
+      "street": "801 middle changwu road",
+      "city": "JIANGSU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000314",
+      "erpCode": "2000314",
+      "name": "Chemical Crunch Private Limited",
+      "street": "POSTOM SAGAR 3RD ROAD",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000148",
+      "erpCode": "2000148",
+      "name": "Chieron Active Ingredients",
+      "street": "Chandra padiya village, Vinjamur M",
+      "city": "NELLORE DISTRICT",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000430",
+      "erpCode": "2000430",
+      "name": "Chinko Trading Company L.L.C-FZ",
+      "street": "Business Center 1, M Floor, The Mey",
+      "city": "DUBAI",
+      "country": "United Arab Emirates",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000402",
+      "erpCode": "2000402",
+      "name": "CMP Marchesini Group",
+      "street": "via G. Galilei n° 15 36030 Costa 15",
+      "city": "VICENZA",
+      "country": "Italy",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000068",
+      "erpCode": "2000068",
+      "name": "Cohance Lifescience Limited",
+      "street": "amar house, raj bhavan road, somaji",
+      "city": "HYDERABAD",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000224",
+      "erpCode": "2000224",
+      "name": "COLORCON",
+      "street": "Flagship House, Victory Way",
+      "city": "DARTFORD, KENT",
+      "country": "United Kingdom",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000247",
+      "erpCode": "2000247",
+      "name": "COUNCIL OF EUROPE EDQM",
+      "street": "Strasbourg",
+      "city": "STRASBOURG",
+      "country": "France",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000213",
+      "erpCode": "2000213",
+      "name": "CREDO LIFE SCIENCES PRIVATE",
+      "street": "Aditya trade center ameerpet",
+      "city": "TELANGA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000193",
+      "erpCode": "2000193",
+      "name": "CSPC Shengxue Glucose",
+      "street": "Zhongshan East Road, High-tech Indu",
+      "city": "SHIJIAZHUANG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000123",
+      "erpCode": "2000123",
+      "name": "CTX LIFE SCIENCES PVT LTD",
+      "street": "sachin magdalla road",
+      "city": "GUJARAT",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000450",
+      "erpCode": "2000450",
+      "name": "CYMIT",
+      "street": "C/Pamplona 96-104, Local 15, 08018,",
+      "city": "BARCELONA",
+      "country": "Spain",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000128",
+      "erpCode": "2000128",
+      "name": "D.H.ORGANICS",
+      "street": "89  TARAPUR MIDC,BOISAR",
+      "city": "MAHARASHTA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000470",
+      "erpCode": "2000470",
+      "name": "Datapharm Limited",
+      "street": "Cassini Court Randalls Way",
+      "city": "LEATHERHEAD",
+      "country": "United Kingdom",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000372",
+      "erpCode": "2000372",
+      "name": "DEEPAK FERTILISERS AND PETROCHEMICA",
+      "street": "Plot k1, MIDC Industrial Area, 4781",
+      "city": "MALAYSIA",
+      "country": "Malaysia",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000260",
+      "erpCode": "2000260",
+      "name": "DR REDDY.S LABORATORIES",
+      "street": "Srikakulam",
+      "city": "ANDHRA PRADESH",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000318",
+      "erpCode": "2000318",
+      "name": "Dr Reddy's Laboratories Limited",
+      "street": "Banjara Hills",
+      "city": "Banjara Hills",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000221",
+      "erpCode": "2000221",
+      "name": "DR. PAUL LOHMAN",
+      "street": "Emmerthal",
+      "city": "EMMERTHAL",
+      "country": "Germany",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000226",
+      "erpCode": "2000226",
+      "name": "DSM NUTRITIONAL PRODUCTS EUROE",
+      "street": "Postfach",
+      "city": "BASEL",
+      "country": "Switzerland",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000336",
+      "erpCode": "2000336",
+      "name": "Duchem India",
+      "street": "Sarabhai Compound",
+      "city": "VADODARA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000214",
+      "erpCode": "2000214",
+      "name": "ECHEMI GLOBAL .,LIMITED",
+      "street": "GRANDION PLAZA, 932 CHEUNG SHA WAN",
+      "city": "HONGKONG",
+      "country": "Hong Kong (China)",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000100",
+      "erpCode": "2000100",
+      "name": "EMBIO",
+      "street": "Saentinel, central avenue road",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000237",
+      "erpCode": "2000237",
+      "name": "EMIGA",
+      "street": "zi avon 13120",
+      "city": "GARDANNE",
+      "country": "France",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000070",
+      "erpCode": "2000070",
+      "name": "ENALTEC  LABS PRIVATE LTD",
+      "street": "11 belapur navi",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000119",
+      "erpCode": "2000119",
+      "name": "ESKAY FINE CHEMICALS",
+      "street": "Shivsagar Estate, Dr. Annie Besant",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000230",
+      "erpCode": "2000230",
+      "name": "EVERLIGHT CHEMICAL IND",
+      "street": "Chung Ting building No. 77, Section",
+      "city": "TAIPEI",
+      "country": "Taiwan",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000396",
+      "erpCode": "2000396",
+      "name": "Extedo",
+      "street": "office 01B, level 5, gate precinct",
+      "city": "GERMANY",
+      "country": "GERMANY",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000451",
+      "erpCode": "2000451",
+      "name": "FalconFenix",
+      "street": "New York",
+      "city": "New York",
+      "country": "United States",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000085",
+      "erpCode": "2000085",
+      "name": "FARMASINO PHARMACEUT",
+      "street": "14 Alfy Street , Thawra Bldg",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000360",
+      "erpCode": "2000360",
+      "name": "FETTE Compacting",
+      "street": "Grabauer Str.24 - D-21493 Schwarzen",
+      "city": "GRABAUER",
+      "country": "GERMANY",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000268",
+      "erpCode": "2000268",
+      "name": "FIPHARM CO.LIMITED",
+      "street": "GUOMAO ROAD",
+      "city": "HAIKOU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000233",
+      "erpCode": "2000233",
+      "name": "FLAMMA S.P.A",
+      "street": "5  El Edfowy St., Roxy, Heliopolis",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000152",
+      "erpCode": "2000152",
+      "name": "FLEMING LABORATORIES LIMITED",
+      "street": "131` Green Park Avenue,\nBehind Hot",
+      "city": "HYDERABAD",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000384",
+      "erpCode": "2000384",
+      "name": "Fordtek Limited",
+      "street": "RM H 10/F New Hennessy Tower 263, H",
+      "city": "HONGKONG",
+      "country": "Hong Kong (China)",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000172",
+      "erpCode": "2000172",
+      "name": "FUJIAN FUKANG PHARMA",
+      "street": "6  Gaogang Avenue, Jiangyin Industr",
+      "city": "FUJIAN",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000171",
+      "erpCode": "2000171",
+      "name": "G AMPHANY LABORATORIES",
+      "street": "Sambava Chambers",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000491",
+      "erpCode": "2000491",
+      "name": "Gansons Private Limited",
+      "street": "157/158A , AKBAR CAMP  ROAD",
+      "city": ", SANDOZ BAUG , KOLSHET",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000161",
+      "erpCode": "2000161",
+      "name": "GEMINI EXPORTS",
+      "street": "A-704  Marathon futurex",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000331",
+      "erpCode": "2000331",
+      "name": "Gemini Exports",
+      "street": "MAFATLAL MILL COMPOUND",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000281",
+      "erpCode": "2000281",
+      "name": "Genuine Pharma Mohsin Mohammed",
+      "street": "Egypt",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000454",
+      "erpCode": "2000454",
+      "name": "German Technology",
+      "street": "Fischerried 4, 82362 Weilheim",
+      "city": "GERMANY",
+      "country": "GERMANY",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000187",
+      "erpCode": "2000187",
+      "name": "GLACONCHEMIE GMBH",
+      "street": "Industriegebiet Süd\nBeunaer Str.",
+      "city": "MERSEBURG",
+      "country": "Germany",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000135",
+      "erpCode": "2000135",
+      "name": "GLOBAL CALCIUM PVT",
+      "street": "19 &19B  SIPCOT INDUSTRIAL COMPLEX",
+      "city": "TAMIL NADU",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000378",
+      "erpCode": "2000378",
+      "name": "Globaux Impex Pvt Ltd",
+      "street": "FF/34, Earth Icon,New VIP Road, Nea",
+      "city": "GUJARAT",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000197",
+      "erpCode": "2000197",
+      "name": "GONANE PHARMA",
+      "street": "Sarkhej-sanand road",
+      "city": "GUJARAT",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000082",
+      "erpCode": "2000082",
+      "name": "GRINDEKS",
+      "street": "Krustpils 53",
+      "city": "RIGA",
+      "country": "Latvia",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000178",
+      "erpCode": "2000178",
+      "name": "GUANGZHOU LINBEN IMP",
+      "street": "53  HUALE ROAD,\nYUEXIU DISTRICT",
+      "city": "GUANGZHOU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000490",
+      "erpCode": "2000490",
+      "name": "Gulf Health Council",
+      "street": "YANHAI INDUSTRIAL ZONE LINHAI",
+      "city": "ZHEJIANG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000488",
+      "erpCode": "2000488",
+      "name": "HANGZHOU ESIGMA INTERNATIONAL",
+      "street": "Hangzhou",
+      "city": "CHINA",
+      "country": "CHINA",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000371",
+      "erpCode": "2000371",
+      "name": "HANGZHOU LONGSHINE BIO-TECH CO. LTD",
+      "street": "5-405 MATRIX INT'L CTR,NO. 515 YUHA",
+      "city": "HANGZHOU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000204",
+      "erpCode": "2000204",
+      "name": "Hangzhou starshine pharmaceuti",
+      "street": "WENSAN ROAD, HANGZHOU",
+      "city": "ZHEJIANG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000323",
+      "erpCode": "2000323",
+      "name": "Hangzhou Rivard Biopharma",
+      "street": "Shenhua Road",
+      "city": "HANGZHOU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000064",
+      "erpCode": "2000064",
+      "name": "HARMAN FINOCHEM LTD",
+      "street": "CST Road, Kalina,\nSantacruz (East)",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000062",
+      "erpCode": "2000062",
+      "name": "HEBEI SHENGXUE DACHENG",
+      "street": "UpperHills,No.5001,Huanggang Road",
+      "city": "SHENZEN",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000319",
+      "erpCode": "2000319",
+      "name": "Hebei Sinoah (Do not use)",
+      "street": "Tianshan",
+      "city": "SHIJIAZHUANG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000180",
+      "erpCode": "2000180",
+      "name": "HEBEI SINOAHPHARM-TECH",
+      "street": "266 TIANSHAN STREET,HI-TECH PARK",
+      "city": "SHIJIAZHUANG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000099",
+      "erpCode": "2000099",
+      "name": "HEBEI VEYONG ANIMAL PHARMA",
+      "street": "393 east heping road",
+      "city": "SHIJIAZHUANG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000250",
+      "erpCode": "2000250",
+      "name": "HEER PHARMA PVT LTD",
+      "street": "Prabhadevi",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000093",
+      "erpCode": "2000093",
+      "name": "HEMMO PHARMACEUTICALS PRIVATE",
+      "street": "industrial area, Turbha, off thane",
+      "city": "THANE",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000170",
+      "erpCode": "2000170",
+      "name": "HERMES CHEMICAL COMPANY",
+      "street": "EAST MARREDPALLY, SECUNDERABAD",
+      "city": "TELANGA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000110",
+      "erpCode": "2000110",
+      "name": "HETERO DRUGS LIIMITED",
+      "street": "7-2-A2 Hetero corporate industrial",
+      "city": "TELANGA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000129",
+      "erpCode": "2000129",
+      "name": "HETERO LABS LIMITED",
+      "street": "7-2-A2 Hetero corporate industrial",
+      "city": "TELANGA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000263",
+      "erpCode": "2000263",
+      "name": "HEXIA PHRAMACEUTICAL CO",
+      "street": "Zhongshu road",
+      "city": "JIANGSU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000151",
+      "erpCode": "2000151",
+      "name": "HINDUSTAN PHOSPHATES PVT LTD",
+      "street": "515 MILINDAS. MANOR 2 RNT MARG,",
+      "city": "INDORE",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000076",
+      "erpCode": "2000076",
+      "name": "HONG KONG ELEMENT CHEMICAL LTD",
+      "street": "Wayson commercial brdg",
+      "city": "HONGKONG",
+      "country": "Hong Kong (China)",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000134",
+      "erpCode": "2000134",
+      "name": "HONOUR LAB LIMITED",
+      "street": "Erragadda",
+      "city": "TELANGA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000389",
+      "erpCode": "2000389",
+      "name": "Hoong-A Corporation",
+      "street": "65, Seounsandan-ro, 1-gil, Gyeyang-",
+      "city": "SEOUlSANDAN-RO",
+      "country": "South Korea",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000416",
+      "erpCode": "2000416",
+      "name": "HTDS; High Technologies Detection S",
+      "street": "Massy cedex France",
+      "city": "MASSY CEDEX",
+      "country": "France",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000080",
+      "erpCode": "2000080",
+      "name": "HUAZHONG PHARMACEUTICAL CO.LTD",
+      "street": "1403 minsheng road pudong district",
+      "city": "SHANGHAI",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000111",
+      "erpCode": "2000111",
+      "name": "HUBEI GEDIAN HUMANWELL PHARMA",
+      "street": "Gedian development zone",
+      "city": "GUANGZHOU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000078",
+      "erpCode": "2000078",
+      "name": "HUBEI GRANULES-BIOCAUSE PHARMA",
+      "street": "122 YANGWAN ROAD,JINGMEN CITY",
+      "city": "HUBEI",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000107",
+      "erpCode": "2000107",
+      "name": "HUBEI GUANGJI PHARMACEUTICAL C",
+      "street": "Jiangdi Road, Wuxue City",
+      "city": "HUBEI",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000086",
+      "erpCode": "2000086",
+      "name": "HUBEI LONGXIANG PH",
+      "street": "Longping wuli wuxue",
+      "city": "HUBEI",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000317",
+      "erpCode": "2000317",
+      "name": "Hubei Xianlin Chemical Co., Ltd.",
+      "street": "Dujiatai, XiantaoCity,HubeiProvince",
+      "city": "XIANTAO CITY",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000182",
+      "erpCode": "2000182",
+      "name": "HUNAN JIUDIAN HONGYANG",
+      "street": "Shakour St., Hendy mall",
+      "city": "ALEX",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000484",
+      "erpCode": "2000484",
+      "name": "IKA",
+      "street": "Janke & Kunkel Str. 10,",
+      "city": "GERMANY",
+      "country": "GERMANY",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000240",
+      "erpCode": "2000240",
+      "name": "IMCD Middle East",
+      "street": "Cairo festival City",
+      "city": "NEW CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000461",
+      "erpCode": "2000461",
+      "name": "Indenta chemicals (India) PVT. Ltd.",
+      "street": "Mumbai",
+      "city": "INDIA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000185",
+      "erpCode": "2000185",
+      "name": "INDIA PHOSPHATE",
+      "street": "19E/20A ndustrial area, Maxi road",
+      "city": "UJJAIN",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000101",
+      "erpCode": "2000101",
+      "name": "INFOARK INTERNATIONAL CO.,LTD",
+      "street": "807B NEW LAND PLAZA, 58 FUCHENG ROA",
+      "city": "BEIJING",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000277",
+      "erpCode": "2000277",
+      "name": "IOI Oleochemical- Germany",
+      "street": "Herrengraben",
+      "city": "HAMBURG",
+      "country": "Germany",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000120",
+      "erpCode": "2000120",
+      "name": "IPCA LABORATORIES LTD",
+      "street": "48  kandivili industrial estate",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000162",
+      "erpCode": "2000162",
+      "name": "JAI RADHE SALES",
+      "street": "309 HARIKRUPA TOWER, Nr.OLD SHARDA",
+      "city": "AHMEDABAD",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000183",
+      "erpCode": "2000183",
+      "name": "JIANGSU GALAXY IMP & EXP",
+      "street": "188 Sunny world,  Lushan road, Jian",
+      "city": "JIANGSU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000270",
+      "erpCode": "2000270",
+      "name": "JIANGSU GREEN CHEMTECH CO.,LTD",
+      "street": "Bailongjiang East Street",
+      "city": "NANJING",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000203",
+      "erpCode": "2000203",
+      "name": "Jiangsu Hualan new pharmaceuti",
+      "street": "Zhencheng Road, Shengang Town, Jian",
+      "city": "JIANGSU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000087",
+      "erpCode": "2000087",
+      "name": "JIANGSU LINGYUN PHARMA",
+      "street": "4 Bailongdang Industrial Park, Jinc",
+      "city": "JIANGSU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000440",
+      "erpCode": "2000440",
+      "name": "Jiangsu Willing Bio-Tech Co. Ltd.",
+      "street": "No.18, Guoqiao Road, Saltchemical",
+      "city": "JIANGSU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000164",
+      "erpCode": "2000164",
+      "name": "JIANGXI KELEM BIOTECH CO",
+      "street": "TIANHU ROAD, LEPING CITY, JINGDEZHE",
+      "city": "JIANGXI",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000138",
+      "erpCode": "2000138",
+      "name": "JIANGXI TIANXIN PHARMA",
+      "street": "Leanjiang industrial zone,leping",
+      "city": "JIANGXI",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000065",
+      "erpCode": "2000065",
+      "name": "JLP CORPORATION",
+      "street": "seocho-dong, seoch-gu",
+      "city": "SEOUL",
+      "country": "South Korea",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000428",
+      "erpCode": "2000428",
+      "name": "JPN Pharma Pvt Ltd",
+      "street": "Office No. 1 & 8, Arihant Enclave,",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000139",
+      "erpCode": "2000139",
+      "name": "JQC (HUAYIN) PHARMA",
+      "street": "Yuquan Road, Huayin City",
+      "city": "SHAANXI",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000220",
+      "erpCode": "2000220",
+      "name": "JRS PHARMA",
+      "street": "Holzunhle Rosenberg",
+      "city": "ROSENBERG",
+      "country": "Germany",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000386",
+      "erpCode": "2000386",
+      "name": "Kaidaulova Assel",
+      "street": "Al Maty",
+      "city": "ALMATY",
+      "country": "Kazakhstan",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000219",
+      "erpCode": "2000219",
+      "name": "Katyani Exports",
+      "street": "Mangolpuri Industrial Area",
+      "city": "DELHI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000342",
+      "erpCode": "2000342",
+      "name": "Kekule Pharma limited",
+      "street": "Yellareddy Guda",
+      "city": "HYDERABAD",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000223",
+      "erpCode": "2000223",
+      "name": "KERN PHARMA",
+      "street": "Colon 2 c/venus terassa",
+      "city": "SPAIN",
+      "country": "Spain",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000285",
+      "erpCode": "2000285",
+      "name": "KEVISION SYSTEMS",
+      "street": "Vatva Industrial Area, GIDC Road",
+      "city": "AHMEDABAD",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000175",
+      "erpCode": "2000175",
+      "name": "KEYURI PHARMACEUTICAL",
+      "street": "03 GODREJ HILL AREA, KHADAKPADA, KA",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000249",
+      "erpCode": "2000249",
+      "name": "KIN MASTER PRODUTOS",
+      "street": "RUÂ riaxoEl- proRTELÂ,7ao-A - pernó",
+      "city": "PASSO FUnDO",
+      "country": "Brazil",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000194",
+      "erpCode": "2000194",
+      "name": "Kola Pharma Private- India",
+      "street": "Madhavi Nagar, Bhagyna Nagar, Kukat",
+      "city": "TELANGA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000169",
+      "erpCode": "2000169",
+      "name": "KRONOX LAB SCIENCES",
+      "street": "VILL: DABHASA, TAL. PADRA, DIST. VA",
+      "city": "GUJARAT",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000142",
+      "erpCode": "2000142",
+      "name": "KUNSHAN MAX CLEANROOM SYSTEM",
+      "street": "263",
+      "city": "MAADI",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000173",
+      "erpCode": "2000173",
+      "name": "LCM General Trading",
+      "street": "263",
+      "city": "MAADI",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000330",
+      "erpCode": "2000330",
+      "name": "Lewens Labs",
+      "street": "BPC road",
+      "city": "VaDODARA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000083",
+      "erpCode": "2000083",
+      "name": "LIVZON GROUP FUZHOU FUX",
+      "street": "278 Sun plaza,  hudong road",
+      "city": "FUZHOU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000132",
+      "erpCode": "2000132",
+      "name": "LONGYAN TAIMAI PHARMACEUTICAL",
+      "street": "7 south yuqudr miaoqiai",
+      "city": "FUJIAN",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000271",
+      "erpCode": "2000271",
+      "name": "M N GLOBEX PVT LTD",
+      "street": "412-A, CITY CENTRE 570, M.G.ROAD IN",
+      "city": "INDORE",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000147",
+      "erpCode": "2000147",
+      "name": "MAC-CHEM PRODUCTS",
+      "street": "124 Othman Ibn Affan, St, Heliopoli",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000236",
+      "erpCode": "2000236",
+      "name": "MACCO ORGANIQUES",
+      "street": "Zahradni ,79201 brtunal 46c",
+      "city": "ZAHRADNI",
+      "country": "Czech Republic",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000395",
+      "erpCode": "2000395",
+      "name": "Maps laboratoties private limited",
+      "street": "1st-Floor,Dr. Takhtasihji Road, Mor",
+      "city": "MORBI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000425",
+      "erpCode": "2000425",
+      "name": "Maskem Life Sciences For Trading Lt",
+      "street": "New Free Zone - Queen Alia Airport",
+      "city": "AMMAN",
+      "country": "Jordan",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000448",
+      "erpCode": "2000448",
+      "name": "Megafine Pharma (P) Ltd.",
+      "street": "55, Maharshi Karve Road,",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000235",
+      "erpCode": "2000235",
+      "name": "MEGGLE",
+      "street": "Meggtestr",
+      "city": "DEUTSCHLAND",
+      "country": "GERMANY",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000374",
+      "erpCode": "2000374",
+      "name": "Mercer",
+      "street": "office 01B, level 5, gate precinct",
+      "city": "DUBAI",
+      "country": "United Arab Emirates",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000232",
+      "erpCode": "2000232",
+      "name": "MERCK KGaA",
+      "street": "postadresse",
+      "city": "DARMSTADT",
+      "country": "Germany",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000153",
+      "erpCode": "2000153",
+      "name": "METROCHEM API PRIVATEB LTD",
+      "street": "Whitefields, Kondapur",
+      "city": "HYDERABAD",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000311",
+      "erpCode": "2000311",
+      "name": "Microbiologics, Inc.",
+      "street": "383 JP Morgan Chase",
+      "city": "NEW YORK",
+      "country": "United States",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000074",
+      "erpCode": "2000074",
+      "name": "MINGTAI CHEMICAL CO",
+      "street": "shin hsein rd",
+      "city": "TAOYUAN",
+      "country": "Taiwan",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000096",
+      "erpCode": "2000096",
+      "name": "MINSHENG GROUP",
+      "street": "tanggong road",
+      "city": "SHAOXING",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000102",
+      "erpCode": "2000102",
+      "name": "MOREPEN LABORATORIES LIMITED",
+      "street": "antriksh bhawan",
+      "city": "DELHI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000443",
+      "erpCode": "2000443",
+      "name": "MSN chemical CO., Limited .",
+      "street": "827 RUIKAI BUILDING",
+      "city": "JIANGSU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000073",
+      "erpCode": "2000073",
+      "name": "MSN LABORATORIES  LTD",
+      "street": "rudraram village, patancheru manda",
+      "city": "ANDHRA PRADESH",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000200",
+      "erpCode": "2000200",
+      "name": "Murli Krishna- India",
+      "street": "Bhaveshwar Bldg No. 3, Bhaveshwar",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000191",
+      "erpCode": "2000191",
+      "name": "NANHAI BEISHA PHARMACEUTICAL",
+      "street": "Lishui Town Nanhai Foshan City",
+      "city": "GUANGDONG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000212",
+      "erpCode": "2000212",
+      "name": "NANTONG CHANYOO PHARMATECH",
+      "street": "Tonghai Si",
+      "city": "NANTONG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000105",
+      "erpCode": "2000105",
+      "name": "NANTONG JINGHUA PHARMACEUTICAL",
+      "street": "xingtai road",
+      "city": "GANGZHA ECONOMIC DEVELOPM",
+      "country": "CHINA",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000225",
+      "erpCode": "2000225",
+      "name": "NAPP TECHNOLOGIES",
+      "street": "401  haokensack avenue",
+      "city": "NEW JERSEY",
+      "country": "United States",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000420",
+      "erpCode": "2000420",
+      "name": "National Drug Authority UGANDA",
+      "street": "P.O Box 23096 plot 93 Buganda Road",
+      "city": "KAMPALA",
+      "country": "Uganda",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000370",
+      "erpCode": "2000370",
+      "name": "NAVEX Global UK Limited",
+      "street": "Queen Caroline Street 4th Floor, H",
+      "city": "LONDON",
+      "country": "United Kingdom",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000146",
+      "erpCode": "2000146",
+      "name": "NECTAR LIFESCIENCES LTD",
+      "street": "16  Al Adib Ali Adham street",
+      "city": "SHERATON HELIOPOLIS",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000166",
+      "erpCode": "2000166",
+      "name": "NEERU MENTHOL PRIVATE",
+      "street": "6 SALEEM MANZIL, CIVIL LINES",
+      "city": "RAMPUR",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000375",
+      "erpCode": "2000375",
+      "name": "NEXATIS LIMITED",
+      "street": "12/F FLAT/RM AZ] 300 LOCKHART ROAD",
+      "city": "WAN CHAI",
+      "country": "Hong Kong (China)",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000114",
+      "erpCode": "2000114",
+      "name": "NGL FINE-CHEM LIMITED",
+      "street": "MIDC Tarapur",
+      "city": "THANE",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000116",
+      "erpCode": "2000116",
+      "name": "NIFTY PHARMA PVT",
+      "street": "203 Satya Sai residency",
+      "city": "HYDERABAD",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000121",
+      "erpCode": "2000121",
+      "name": "NINGXIA KINGVIT PHARMA",
+      "street": "Wangyuan economic zone",
+      "city": "NINGXIA",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000124",
+      "erpCode": "2000124",
+      "name": "NINGXIA TAIRUI PHARMACEUTICAL",
+      "street": "Nuanquan Economic Zone，Helan county",
+      "city": "NINGXIA",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000186",
+      "erpCode": "2000186",
+      "name": "NINGXIA TAIYICIN BIOTECH",
+      "street": "Pacific Road No.1，Nuanquan Economic",
+      "city": "NINGXIA",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000206",
+      "erpCode": "2000206",
+      "name": "Nisso- Japan",
+      "street": "5 El Edfowy St., Roxy, Heliopolis",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000264",
+      "erpCode": "2000264",
+      "name": "NuVvagen Bioscience (P) Ltd",
+      "street": "233, BLUE ROSE INDUSTRIAL ESTATE, W",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000130",
+      "erpCode": "2000130",
+      "name": "OPTIMUS DRUGS PVT LTD",
+      "street": "syno 37/A",
+      "city": "KONDAPUR",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000328",
+      "erpCode": "2000328",
+      "name": "Orchid Pharma ltd.",
+      "street": "Valluvar Kottam High Road",
+      "city": "NUNGAMBAKKAM",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000382",
+      "erpCode": "2000382",
+      "name": "Orex Pharma PVT. LTD",
+      "street": "Pisal House,Nakhwa Compound,Stadium",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000059",
+      "erpCode": "2000059",
+      "name": "ORKILA FR",
+      "street": "elbadya street el merghany",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000229",
+      "erpCode": "2000229",
+      "name": "OSMOPHARMA S.A.",
+      "street": "Via alle fornaci, Berdano",
+      "city": "ROME",
+      "country": "Italy",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000333",
+      "erpCode": "2000333",
+      "name": "Panvo Organic Pvt. Ltd.",
+      "street": "Anna Salai",
+      "city": "CHENNAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000322",
+      "erpCode": "2000322",
+      "name": "Pioneer for trading & agencies",
+      "street": "Mostafa Kamel",
+      "city": "ALEx",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000192",
+      "erpCode": "2000192",
+      "name": "Pioneers International Trading",
+      "street": "argyle street, mongkok, kowloon",
+      "city": "HONGKONG",
+      "country": "Hong Kong (China)",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000081",
+      "erpCode": "2000081",
+      "name": "PIONEERS(P.s.P,S.L)",
+      "street": "JiangSu International Trade Buildin",
+      "city": "NANJING",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000143",
+      "erpCode": "2000143",
+      "name": "PIRAMAL PHARMA",
+      "street": "Kalali Road ,\nVadsar, Vadodara",
+      "city": "GUJARAT",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000176",
+      "erpCode": "2000176",
+      "name": "PRAKASH CHEMICALS",
+      "street": "KRISHNA INDUSTRIAL ESTATE, OPP BIDC",
+      "city": "GUJARAT",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000217",
+      "erpCode": "2000217",
+      "name": "Pranami drugs PVT. LTD",
+      "street": "Ankleshwar",
+      "city": "GUJARAT",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000210",
+      "erpCode": "2000210",
+      "name": "Prathista industries limited",
+      "street": "Road No. 2, Banjara Hills, Hyderaba",
+      "city": "TELANGA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000095",
+      "erpCode": "2000095",
+      "name": "PROCOS S.P.A",
+      "street": "cameri Novara",
+      "city": "ROME",
+      "country": "Italy",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000447",
+      "erpCode": "2000447",
+      "name": "PROGRESS LIFE SCIENCES PVT LTD",
+      "street": "Plot No. 17 & 18, Sector 30-A,",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000205",
+      "erpCode": "2000205",
+      "name": "PT Musim Mas",
+      "street": "YOS SUDARSO KM. 7,8 TANJUNG MULIA",
+      "city": "SUMATERA UTARA",
+      "country": "Indonesia",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000060",
+      "erpCode": "2000060",
+      "name": "PUCHENG  CHIA TAI BIO",
+      "street": "Chia tai road pucheng",
+      "city": "FUJIAN",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000426",
+      "erpCode": "2000426",
+      "name": "PURE CHEM PVT. LTD.",
+      "street": "PLOT NO. 4717 , GIDC ESTATE, Ankles",
+      "city": "GUJARAT",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000115",
+      "erpCode": "2000115",
+      "name": "QILU SYNVA PHARMACEUTICAL",
+      "street": "licheng ave liny",
+      "city": "SHANDONG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000334",
+      "erpCode": "2000334",
+      "name": "Qingdao Hisunny Imp & Exp Co.,ltd",
+      "street": "DONGHAI WEST ROAD",
+      "city": "QINGDAO",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000131",
+      "erpCode": "2000131",
+      "name": "RAKSHIT DRUGSPVT LTD",
+      "street": "16 Al Adib Ali Adham street",
+      "city": "SHERATON HELIOPOLIS",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000054",
+      "erpCode": "2000054",
+      "name": "RAKSHIT PHARMA LTD",
+      "street": "16 Al Adib Ali Adham street",
+      "city": "SHERATON HELIOPOLIS",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000275",
+      "erpCode": "2000275",
+      "name": "REDA FZE Dubai",
+      "street": "Jebel Ali Free Zone",
+      "city": "DUBAI",
+      "country": "United Arab Emirates",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000400",
+      "erpCode": "2000400",
+      "name": "Rensin Chemicals LTD",
+      "street": "Room A, 16F. Shunyu Building, 19 Ba",
+      "city": "NANJING",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000156",
+      "erpCode": "2000156",
+      "name": "RIOCARE INDIA PVT LTD",
+      "street": "MIDC Rabale, Navi Mumbai-400701,Dis",
+      "city": "MAHARASHTA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000071",
+      "erpCode": "2000071",
+      "name": "RPG LIFE SCIENCES LTD",
+      "street": "land, Thane- Belapur road, Navi",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000239",
+      "erpCode": "2000239",
+      "name": "S.I.F.RA   EST",
+      "street": "Via Caboto",
+      "city": "TRIESTE",
+      "country": "Italy",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000238",
+      "erpCode": "2000238",
+      "name": "SAFIC ALCAN NECARBO",
+      "street": "Ramelt Beaulac, Cornich El Nile",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000157",
+      "erpCode": "2000157",
+      "name": "SAMHWA BIOPHARM",
+      "street": "150 HYEOMNYEOK-RO SIHEUNG CITY",
+      "city": "GYEONGGI-DO",
+      "country": "South Korea",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000245",
+      "erpCode": "2000245",
+      "name": "SARJEN SYSTEMS PVT LTD",
+      "street": "55 ST AHMED ABAD",
+      "city": "Ahmedabad",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000181",
+      "erpCode": "2000181",
+      "name": "Saurav Chemicals Limited",
+      "street": "Film City, Noida",
+      "city": "UTTAR PRADESH",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-hando",
+      "erpCode": "hando",
+      "name": "SCI Pharmatech, Inc.",
+      "street": "No.61, Ln.309,haihu N.Rd., Luzhu Di",
+      "city": "TAOYUAN",
+      "country": "Taiwan",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000104",
+      "erpCode": "2000104",
+      "name": "SECOND PHARMA",
+      "street": "Fine chemical zone",
+      "city": "HANGZHONGULF",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000312",
+      "erpCode": "2000312",
+      "name": "Seibu Giken DST AB",
+      "street": "Avestagatan 33",
+      "city": "SWEDEN",
+      "country": "Sweden",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000361",
+      "erpCode": "2000361",
+      "name": "Sejong Pharmatec",
+      "street": "#63, AnNam402 Road, Bupyeong-Gu, In",
+      "city": "INCHEON",
+      "country": "South Korea",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000222",
+      "erpCode": "2000222",
+      "name": "SEQENS GROUP PCAS",
+      "street": "Ahmed Nada St From Aly Abdel Razek",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000209",
+      "erpCode": "2000209",
+      "name": "Shandong Guangda",
+      "street": "14 Alfy Street , Thawra Bldg",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000066",
+      "erpCode": "2000066",
+      "name": "SHANDONG LUKANG PHAR",
+      "street": "West taibailou road",
+      "city": "SHANDONG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000140",
+      "erpCode": "2000140",
+      "name": "SHANDONG PHARMA GLASS",
+      "street": "Buxia road,yiuan county,zbo city",
+      "city": "SHANDONG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000094",
+      "erpCode": "2000094",
+      "name": "SHANGHAI FINE CHEMICALS",
+      "street": "amx mall south lianhua road",
+      "city": "SHANGHAI",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000377",
+      "erpCode": "2000377",
+      "name": "Shanghai Fundom International Tradi",
+      "street": "1502B, NO.620, Zhangyang Rd.",
+      "city": "SHANGHAI",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000339",
+      "erpCode": "2000339",
+      "name": "Shanghai Livood International Co.",
+      "street": "Lansong road",
+      "city": "SHANGHAI",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000269",
+      "erpCode": "2000269",
+      "name": "SHANGHAI VIGOVITA BIOT ECH",
+      "street": "Zuchongzhi",
+      "city": "SHANGHAI",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000385",
+      "erpCode": "2000385",
+      "name": "Shaoxing Hantai Imports & Exports C",
+      "street": "12 FI, B. Block, Wanfeng Plaza, No.",
+      "city": "ZHEJIANG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000106",
+      "erpCode": "2000106",
+      "name": "SHENZHEN HAIBIN PHARMACEUTICAL",
+      "street": "shayan road ,yantia",
+      "city": "SHENZHEN",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000067",
+      "erpCode": "2000067",
+      "name": "SHENZHEN SALUBRIS PHARMA",
+      "street": "1901 chuangzhen center, 6007 shenna",
+      "city": "SHENZEN",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000199",
+      "erpCode": "2000199",
+      "name": "SHIJIAZHUANG XINFUDA MEDICAL",
+      "street": "Haixing Road, Zhaoxian Industry Par",
+      "city": "SHIJIAZHUANG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000201",
+      "erpCode": "2000201",
+      "name": "SHILPA PHARMA LIFESCIENCES",
+      "street": "CHICKSUGUR VILLAGE, DIST. TAICHUR",
+      "city": "KARNATAKA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000150",
+      "erpCode": "2000150",
+      "name": "SHODHANA LABORATORIES",
+      "street": "QUTHBULLAPUR (MANDAL), MEDCHAL, MAL",
+      "city": "TELANGA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000090",
+      "erpCode": "2000090",
+      "name": "SHOUGUANG FUKANG PHARM",
+      "street": "Shandong shougang economy&technolog",
+      "city": "SHANDONG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000429",
+      "erpCode": "2000429",
+      "name": "Shri Vinayak Chemex (I) Pvt Ltd",
+      "street": "Office No. 1, Arihant Enclave, Asho",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000215",
+      "erpCode": "2000215",
+      "name": "SiDF S.r.l",
+      "street": "Via Francesco Tamagno 3",
+      "city": "MILANO (milan)",
+      "country": "Italy",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000266",
+      "erpCode": "2000266",
+      "name": "SIFLON PHARMA PVT LTD",
+      "street": "Anantapur",
+      "city": "ANDHRA PRADESH",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000274",
+      "erpCode": "2000274",
+      "name": "Silox India Private Limited",
+      "street": "Vadodara, Gujarat, India",
+      "city": "GUJARAT",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000417",
+      "erpCode": "2000417",
+      "name": "SimSon Pharma Ltd.",
+      "street": "B-307, Sarita Building, Prabhat Ind",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000088",
+      "erpCode": "2000088",
+      "name": "SINOBRIGHT PHARMACEUTICAL",
+      "street": "Zhongguan building liuxian road",
+      "city": "SHENZEN",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000179",
+      "erpCode": "2000179",
+      "name": "SINOPHARM INTERNATIONAL",
+      "street": "Huxindongjie Chaoyang district",
+      "city": "BEIJING",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000165",
+      "erpCode": "2000165",
+      "name": "SKJ PHARMA CHEM",
+      "street": "times square arcade, Nr, Thaltej -",
+      "city": "GUJARAT",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000133",
+      "erpCode": "2000133",
+      "name": "SMILAX LABORATORIES",
+      "street": "PHASE-III, I.D.A Jeedimetla",
+      "city": "HYDERABAD",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000145",
+      "erpCode": "2000145",
+      "name": "SNA HEALTHCARE PVT",
+      "street": "Gundecha Indu. Complex, \nAkurli Ro",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000144",
+      "erpCode": "2000144",
+      "name": "SOLARA ACTIVE PHARMA",
+      "street": "El Edfowy St., Roxy, Heliopolis",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000411",
+      "erpCode": "2000411",
+      "name": "Sorgente SRL Pharma",
+      "street": "Via G Mayr, 10. 20122 Milano, It 10",
+      "city": "MILANO (milan)",
+      "country": "Italy",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000057",
+      "erpCode": "2000057",
+      "name": "STANDARD CHEM&PHARM",
+      "street": "Kaiyuan Road, Sinying District",
+      "city": "TAINAN",
+      "country": "Taiwan",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000441",
+      "erpCode": "2000441",
+      "name": "STEELCO S.p.A",
+      "street": "Via Balegante, 27 31039 RIESE PI 10",
+      "city": "BALEGANTE",
+      "country": "Italy",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000248",
+      "erpCode": "2000248",
+      "name": "STILMAS SPA",
+      "street": "Viale delle",
+      "city": "VIALE DELLE INDUSTRIE",
+      "country": "Italy",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000329",
+      "erpCode": "2000329",
+      "name": "Sudarshan Pharma Industries ltd.",
+      "street": "Purna Village",
+      "city": "THANE",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000335",
+      "erpCode": "2000335",
+      "name": "Sun Pharmaceutical Industries",
+      "street": "Goregaon",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000137",
+      "erpCode": "2000137",
+      "name": "SUPRIYA LIFESCIENCE LTD",
+      "street": "UDYOG BHAVAN,SONAWALA ROAD,GOREGAON",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000388",
+      "erpCode": "2000388",
+      "name": "Suzhou Element Imp. & Exp. Co.,Ltd",
+      "street": "Room 401,501 Tuncn Rd.,East Tuncun",
+      "city": "JIANGSU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000320",
+      "erpCode": "2000320",
+      "name": "Suzhou Fushilai Pharmaceutical",
+      "street": "Haiwang",
+      "city": "CHANGSHU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000190",
+      "erpCode": "2000190",
+      "name": "Symed labs limited",
+      "street": "56 Hassan M'amoun St., Nasr City",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000242",
+      "erpCode": "2000242",
+      "name": "SYNTEGON TECHNOLOGY SER",
+      "street": "Industriestrasse",
+      "city": "BERINGEN",
+      "country": "Switzerland",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000381",
+      "erpCode": "2000381",
+      "name": "Taishan Industry Co., Limited",
+      "street": "UNIT04,7/F,BRIGHT WAY TOWER,NO33 MO",
+      "city": "HONGKONG",
+      "country": "Hong Kong (China)",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000332",
+      "erpCode": "2000332",
+      "name": "Taizhou Tyloo Biopharm Co.,Ltd",
+      "street": "Junyuedasha Jiaojiang Zone",
+      "city": "TAIZHOU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000063",
+      "erpCode": "2000063",
+      "name": "TECHNO DRUGS & INTERMEDIATES",
+      "street": "Ghansfyam industrial estate veera d",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000325",
+      "erpCode": "2000325",
+      "name": "Technofour Electronics Pvt. Ltd.",
+      "street": "243 Khed Shivapur-Saswad Road",
+      "city": "KASURDI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000444",
+      "erpCode": "2000444",
+      "name": "TechnoScient",
+      "street": "Dubai , Emirates",
+      "city": "dubai",
+      "country": "United Arab Emirates",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000485",
+      "erpCode": "2000485",
+      "name": "Teledyne Hanson",
+      "street": "9810 Variel Avenue ,",
+      "city": "CHATSWORTH, CA",
+      "country": "United States",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000410",
+      "erpCode": "2000410",
+      "name": "The Stationery Office Ltd (TSO Ltd)",
+      "street": "18 Central Avenue, St Andrews Busin",
+      "city": "NORWICH",
+      "country": "United Kingdom",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000246",
+      "erpCode": "2000246",
+      "name": "THE US PHARMACOPOEIA",
+      "street": "Twinbrook parkway",
+      "city": "ROCKVILLE",
+      "country": "United States",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000198",
+      "erpCode": "2000198",
+      "name": "TIANJIN CHISHENG TRADING CO",
+      "street": "Hongzhan building, No.30 Yujiang Ro",
+      "city": "TIANJIN",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000089",
+      "erpCode": "2000089",
+      "name": "TIANJIN TIANFA PHAMACEUTICALS",
+      "street": "Ba wei road hedong district",
+      "city": "TIANJIN",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000069",
+      "erpCode": "2000069",
+      "name": "TITAN LABORATORIES PVT",
+      "street": "Ghatkopar",
+      "city": "MUMBAI",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000343",
+      "erpCode": "2000343",
+      "name": "Topfond Pharmaceutical",
+      "street": "Hongzhuan Rd.",
+      "city": "ZHENGZHOU, HENAN",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000167",
+      "erpCode": "2000167",
+      "name": "VALAJI PHARMA CHEM",
+      "street": "LUNA, TA. PADRA, DIST.",
+      "city": "VADODARA",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000413",
+      "erpCode": "2000413",
+      "name": "Vega pharma limited",
+      "street": "600# Jinsha Avenue, Xiasha, Hangzho",
+      "city": "HANGZHOU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000122",
+      "erpCode": "2000122",
+      "name": "WUHAN AMINO INTERNATIONAL",
+      "street": "Wuhan Economic & Technology Develop",
+      "city": "HUBEI",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000097",
+      "erpCode": "2000097",
+      "name": "WUHAN GRAND HOYO",
+      "street": "Industrial Park, Gedian Economy Dev",
+      "city": "HUBEI",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000244",
+      "erpCode": "2000244",
+      "name": "WUHAN JIULONG PHARMACEU",
+      "street": "WUHAN JIULONG",
+      "city": "WUHAN JIULONG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000313",
+      "erpCode": "2000313",
+      "name": "Wuxi Jinghai Amino Acid Co.",
+      "street": "407 dalmal house jamnial bajaj road",
+      "city": "WUXI",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000196",
+      "erpCode": "2000196",
+      "name": "WUXI WUYUN PHARMACEUTICAL",
+      "street": "Wuxi IFS. No. 99, Zhongshu road",
+      "city": "JIANGSU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000098",
+      "erpCode": "2000098",
+      "name": "XINFA PHARMACEUTICAL CO.LTD",
+      "street": "Tongxing Road, , Dongying City",
+      "city": "SHANDONG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000125",
+      "erpCode": "2000125",
+      "name": "YANGZHOU LIBERT PHARMACEUTICAL",
+      "street": "yangi Road yangzhou",
+      "city": "JIANGSU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000072",
+      "erpCode": "2000072",
+      "name": "YICHANG SANXIA PHARMACEUTICAL",
+      "street": "Ziyang road no 8 dianjur",
+      "city": "YICHANG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000427",
+      "erpCode": "2000427",
+      "name": "Yuxing Biotechnology (Group) Co.,Lt",
+      "street": "Xicheng District, Ningjin County, X",
+      "city": "HEBEI PROVINCE",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000108",
+      "erpCode": "2000108",
+      "name": "ZHEJIANG  SHARE BIO-PHARM CO",
+      "street": "donghang building",
+      "city": "HANGZHOU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000077",
+      "erpCode": "2000077",
+      "name": "ZHEJIANG APELOA PHARMACEUTICAL",
+      "street": "HENGDIAN CENTER, No. 136 FUCHUN ROA",
+      "city": "HANGZHOU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000208",
+      "erpCode": "2000208",
+      "name": "ZHEJIANG CHEMVPlus Biotech CO.",
+      "street": "XINTANG ROAD",
+      "city": "HANGZHOU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000084",
+      "erpCode": "2000084",
+      "name": "ZHEJIANG CHIRAL MEDICINE",
+      "street": "shixin south road xiaoshan",
+      "city": "HANGZHOU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000127",
+      "erpCode": "2000127",
+      "name": "ZHEJIANG GUOBANG PHARMACEUTICA",
+      "street": "weiwu road,Hangzhou gulf",
+      "city": "ZHEJIANG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000061",
+      "erpCode": "2000061",
+      "name": "ZHEJIANG HAISEN",
+      "street": "Liushi street dongyang city",
+      "city": "ZHEJIANG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000489",
+      "erpCode": "2000489",
+      "name": "ZHEJIANG HAIZHOU",
+      "street": "YANHAI INDUSTRIAL ZONE LINHAI",
+      "city": "ZHEJIANG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000421",
+      "erpCode": "2000421",
+      "name": "ZHEJIANG HUILI PHARMACEUTICAL CO.,",
+      "street": "No.836 Minhe Road, Xiaoshan Distric",
+      "city": "HANGZHOU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000446",
+      "erpCode": "2000446",
+      "name": "Zhejiang Jiuzhou Pharmaceutical Co.",
+      "street": "Waisha Road 99, Jiaojiang,",
+      "city": "TAIZHOU",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000056",
+      "erpCode": "2000056",
+      "name": "ZHEJIANG MEDICINE.LTD",
+      "street": "Fucheng Road",
+      "city": "BEIJING",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000112",
+      "erpCode": "2000112",
+      "name": "ZHEJIANG RUIBANG LABORATORIES",
+      "street": "Ten road",
+      "city": "BINHAI",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000149",
+      "erpCode": "2000149",
+      "name": "ZHEJIANG TIANYU PHARMA",
+      "street": "Donghai 5th Avenue",
+      "city": "ZHEJIANG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000136",
+      "erpCode": "2000136",
+      "name": "ZHUHAI UNITED LABORATORIES",
+      "street": "Sanzao Science& Technology Park,Nat",
+      "city": "GUANGDONG",
+      "country": "China",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-2000079",
+      "erpCode": "2000079",
+      "name": "Zydus lifesciences Co.",
+      "street": "63 KHORAJ (GANDHINAGAR),\nNR. VAISH",
+      "city": "AHMEDABAD",
+      "country": "India",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000159",
+      "erpCode": "1000159",
+      "name": "Abba International Trading",
+      "street": "39 khatem El Morsalin st.",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1001304",
+      "erpCode": "1001304",
+      "name": "Adchem Egypt for chemicals",
+      "street": "عماره ش الملتقي العربي- شيراتون",
+      "city": "القاهرة",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000171",
+      "erpCode": "1000171",
+      "name": "Al Andalus Pharmaceutical Industrie",
+      "street": "October area",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000161",
+      "erpCode": "1000161",
+      "name": "Alandalus For Import & Export",
+      "street": "18 Omar Ebn El Khatab,Gesr El Suez",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000935",
+      "erpCode": "1000935",
+      "name": "Alarabia For Importation and Export",
+      "street": "21 Nagaty Serag Street Nasr City",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000139",
+      "erpCode": "1000139",
+      "name": "Alexandria For Trade & Distribution",
+      "street": "shop 23 Al Masreya Center 2",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000278",
+      "erpCode": "1000278",
+      "name": "Alexandria Sugar Company",
+      "street": "76Km 55 Alex Cairo Desert Road",
+      "city": "ALEXANDRIA",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000973",
+      "erpCode": "1000973",
+      "name": "APEX Pharma",
+      "street": "Badr City",
+      "city": "SHARKIA",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000107",
+      "erpCode": "1000107",
+      "name": "Aqua Cap Company",
+      "street": "Tenth of Ramadan",
+      "city": "SHARKIA",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000152",
+      "erpCode": "1000152",
+      "name": "Cairo Company For Drugs And Industr",
+      "street": "4 Abd alhamed aldeeb St.",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000075",
+      "erpCode": "1000075",
+      "name": "Chemicals Over Seas",
+      "street": "The Jordanian Company Buildings",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000461",
+      "erpCode": "1000461",
+      "name": "delta chem",
+      "street": "64 abdelaziz hegazy elsalam cairo",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1001328",
+      "erpCode": "1001328",
+      "name": "Dowzan",
+      "street": "23 St Ibn Katila, 7th District",
+      "city": "NASR CITY CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000059",
+      "erpCode": "1000059",
+      "name": "Elgomhoria Pharmaceutical Company",
+      "street": "23 Al-Sawah St.",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000062",
+      "erpCode": "1000062",
+      "name": "Elnasr Pharmaceutical Chemicals Com",
+      "street": "Abu Zaabal St.",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000168",
+      "erpCode": "1000168",
+      "name": "Eurolux Chemicals",
+      "street": "the third industrial zone,plot 57",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1001220",
+      "erpCode": "1001220",
+      "name": "EuroPharm for Chemical",
+      "street": "3 Al-Asyouti Street -",
+      "city": "NOUR AL-ISLAM MOSQUE",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1001054",
+      "erpCode": "1001054",
+      "name": "Evonik Limited Egypt",
+      "street": "Building A5, office 141,142, 14th f",
+      "city": "NASR CITY",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000393",
+      "erpCode": "1000393",
+      "name": "Exadia Pharma",
+      "street": "Fourth District Buildings, Apartmen",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1001040",
+      "erpCode": "1001040",
+      "name": "First Horse",
+      "street": "14053 6th District Al Obour City",
+      "city": "AL OBOUR CITY",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000583",
+      "erpCode": "1000583",
+      "name": "Garyval For International Trade",
+      "street": "advoy roxy",
+      "city": "HELIOPLES",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000779",
+      "erpCode": "1000779",
+      "name": "grand chem",
+      "street": "15 elsebak",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000077",
+      "erpCode": "1000077",
+      "name": "Green Chemicals",
+      "street": "33 Karam St.",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1001120",
+      "erpCode": "1001120",
+      "name": "Harvest Pharma",
+      "street": "Eltajamouat industrial park",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1001383",
+      "erpCode": "1001383",
+      "name": "HUSK for General Trading",
+      "street": "Unit number 33, Building 31",
+      "city": "A, 26 JULY STREET, AZBAKA",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1001111",
+      "erpCode": "1001111",
+      "name": "IBE",
+      "street": "Behyind the Islamic counsoul",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1001125",
+      "erpCode": "1001125",
+      "name": "IBE",
+      "street": "5 تعاونيات االسكان - مساكن شيراتون",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000162",
+      "erpCode": "1000162",
+      "name": "IMCD",
+      "street": "13C01 Cairo Festival City, Business",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000086",
+      "erpCode": "1000086",
+      "name": "International Printing",
+      "street": "3 Ahmed Abdel Gawad St., off Zaglou",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000065",
+      "erpCode": "1000065",
+      "name": "Kamina Company",
+      "street": "Kafr Tohormos Road",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000953",
+      "erpCode": "1000953",
+      "name": "Kareem Hassan Abdelmenem (Dawa Chem",
+      "street": "67 Hosny Mobarak st- Nasr City",
+      "city": "DAWA CHEM",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000170",
+      "erpCode": "1000170",
+      "name": "Kayan For Import & Export",
+      "street": "4076 Elmearag city",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000137",
+      "erpCode": "1000137",
+      "name": "Kemei Lab",
+      "street": "6 ismail abu jabal  st.",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000852",
+      "erpCode": "1000852",
+      "name": "klick for trading&distribution",
+      "street": "52 gamal dewdar",
+      "city": "NASR CITY",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000959",
+      "erpCode": "1000959",
+      "name": "Lamiaa Saeed Abdelaziz Mohamed Orch",
+      "street": "Kafr sakr - Shneet elhabarwaa",
+      "city": "SHARKIA",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1001326",
+      "erpCode": "1001326",
+      "name": "Lord",
+      "street": "10th of ramadan",
+      "city": "SHARKIA  , EGYPT",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000069",
+      "erpCode": "1000069",
+      "name": "Luna For Flavors And Aroma",
+      "street": "72 EL Sharikat st.",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000060",
+      "erpCode": "1000060",
+      "name": "Luna Industrial Investment Company",
+      "street": "72 EL Sharikat st.",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000184",
+      "erpCode": "1000184",
+      "name": "Manapharma Company",
+      "street": "October area",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000163",
+      "erpCode": "1000163",
+      "name": "Mega Chemicals",
+      "street": "33 Karam Street - Hadayek El Kobba",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000066",
+      "erpCode": "1000066",
+      "name": "Middle East Scientific Office",
+      "street": "32 Ahmed Orabi St.",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000377",
+      "erpCode": "1000377",
+      "name": "Mislo Egypt Time Atlanta",
+      "street": "Rabei El Gizy Street, Giza Tower",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000881",
+      "erpCode": "1000881",
+      "name": "MTM Chemicals",
+      "street": "area 80 - district 25",
+      "city": "10TH OF RAMADAN",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000061",
+      "erpCode": "1000061",
+      "name": "Murjan Chemical Industries",
+      "street": "3rd industrial zone (A1’) Taba St.",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000074",
+      "erpCode": "1000074",
+      "name": "Murjan Specialized Chemicals Compan",
+      "street": "3rd industrial zone (A1’) Taba St.",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000411",
+      "erpCode": "1000411",
+      "name": "N S Medicare for Healthcare",
+      "street": "Elsharabeya Companies Ghamra",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000280",
+      "erpCode": "1000280",
+      "name": "Na Chemical For Import & Export",
+      "street": "Sheraton Bldgs, Floor 5, Apartment",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000820",
+      "erpCode": "1000820",
+      "name": "Nefertiti Chemicals",
+      "street": "9 El Sharekat St.El Opera.Abdeen,Ca",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1001406",
+      "erpCode": "1001406",
+      "name": "New Alex Group for Import & Export",
+      "street": "Office 4, 16 El Wazeery ,",
+      "city": "MOHARAM BEK, EL BARAKA TO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000067",
+      "erpCode": "1000067",
+      "name": "New Awa Chemical Company",
+      "street": "2 The Jordanian Company Buildings",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000167",
+      "erpCode": "1000167",
+      "name": "Nile International Company For Agen",
+      "street": "Faculty of Agriculture St.",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1001296",
+      "erpCode": "1001296",
+      "name": "Omega Majestic Pharma",
+      "street": "2 St,Mansouria Behind NBK",
+      "city": "HARAM BRANCH GIZA",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000173",
+      "erpCode": "1000173",
+      "name": "Omega Trading & Agencies",
+      "street": "85 Maryotia St.",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000165",
+      "erpCode": "1000165",
+      "name": "Optimmark",
+      "street": "13 El - Sayed Zakaria St",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000073",
+      "erpCode": "1000073",
+      "name": "Orkeela Egypt Chemical Company",
+      "street": "12 Al Badeya St.",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000891",
+      "erpCode": "1000891",
+      "name": "Pharma Grade",
+      "street": "el sabahy street",
+      "city": "QUESNA",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000068",
+      "erpCode": "1000068",
+      "name": "Pharmaceuticals Company",
+      "street": "95D Elmerghany st.",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1001015",
+      "erpCode": "1001015",
+      "name": "Pharmachem for General Trading",
+      "street": "A4 10th of Ramadan",
+      "city": "10TH OF RAMADAN",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1001104",
+      "erpCode": "1001104",
+      "name": "Piochem Laboratory chemicals",
+      "street": "Area 269A, 1st industrial zone,",
+      "city": "6TH OF OCTOBER CITY, GIZA",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000933",
+      "erpCode": "1000933",
+      "name": "Redachem egypt",
+      "street": "21 street 265",
+      "city": "MAADY",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000781",
+      "erpCode": "1000781",
+      "name": "Rolen for chemicals & medical",
+      "street": "Belbis - Basaten",
+      "city": "SHARQIA",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000817",
+      "erpCode": "1000817",
+      "name": "Rowland Pharma",
+      "street": "2, Hussein Afify Street, Nasr city",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000457",
+      "erpCode": "1000457",
+      "name": "Scientific Specialty Chemicals",
+      "street": "Egypt",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000879",
+      "erpCode": "1000879",
+      "name": "star pharma",
+      "street": "Omar Ibn El-Khattab ST. Misr Ismaly",
+      "city": "10TH OF RAMADAN",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000169",
+      "erpCode": "1000169",
+      "name": "Tama Group For Trade Development",
+      "street": "36 Batrawy st.",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000830",
+      "erpCode": "1000830",
+      "name": "Techno Chemical",
+      "street": "2 Elbasgy Street - Elsahel",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000083",
+      "erpCode": "1000083",
+      "name": "Top Pack Company",
+      "street": "New Damietta City",
+      "city": "DOMIAT",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000164",
+      "erpCode": "1000164",
+      "name": "United Chemical Industries",
+      "street": "El-Shimi St.",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1000122",
+      "erpCode": "1000122",
+      "name": "United Company for glass containers",
+      "street": "Tenth of Ramadan",
+      "city": "SHARKIA",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-1001118",
+      "erpCode": "1001118",
+      "name": "United Smart Pharma",
+      "street": "6th Al Zhour - Nozha",
+      "city": "CAIRO",
+      "country": "Egypt",
+      "inErpMaster": true,
+      "active": true
+    },
+    {
+      "id": "sup-x001",
+      "erpCode": null,
+      "name": "EIPICO",
+      "street": null,
+      "city": null,
+      "country": null,
+      "inErpMaster": false,
+      "active": true
+    }
+  ]
+}

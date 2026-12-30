@@ -1,0 +1,39 @@
+{
+  "title": "Suppliers", "description": "Supplier master data with lots, rejects and performance bands.",
+  "loading": "Loading suppliers", "backToList": "All suppliers", "searchPlaceholder": "Search name, ERP code or city",
+  "notInErp": "Not in ERP master", "inErp": "In ERP master", "noBand": "Not rated", "overall": "Overall performance",
+  "erpCodeLine": "ERP code {{code}}", "noErpCode": "No ERP code", "noAddress": "No address recorded",
+  "tiles": { "total": "Suppliers", "active": "Active", "notInMaster": "Not in ERP master", "notInMasterHint": "Added from the register, not in the ERP master", "withLots": "With lots" },
+  "col": { "name": "Supplier", "erpCode": "ERP code", "city": "City", "country": "Country", "lots": "Lots", "rejects": "Rejects", "average": "Average %", "band": "Band", "status": "Status" },
+  "status": { "active": "Active", "inactive": "Inactive" },
+  "filter": { "master": "ERP master", "inMaster": "In ERP master" },
+  "empty": { "title": "No suppliers match", "body": "Change or clear the filters, or add a supplier." },
+  "actions": {
+    "add": "Add supplier", "edit": "Edit", "deactivate": "Deactivate", "activate": "Activate", "delete": "Delete",
+    "deleteBlocked": "This supplier has consignments and can only be deactivated (QA-18)."
+  },
+  "confirm": {
+    "deactivateTitle": "Deactivate {{name}}?", "deactivateBody": "Inactive suppliers cannot be chosen for new consignments. Existing lots and evaluations stay unchanged, and you can activate the supplier again.",
+    "deleteTitle": "Delete {{name}}?", "deleteBody": "The supplier has no consignments and will be removed permanently."
+  },
+  "form": {
+    "addTitle": "Add supplier", "addHint": "Suppliers added here without an ERP code are flagged as not in the ERP master.", "editTitle": "Edit supplier",
+    "name": "Name", "erpCode": "ERP code", "erpCodeHint": "Leave empty when the supplier is not in the ERP master.", "street": "Street", "city": "City", "country": "Country",
+    "nameError": { "required": "Enter the supplier name.", "taken": "A supplier with this name already exists (QA-17)." },
+    "cancel": "Cancel", "save": "Save changes", "add": "Add supplier"
+  },
+  "toast": {
+    "created": "{{name}} was added", "updated": "{{name}} was updated", "activated": "{{name}} is active again", "deactivated": "{{name}} was deactivated", "deleted": "{{name}} was deleted",
+    "failed": "The supplier could not be saved",
+    "staleTitle": "Someone else saved first", "staleBody": "The supplier list was changed by another user. The latest data has been reloaded; review it and try again."
+  },
+  "tabs": { "overview": "Overview", "lots": "Lots", "materials": "Materials", "evaluations": "Evaluations" },
+  "kpi": { "lots": "Lots", "rejects": "Rejects", "unscored": "Unscored (hold)", "incomplete": "Incomplete lots", "linkedOnly": "Decision-linked only: {{value}}%" },
+  "overview": { "decisions": "Decision split", "decisionsHint": "All lots of this supplier", "noLots": "No lots yet" },
+  "lots": { "qcNo": "QC No.", "material": "Material", "batch": "Batch", "mfgDate": "Mfg. date", "decision": "Decision", "score": "Score %", "empty": "This supplier has no lots yet." },
+  "materials": { "evaluate": "Start evaluation", "empty": "No materials received from this supplier yet." },
+  "evaluations": {
+    "number": "Number", "period": "Period", "allMaterials": "All materials", "empty": "No saved evaluations", "emptyBody": "Start an evaluation from the Materials tab.",
+    "status": { "DRAFT": "Draft", "SUBMITTED": "Submitted", "APPROVED": "Approved", "RETURNED": "Returned" }
+  }
+}

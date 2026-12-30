@@ -1,0 +1,103 @@
+{
+  "title": "Import",
+  "subtitle": "Bring consignments or suppliers in from a spreadsheet. Every row is checked with the same rules as the forms.",
+  "back": "Back",
+  "next": "Next",
+  "import_one": "Import {{count}} row",
+  "import_other": "Import {{count}} rows",
+  "staleTitle": "Someone else saved first",
+  "importFailed": "The rows could not be imported",
+  "steps": { "upload": "Upload", "sheet": "Sheet", "columns": "Columns", "decisions": "Decisions", "preview": "Preview", "summary": "Summary" },
+  "fields": {
+    "qcNo": "QC number", "rmCode": "RM code", "rmName": "Material name", "supplier": "Supplier name", "supplierBatchNo": "Supplier batch no.",
+    "sapBatchNo": "SAP batch no.", "mfgDate": "Manufacturing date", "expDate": "Expiry date", "receivedDate": "Received date",
+    "manufacturerName": "Manufacturer", "manufacturerCountry": "Manufacturer country", "decision": "Decision", "remarks": "Remarks",
+    "name": "Supplier name", "code": "Supplier code", "street": "Street", "city": "City", "country": "Country", "score": "Score", "row": "Row"
+  },
+  "upload": {
+    "mode": "What are you importing?",
+    "modeConsignments": "Consignments",
+    "modeConsignmentsHint": "One row per lot. Missing suppliers are created by name.",
+    "modeSuppliers": "Suppliers only",
+    "modeSuppliersHint": "Name, code, street, city and country.",
+    "drop": "Drop a spreadsheet here, or choose a file",
+    "formats": "XLSX or CSV",
+    "choose": "Choose file",
+    "loaded": "{{name}} was read.",
+    "errors": {
+      "UNSUPPORTED": "Only XLSX and CSV files are supported.",
+      "UNREADABLE": "The file could not be read. Check that it is not damaged or password protected.",
+      "EMPTY": "The file has no data."
+    }
+  },
+  "sheet": {
+    "title": "Sheet and header row",
+    "hint": "Choose the sheet and the row that holds the column names. The best match was selected for you.",
+    "sheet": "Sheet",
+    "rows_one": "{{count}} row",
+    "rows_other": "{{count}} rows",
+    "headerRow": "Header row",
+    "detected": "Detected: row {{row}}",
+    "previewCaption": "First rows of the sheet"
+  },
+  "columns": {
+    "title": "Map columns",
+    "hint": "Headers were matched automatically. Check each match and fix any that are wrong.",
+    "missing": "Map the required columns: {{fields}}.",
+    "criteriaTitle": "Score columns (optional)",
+    "criteriaHint": "Map a column to a criterion of the template. Cells may hold the points or the option name.",
+    "criterionHint": "Points or option name"
+  },
+  "mapper": { "field": "Field", "column": "Column in the file", "samples": "Sample values", "required": "required", "notMapped": "Not mapped", "unnamed": "Column {{n}}" },
+  "decisions": {
+    "title": "Map decision values",
+    "hint": "Match each value found in the decision column to a decision of the active template. Rows with an unmapped value are rejected.",
+    "none": "No decision values were found. Go back and map the decision column.",
+    "source": "Value in the file",
+    "rows": "Rows",
+    "target": "Template decision",
+    "unmapped": "Not mapped"
+  },
+  "preview": {
+    "line": "Line",
+    "material": "Material",
+    "newSupplier": "New supplier",
+    "location": "Location",
+    "status": "Result",
+    "valid": "Valid",
+    "total": "Rows",
+    "errors": "Errors",
+    "all": "All",
+    "filter": "Filter rows",
+    "caption": "Rows to import",
+    "onlyValid": "Only {{count}} valid rows will be imported"
+  },
+  "errors": {
+    "QC_NO_TAKEN": "QC number already exists (in the data or earlier in this file)",
+    "QC_NO_PATTERN": "QC number does not follow the company pattern",
+    "DATES_REQUIRED": "Date is required",
+    "INVALID_DATES": "Expiry date must be after the manufacturing date",
+    "DECISION_REQUIRED": "Decision is required",
+    "SUPPLIER_REQUIRED": "Supplier name is required",
+    "SUPPLIER_INACTIVE": "Supplier is inactive",
+    "RM_CODE_REQUIRED": "RM code is required",
+    "RM_NAME_REQUIRED": "Material name is required",
+    "DECISION_UNMAPPED": "Decision \"{{detail}}\" is not mapped",
+    "DATE_UNREADABLE": "Date \"{{detail}}\" cannot be read",
+    "SCORE_UNKNOWN": "Unknown score value ({{detail}})",
+    "INVALID_ROW": "Row is not valid",
+    "NAME_REQUIRED": "Name is required",
+    "SUPPLIER_NAME_TAKEN": "A supplier named \"{{detail}}\" already exists"
+  },
+  "summary": {
+    "title": "Import complete",
+    "created": "Consignments created",
+    "suppliersOnly": "Suppliers created",
+    "suppliersCreated": "Suppliers created",
+    "rejected": "Rows rejected (errors)",
+    "skipped": "Skipped (already present)",
+    "goConsignments": "Open consignments",
+    "goSuppliers": "Open suppliers",
+    "another": "Import another file"
+  }
+}

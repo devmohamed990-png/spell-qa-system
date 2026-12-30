@@ -1,0 +1,111 @@
+{
+  "title": "الاستيراد",
+  "subtitle": "أدخل الدفعات أو الموردين من جدول بيانات. يُفحص كل صف بنفس قواعد النماذج.",
+  "back": "السابق",
+  "next": "التالي",
+  "import_zero": "استيراد 0 صف",
+  "import_one": "استيراد صف واحد",
+  "import_two": "استيراد صفين",
+  "import_few": "استيراد {{count}} صفوف",
+  "import_many": "استيراد {{count}} صفًا",
+  "import_other": "استيراد {{count}} صف",
+  "staleTitle": "قام شخص آخر بالحفظ أولاً",
+  "importFailed": "تعذر استيراد الصفوف",
+  "steps": { "upload": "الرفع", "sheet": "الورقة", "columns": "الأعمدة", "decisions": "القرارات", "preview": "المعاينة", "summary": "الملخص" },
+  "fields": {
+    "qcNo": "رقم الفحص", "rmCode": "كود المادة", "rmName": "اسم المادة", "supplier": "اسم المورد", "supplierBatchNo": "رقم تشغيلة المورد",
+    "sapBatchNo": "رقم تشغيلة SAP", "mfgDate": "تاريخ التصنيع", "expDate": "تاريخ الانتهاء", "receivedDate": "تاريخ الاستلام",
+    "manufacturerName": "المصنّع", "manufacturerCountry": "بلد المصنّع", "decision": "القرار", "remarks": "ملاحظات",
+    "name": "اسم المورد", "code": "كود المورد", "street": "الشارع", "city": "المدينة", "country": "البلد", "score": "الدرجة", "row": "الصف"
+  },
+  "upload": {
+    "mode": "ماذا تستورد؟",
+    "modeConsignments": "الدفعات",
+    "modeConsignmentsHint": "صف لكل دفعة. يُنشأ الموردون غير الموجودين بالاسم.",
+    "modeSuppliers": "الموردون فقط",
+    "modeSuppliersHint": "الاسم والكود والشارع والمدينة والبلد.",
+    "drop": "اسحب جدول بيانات هنا، أو اختر ملفًا",
+    "formats": "XLSX أو CSV",
+    "choose": "اختيار ملف",
+    "loaded": "تمت قراءة {{name}}.",
+    "errors": {
+      "UNSUPPORTED": "الملفات المدعومة هي XLSX وCSV فقط.",
+      "UNREADABLE": "تعذرت قراءة الملف. تأكد من أنه غير تالف وغير محمي بكلمة مرور.",
+      "EMPTY": "لا توجد بيانات في الملف."
+    }
+  },
+  "sheet": {
+    "title": "الورقة وصف العناوين",
+    "hint": "اختر الورقة والصف الذي يحمل أسماء الأعمدة. اختير لك أفضل تطابق.",
+    "sheet": "الورقة",
+    "rows_zero": "لا صفوف",
+    "rows_one": "صف واحد",
+    "rows_two": "صفان",
+    "rows_few": "{{count}} صفوف",
+    "rows_many": "{{count}} صفًا",
+    "rows_other": "{{count}} صف",
+    "headerRow": "صف العناوين",
+    "detected": "المكتشف: الصف {{row}}",
+    "previewCaption": "أول صفوف الورقة"
+  },
+  "columns": {
+    "title": "ربط الأعمدة",
+    "hint": "رُبطت العناوين تلقائيًا. راجع كل ربط وصحّح الخاطئ منها.",
+    "missing": "اربط الأعمدة المطلوبة: {{fields}}.",
+    "criteriaTitle": "أعمدة الدرجات (اختياري)",
+    "criteriaHint": "اربط عمودًا بمعيار من القالب. قد تحتوي الخلايا على النقاط أو اسم الخيار.",
+    "criterionHint": "النقاط أو اسم الخيار"
+  },
+  "mapper": { "field": "الحقل", "column": "العمود في الملف", "samples": "قيم نموذجية", "required": "مطلوب", "notMapped": "غير مربوط", "unnamed": "العمود {{n}}" },
+  "decisions": {
+    "title": "ربط قيم القرار",
+    "hint": "اربط كل قيمة وُجدت في عمود القرار بقرار من القالب النشط. تُرفض الصفوف ذات القيمة غير المربوطة.",
+    "none": "لم تُوجد قيم للقرار. ارجع واربط عمود القرار.",
+    "source": "القيمة في الملف",
+    "rows": "الصفوف",
+    "target": "قرار القالب",
+    "unmapped": "غير مربوط"
+  },
+  "preview": {
+    "line": "السطر",
+    "material": "المادة",
+    "newSupplier": "مورد جديد",
+    "location": "الموقع",
+    "status": "النتيجة",
+    "valid": "صالح",
+    "total": "الصفوف",
+    "errors": "الأخطاء",
+    "all": "الكل",
+    "filter": "تصفية الصفوف",
+    "caption": "الصفوف المراد استيرادها",
+    "onlyValid": "سيُستورد {{count}} من الصفوف الصالحة فقط"
+  },
+  "errors": {
+    "QC_NO_TAKEN": "رقم الفحص موجود بالفعل (في البيانات أو في موضع سابق من الملف)",
+    "QC_NO_PATTERN": "رقم الفحص لا يتبع نمط الشركة",
+    "DATES_REQUIRED": "التاريخ مطلوب",
+    "INVALID_DATES": "يجب أن يكون تاريخ الانتهاء بعد تاريخ التصنيع",
+    "DECISION_REQUIRED": "القرار مطلوب",
+    "SUPPLIER_REQUIRED": "اسم المورد مطلوب",
+    "SUPPLIER_INACTIVE": "المورد غير نشط",
+    "RM_CODE_REQUIRED": "كود المادة مطلوب",
+    "RM_NAME_REQUIRED": "اسم المادة مطلوب",
+    "DECISION_UNMAPPED": "القرار \"{{detail}}\" غير مربوط",
+    "DATE_UNREADABLE": "تعذرت قراءة التاريخ \"{{detail}}\"",
+    "SCORE_UNKNOWN": "قيمة درجة غير معروفة ({{detail}})",
+    "INVALID_ROW": "الصف غير صالح",
+    "NAME_REQUIRED": "الاسم مطلوب",
+    "SUPPLIER_NAME_TAKEN": "يوجد مورد باسم \"{{detail}}\" بالفعل"
+  },
+  "summary": {
+    "title": "اكتمل الاستيراد",
+    "created": "الدفعات المُنشأة",
+    "suppliersOnly": "الموردون المُنشؤون",
+    "suppliersCreated": "الموردون المُنشؤون",
+    "rejected": "الصفوف المرفوضة (أخطاء)",
+    "skipped": "تم تخطيها (موجودة بالفعل)",
+    "goConsignments": "فتح الدفعات",
+    "goSuppliers": "فتح الموردين",
+    "another": "استيراد ملف آخر"
+  }
+}

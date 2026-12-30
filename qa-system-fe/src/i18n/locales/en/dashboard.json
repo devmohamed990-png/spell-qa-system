@@ -1,0 +1,83 @@
+{
+  "title": "{{company}} quality overview",
+  "greeting": {
+    "morning": "Good morning, {{name}}",
+    "afternoon": "Good afternoon, {{name}}",
+    "evening": "Good evening, {{name}}"
+  },
+  "scope": "Based on {{lots}} lots from {{suppliers}} suppliers · template version {{version}} · expiry warning window {{days}} days",
+  "scopeEmpty": "No consignments have been registered yet.",
+  "loading": "Loading dashboard",
+  "emptyTitle": "No data to analyse yet",
+  "emptyBody": "Register consignments or import your spreadsheet and the dashboard will fill in automatically.",
+  "actions": {
+    "reports": "Reports",
+    "register": "Consignment register"
+  },
+  "kpi": {
+    "section": "Key indicators",
+    "lots": "Lots",
+    "lotsHint": "All consignments in the register",
+    "conformRate": "{{label}} rate",
+    "conformRateNone": "Conform rate",
+    "ofLots": "{{count}} lots",
+    "rejects": "Rejects",
+    "unscored": "Unscored decisions",
+    "unscoredHint": "On hold, counted as 0 points",
+    "average": "Average score",
+    "noBand": "No band",
+    "suppliers": "Suppliers evaluated",
+    "suppliersHint": "of {{count}} in the master",
+    "incomplete": "Incomplete lots"
+  },
+  "charts": {
+    "trend": "Lots by manufacturing month",
+    "trendHint": "Consignments and rejects per Mfg. month",
+    "decisions": "Decision split",
+    "decisionsHint": "All lots by QC decision",
+    "bands": "Supplier band split",
+    "bandsHint": "Suppliers by overall average, all materials",
+    "bandsHintNotRated": "Suppliers by overall average · {{count}} not rated yet",
+    "materialTypes": "Material types",
+    "materialTypesHint": "Lots by API, excipient or other",
+    "topSuppliers": "Top 10 suppliers by lots",
+    "topSuppliersHint": "Consignments and rejects per supplier",
+    "origins": "Origin countries",
+    "originsHint": "Consignments and rejects per country of origin",
+    "suppliersShort": "Suppliers"
+  },
+  "trend": {
+    "lots": "Lots",
+    "rejects": "Rejects"
+  },
+  "materialType": {
+    "API": "API",
+    "EXCIPIENT": "Excipient",
+    "OTHER": "Other"
+  },
+  "unknownCountry": "Not specified",
+  "otherCountries": "Other",
+  "quality": {
+    "title": "Data quality",
+    "hint": "Evaluation completeness (QA-13)",
+    "share": "{{count}} of {{total}} lots fully scored.",
+    "notice": "Averages treat unscored criteria as 0 points. The band always uses the real average, so incomplete lots lower it. Review the list to complete them.",
+    "open": "Open incomplete report"
+  },
+  "attention": {
+    "title": "Needs attention",
+    "hint": "Latest flagged lots, expiring material and the weakest suppliers",
+    "flagged": "Recent rejects and holds",
+    "noneFlagged": "No rejected or held lots.",
+    "expiry": "Expiring or expired",
+    "noneExpiry": "Nothing expires within {{days}} days.",
+    "lowBand": "Suppliers rated {{band}}",
+    "lowBandNone": "Lowest-band suppliers",
+    "noneLow": "No supplier is in the lowest band.",
+    "viewAll": "View all",
+    "expired": "Expired",
+    "expiring": "Expiring",
+    "lotsCount_one": "{{count}} lot",
+    "lotsCount_other": "{{count}} lots"
+  }
+}

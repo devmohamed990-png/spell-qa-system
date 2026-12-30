@@ -1,0 +1,39 @@
+{
+  "title": "الموردون", "description": "بيانات الموردين الرئيسية مع الدفعات والمرفوضات وفئات الأداء.",
+  "loading": "جارٍ تحميل الموردين", "backToList": "كل الموردين", "searchPlaceholder": "ابحث بالاسم أو كود ERP أو المدينة",
+  "notInErp": "ليس في ERP", "inErp": "في ERP", "noBand": "غير مقيّم", "overall": "الأداء العام",
+  "erpCodeLine": "كود ERP {{code}}", "noErpCode": "بلا كود ERP", "noAddress": "لا يوجد عنوان مسجّل",
+  "tiles": { "total": "الموردون", "active": "النشطون", "notInMaster": "ليسوا في ERP", "notInMasterHint": "أُضيفوا من السجل وليسوا في ERP", "withLots": "لديهم دفعات" },
+  "col": { "name": "المورد", "erpCode": "كود ERP", "city": "المدينة", "country": "الدولة", "lots": "الدفعات", "rejects": "المرفوضة", "average": "المتوسط %", "band": "الفئة", "status": "الحالة" },
+  "status": { "active": "نشط", "inactive": "غير نشط" },
+  "filter": { "master": "سجل ERP", "inMaster": "في ERP" },
+  "empty": { "title": "لا يوجد موردون مطابقون", "body": "غيّر المرشحات أو امسحها، أو أضف مورداً." },
+  "actions": {
+    "add": "إضافة مورد", "edit": "تعديل", "deactivate": "إيقاف", "activate": "تفعيل", "delete": "حذف",
+    "deleteBlocked": "لهذا المورد شحنات ولا يمكن إلا إيقافه (QA-18)."
+  },
+  "confirm": {
+    "deactivateTitle": "إيقاف {{name}}؟", "deactivateBody": "لا يمكن اختيار الموردين غير النشطين في الشحنات الجديدة. تبقى الدفعات والتقييمات الحالية كما هي ويمكنك تفعيل المورد مجدداً.",
+    "deleteTitle": "حذف {{name}}؟", "deleteBody": "لا توجد شحنات لهذا المورد وسيُحذف نهائياً."
+  },
+  "form": {
+    "addTitle": "إضافة مورد", "addHint": "الموردون المضافون هنا بلا كود ERP يُعلَّمون بأنهم ليسوا في ERP.", "editTitle": "تعديل المورد",
+    "name": "الاسم", "erpCode": "كود ERP", "erpCodeHint": "اتركه فارغاً إذا لم يكن المورد في ERP.", "street": "الشارع", "city": "المدينة", "country": "الدولة",
+    "nameError": { "required": "أدخل اسم المورد.", "taken": "يوجد مورد بهذا الاسم بالفعل (QA-17)." },
+    "cancel": "إلغاء", "save": "حفظ التغييرات", "add": "إضافة مورد"
+  },
+  "toast": {
+    "created": "تمت إضافة {{name}}", "updated": "تم تحديث {{name}}", "activated": "{{name}} نشط مجدداً", "deactivated": "تم إيقاف {{name}}", "deleted": "تم حذف {{name}}",
+    "failed": "تعذّر حفظ المورد",
+    "staleTitle": "سبقك مستخدم آخر بالحفظ", "staleBody": "عدّل مستخدم آخر قائمة الموردين. تم تحميل أحدث البيانات؛ راجعها وحاول مجدداً."
+  },
+  "tabs": { "overview": "نظرة عامة", "lots": "الدفعات", "materials": "المواد", "evaluations": "التقييمات" },
+  "kpi": { "lots": "الدفعات", "rejects": "المرفوضة", "unscored": "بلا تقييم (معلّقة)", "incomplete": "دفعات غير مكتملة", "linkedOnly": "المرتبط بالقرار فقط: {{value}}%" },
+  "overview": { "decisions": "توزيع القرارات", "decisionsHint": "جميع دفعات هذا المورد", "noLots": "لا توجد دفعات بعد" },
+  "lots": { "qcNo": "رقم الجودة", "material": "المادة", "batch": "التشغيلة", "mfgDate": "تاريخ التصنيع", "decision": "القرار", "score": "التقييم %", "empty": "لا توجد دفعات لهذا المورد بعد." },
+  "materials": { "evaluate": "بدء التقييم", "empty": "لم تُستلم مواد من هذا المورد بعد." },
+  "evaluations": {
+    "number": "الرقم", "period": "الفترة", "allMaterials": "كل المواد", "empty": "لا توجد تقييمات محفوظة", "emptyBody": "ابدأ تقييماً من تبويب المواد.",
+    "status": { "DRAFT": "مسودة", "SUBMITTED": "مُرسَل", "APPROVED": "معتمد", "RETURNED": "مُعاد" }
+  }
+}

@@ -1,0 +1,33 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+*.log
+*.tmp
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Claude Code local settings
+**/.claude/settings.local.json
+
+# Live data and secrets (only qa-system-fe/data/seed is committed)
+qa-system-fe/data/companies/
+qa-system-fe/data/platform.json
+qa-system-fe/data/credentials.json
+qa-system-fe/data/sessions.json
+qa-system-fe/data/license.json
+*.pem
+*private-key*
+.env
+.env.*
+
+# Client source workbook (the seed JSON is generated from it)
+*.xlsx
+!qa-system-fe/tests/**/*.xlsx
+
+# Regenerated review screenshots
+qa-system-fe/docs/screenshots/

@@ -1,0 +1,39 @@
+{
+  "title": "التقارير", "description": "اختر تقريراً وصفِّه ثم صدّر النتيجة إلى Excel.",
+  "backToReports": "كل التقارير", "exportExcel": "تصدير إلى Excel", "exportFailed": "تعذّر إنشاء ملف Excel", "loading": "جارٍ تحميل التقرير",
+  "noRowsTitle": "لا توجد صفوف مطابقة", "noRowsBody": "غيّر المرشحات أو امسحها لعرض نتائج أكثر.",
+  "col": {
+    "qcNo": "رقم الجودة", "material": "المادة", "rmCode": "كود المادة", "supplier": "المورد", "batch": "التشغيلة", "mfgDate": "تاريخ التصنيع", "expDate": "تاريخ الانتهاء",
+    "decision": "القرار", "score": "التقييم %", "remarks": "ملاحظات", "status": "الحالة", "country": "الدولة", "erpCode": "كود ERP"
+  },
+  "filter": { "kind": "النوع", "rejects": "المرفوضة", "holds": "المعلّقة", "type": "نوع المادة" },
+  "materialType": { "API": "مادة فعالة", "EXCIPIENT": "سواغ", "OTHER": "أخرى" },
+  "rejects": {
+    "title": "المرفوضات والمعلّقات", "summary": "الدفعات المرفوضة والمعلّقة بلا تقييم مع موردها وملاحظاتها.",
+    "description": "الدفعات ذات القرار المرفوض والدفعات التي يترك قرارها التقييم مفتوحاً.",
+    "statTotal": "الدفعات المعلَّمة", "statRejects": "المرفوضة", "statHolds": "المعلّقة", "statSuppliers": "الموردون المتأثرون",
+    "searchPlaceholder": "ابحث برقم الجودة أو المادة أو التشغيلة أو المورد"
+  },
+  "expiry": {
+    "title": "الصلاحية", "summary": "الدفعات المنتهية أو التي تنتهي خلال مدة محددة (QA-9).",
+    "description": "الدفعات المنتهية فعلاً أو التي تنتهي خلال {{days}} يوماً من اليوم.",
+    "window": "المدة", "windowDefault": "{{days}} يوماً (افتراضي الشركة)", "windowDays_one": "يوم واحد", "windowDays_two": "يومان", "windowDays_few": "{{count}} أيام", "windowDays_many": "{{count}} يوماً", "windowDays_other": "{{count}} يوم",
+    "statExpired": "منتهية", "statExpiring": "تنتهي خلال {{days}} يوماً", "statSoonest": "أقرب انتهاء",
+    "daysLeft": "الأيام المتبقية", "inDays_one": "بعد يوم", "inDays_two": "بعد يومين", "inDays_few": "بعد {{count}} أيام", "inDays_many": "بعد {{count}} يوماً", "inDays_other": "بعد {{count}} يوم",
+    "overdue_one": "منذ يوم", "overdue_two": "منذ يومين", "overdue_few": "منذ {{count}} أيام", "overdue_many": "منذ {{count}} يوماً", "overdue_other": "منذ {{count}} يوم",
+    "expired": "منتهية", "expiring": "قريبة الانتهاء"
+  },
+  "ranking": {
+    "title": "ترتيب الموردين", "summary": "الموردون مرتبون حسب متوسط التقييم مع التشغيلات والمرفوضات والفئة.",
+    "description": "المتوسط عبر جميع المواد لكل مورد مع الفئة من قالب الشركة.",
+    "rank": "الترتيب", "batches": "التشغيلات", "rejects": "المرفوضة", "average": "المتوسط %", "band": "الفئة",
+    "statRanked": "الموردون المرتبون", "statBest": "أعلى متوسط", "statWorst": "أدنى متوسط", "statLow": "ضمن فئة {{band}}",
+    "searchPlaceholder": "ابحث باسم المورد أو كود ERP"
+  },
+  "incomplete": {
+    "title": "التقييمات غير المكتملة", "summary": "الدفعات ذات المعايير غير المقيّمة بعد وأيّ المعايير ناقصة (QA-13).",
+    "description": "تُحتسب المعايير غير المقيّمة بصفر نقطة في المتوسطات، لذا قد يرفع استكمالها فئة المورد.",
+    "scored": "المقيّم", "missing": "المعايير الناقصة", "missingCount": "عدد الناقص",
+    "statLots": "الدفعات غير المكتملة", "statShare": "نسبة من كل الدفعات", "statTop": "الأكثر نقصاً", "topHint_one": "دفعة واحدة", "topHint_two": "دفعتان", "topHint_few": "{{count}} دفعات", "topHint_many": "{{count}} دفعة", "topHint_other": "{{count}} دفعة"
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "app": {
+    "name": "Spell QA",
+    "tagline": "ذكاء جودة الموردين",
+    "mvpShort": "نسخة تجريبية، ليست نظام GxP موثقاً"
+  },
+  "actions": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "confirm": "تأكيد",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "create": "إنشاء",
+    "back": "رجوع",
+    "next": "التالي",
+    "previous": "السابق",
+    "search": "بحث",
+    "clear": "مسح",
+    "print": "طباعة",
+    "export": "تصدير",
+    "import": "استيراد",
+    "retry": "حاول مرة أخرى",
+    "add": "إضافة",
+    "apply": "تطبيق",
+    "reset": "إعادة ضبط",
+    "upload": "رفع",
+    "remove": "إزالة",
+    "download": "تنزيل",
+    "view": "عرض",
+    "toggleOptions": "إظهار الخيارات"
+  },
+  "status": {
+    "loading": "جارٍ التحميل",
+    "saving": "جارٍ الحفظ",
+    "noResults": "لا توجد نتائج"
+  },
+  "table": {
+    "pagination": "ترقيم الصفحات",
+    "range": "{{from}}-{{to}} من {{total}}",
+    "pageOf": "صفحة {{page}} من {{pages}}",
+    "density": "كثافة الصفوف",
+    "comfortable": "مريحة",
+    "compact": "مضغوطة",
+    "emptyTitle": "لا يوجد ما يمكن عرضه",
+    "emptyBody": "لا توجد صفوف مطابقة للعرض الحالي.",
+    "rowsPerPage": "عدد الصفوف في الصفحة"
+  },
+  "filters": {
+    "all": "الكل",
+    "clear": "مسح عوامل التصفية",
+    "results_zero": "لا توجد نتائج",
+    "results_one": "نتيجة واحدة",
+    "results_two": "نتيجتان",
+    "results_few": "{{count}} نتائج",
+    "results_many": "{{count}} نتيجة",
+    "results_other": "{{count}} نتيجة",
+    "pick": {
+      "all": "الكل",
+      "search": "بحث...",
+      "noResults": "لا توجد نتائج",
+      "selected": "{{n}} محدد",
+      "count": "{{n}} نتيجة",
+      "clearValue": "مسح",
+      "done": "تم",
+      "selectAll": "تحديد الكل",
+      "selectAllResults": "تحديد كل النتائج",
+      "select": "اختر"
+    }
+  },
+  "states": {
+    "emptyTitle": "لا يوجد شيء هنا بعد",
+    "emptyBody": "لا يوجد ما يمكن عرضه في هذه الصفحة.",
+    "errorTitle": "حدث خطأ ما",
+    "errorBody": "تعذر تحميل البيانات. يرجى المحاولة مرة أخرى.",
+    "forbiddenTitle": "ليست لديك صلاحية الوصول",
+    "forbiddenBody": "دورك لا يسمح بفتح هذه الصفحة. اطلب من مدير الجودة منحك الصلاحية.",
+    "notFoundTitle": "الصفحة غير موجودة",
+    "notFoundBody": "الصفحة التي تبحث عنها غير موجودة أو تم نقلها.",
+    "goHome": "الانتقال إلى البداية"
+  },
+  "errors": {
+    "STALE_REVISION_TITLE": "قام مستخدم آخر بالحفظ أولاً",
+    "STALE_REVISION": "تم تعديل هذا السجل بواسطة مستخدم آخر بعد فتحك له. تم تحميل أحدث نسخة؛ راجعها ثم أعد تطبيق تعديلاتك.",
+    "reload": "تحميل أحدث نسخة",
+    "VALIDATION_FAILED": "بعض القيم غير صالحة. راجع الحقول المميزة.",
+    "NOT_FOUND": "السجل المطلوب غير موجود.",
+    "COMPANY_EXISTS": "توجد شركة بهذا المعرّف بالفعل.",
+    "CORRUPT_FILE": "ملف بيانات تالف وتعذرت قراءته.",
+    "INVALID_RESPONSE": "أعاد الخادم بيانات بصيغة غير متوقعة.",
+    "NETWORK": "تعذر الوصول إلى الخادم. تأكد من تشغيل التطبيق.",
+    "INTERNAL": "حدث خطأ غير متوقع.",
+    "UNKNOWN": "حدث خطأ غير معروف.",
+    "UNAUTHENTICATED": "انتهت جلستك. سجّل الدخول مرة أخرى.",
+    "FORBIDDEN": "ليست لديك صلاحية لتنفيذ هذا الإجراء.",
+    "PASSWORD_CHANGE_REQUIRED": "يجب تغيير كلمة المرور قبل المتابعة.",
+    "INVALID_CREDENTIALS": "اسم المستخدم أو كلمة المرور غير صحيحة.",
+    "ACCOUNT_LOCKED": "الحساب مقفل بعد محاولات فاشلة كثيرة.",
+    "ACCOUNT_DISABLED": "تم تعطيل هذا الحساب.",
+    "WEAK_PASSWORD": "كلمة المرور لا تستوفي سياسة كلمات المرور.",
+    "SAME_PASSWORD": "يجب أن تختلف كلمة المرور الجديدة عن الحالية.",
+    "WRONG_PASSWORD": "كلمة المرور الحالية غير صحيحة.",
+    "USERNAME_TAKEN": "اسم المستخدم مستخدم بالفعل.",
+    "LAST_ADMIN": "يجب أن يبقى مدير منصة نشط واحد على الأقل.",
+    "LAST_MANAGER": "تحتاج الشركة إلى مدير جودة واحد على الأقل."
+  },
+  "nav": {
+    "groups": {
+      "overview": "نظرة عامة",
+      "quality": "الجودة",
+      "masterData": "البيانات الرئيسية",
+      "reports": "التقارير",
+      "administration": "الإدارة",
+      "platform": "المنصة"
+    },
+    "dashboard": "لوحة المعلومات",
+    "consignments": "الشحنات",
+    "materials": "المواد",
+    "evaluations": "تقييمات الموردين",
+    "suppliers": "الموردون",
+    "reports": "التقارير",
+    "import": "الاستيراد",
+    "settings": "الإعدادات",
+    "companies": "الشركات",
+    "platform": "المنصة",
+    "users": "المستخدمون",
+    "license": "الترخيص"
+  },
+  "shell": {
+    "switchCompany": "تبديل الشركة",
+    "companies": "الشركات",
+    "allCompanies": "كل الشركات",
+    "platformAdmin": "إدارة المنصة",
+    "platform": "المنصة",
+    "primaryNav": "التنقل الرئيسي",
+    "breadcrumbs": "مسار التنقل",
+    "openMenu": "فتح القائمة",
+    "collapseSidebar": "طي الشريط الجانبي",
+    "expandSidebar": "توسيع الشريط الجانبي",
+    "userMenu": "قائمة المستخدم",
+    "skipToContent": "تخطي إلى المحتوى",
+    "userMenuUsername": "@{{username}}"
+  },
+  "palette": {
+    "label": "لوحة الأوامر",
+    "placeholder": "انتقل إلى صفحة أو نفّذ أمراً...",
+    "placeholderShort": "بحث...",
+    "navigate": "انتقال إلى",
+    "actions": "إجراءات"
+  },
+  "theme": {
+    "label": "المظهر",
+    "light": "فاتح",
+    "dark": "داكن",
+    "system": "حسب النظام",
+    "switchToDark": "التبديل إلى المظهر الداكن",
+    "switchToLight": "التبديل إلى المظهر الفاتح",
+    "midnight": "منتصف الليل",
+    "graphite": "جرافيت",
+    "ocean": "المحيط"
+  },
+  "language": {
+    "switchToAr": "التبديل إلى العربية",
+    "switchToEn": "Switch to English (التبديل إلى الإنجليزية)"
+  },
+  "roles": {
+    "PLATFORM_ADMIN": "مدير المنصة",
+    "QA_MANAGER": "مدير الجودة",
+    "QA_OFFICER": "مسؤول الجودة",
+    "VIEWER": "مشاهد"
+  },
+  "auth": {
+    "signOut": "تسجيل الخروج",
+    "allCompanies": "كل الشركات",
+    "heroTitle": "ذكاء جودة الموردين",
+    "heroBody": "مساحة عمل واحدة لكل شحنات المواد الخام وتقييم أداء الموردين، بتقييم موحّد وفق قالب شركتك.",
+    "f1Title": "قيّم كل شحنة",
+    "f1Body": "قيّم الدفعات وفق معايير شركتك وسجّل قرار مراقبة الجودة.",
+    "f2Title": "نماذج مضبوطة للطباعة",
+    "f2Body": "تعيد أوراق الشحنات والموردين إنتاج رموز نماذج شركتك على ورق A4.",
+    "f3Title": "تابع اتجاهات الموردين",
+    "f3Body": "متوسط الأداء والفئات لكل مورد ومادة وفترة.",
+    "mvpTitle": "تنبيه النسخة التجريبية",
+    "mvpBody": "هذه نسخة تجريبية. ليست نظام سجلات GxP موثقاً ولا يجوز استخدامها كسجل جودة رسمي.",
+    "footer": "النسخة التجريبية من سبل كيو إيه. ليست نظاماً موثقاً وفق GxP.",
+    "changePassword": "تغيير كلمة المرور",
+    "signedInAs": "مسجّل الدخول باسم",
+    "username": "اسم المستخدم",
+    "disabledBadge": "معطّل",
+    "heroAccent": "ذكاء",
+    "remember": "تذكرني",
+    "rememberHint": "ابقَ مسجّل الدخول 30 يوماً على هذا الجهاز"
+  },
+  "picker": {
+    "title": "مرحباً، {{name}}",
+    "body": "اختر مساحة عمل الشركة التي تريد فتحها.",
+    "inactive": "غير نشطة",
+    "noneTitle": "لا توجد صلاحية لأي شركة",
+    "noneBody": "حسابك ليس عضواً في أي شركة بعد. اطلب ذلك من مدير المنصة.",
+    "managePlatform": "إدارة الشركات"
+  },
+  "comingSoon": {
+    "title": "قريباً",
+    "body": "جارٍ العمل على {{area}} وسيظهر هنا قريباً."
+  },
+  "print": {
+    "print": "طباعة",
+    "back": "رجوع",
+    "preparedBy": "أعدّه",
+    "reviewedBy": "راجعه",
+    "formCode": "رمز النموذج",
+    "issueNo": "رقم الإصدار",
+    "issueDate": "تاريخ الإصدار",
+    "page": "صفحة"
+  },
+  "form": {
+    "required": "مطلوب",
+    "chooseColor": "اختر اللون",
+    "hex": "اللون بصيغة Hex",
+    "contrastOk": "التباين مع الأبيض: {{ratio}}:1 (يستوفي AA)",
+    "contrastLow": "التباين {{ratio}}:1 أقل من 4.5:1. سيُستخدم اللون التركوازي الافتراضي بدلاً منه.",
+    "logo": "الشعار",
+    "logoHint": "صورة PNG أو JPG أو SVG أو WebP حتى 512 ك.ب.",
+    "logoTooBig": "حجم الصورة أكبر من 512 ك.ب.",
+    "logoType": "استخدم صورة PNG أو JPG أو SVG أو WebP.",
+    "chooseFile": "اختر صورة",
+    "removeLogo": "إزالة الشعار"
+  },
+  "brand": {
+    "product": "نظام ضمان الجودة",
+    "productShort": "QA",
+    "full": "Spell نظام ضمان الجودة"
+  },
+  "license": {
+    "licensedTo": "مرخّص لـ {{name}}"
+  }
+}

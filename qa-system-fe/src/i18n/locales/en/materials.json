@@ -1,0 +1,43 @@
+{
+  "title": "Materials",
+  "subtitle": "Raw materials derived from the consignment register.",
+  "type": {
+    "API": "API",
+    "EXCIPIENT": "Excipient",
+    "OTHER": "Other"
+  },
+  "col": {
+    "rmCode": "RM code",
+    "name": "Name",
+    "type": "Type",
+    "lots": "Lots",
+    "suppliers": "Suppliers",
+    "average": "Average score",
+    "rejects": "Rejects"
+  },
+  "list": {
+    "search": "Search RM code or name",
+    "caption": "Materials",
+    "emptyTitle": "No materials yet",
+    "emptyBody": "Materials appear here once consignments are registered.",
+    "noMatchTitle": "No materials match",
+    "noMatchBody": "Try a different search."
+  },
+  "detail": {
+    "backToList": "Back to materials",
+    "startEvaluation": "Start evaluation",
+    "evaluateSupplier": "Evaluate",
+    "suppliers": "Suppliers of this material",
+    "suppliersHint": "Start a performance evaluation for a supplier and this material.",
+    "supplierStats": "{{lots}} lots · average {{average}}% · {{rejects}} rejects",
+    "lots": "Lots"
+  },
+  "lots": {
+    "qcNo": "QC no.",
+    "batch": "Supplier batch",
+    "supplier": "Supplier",
+    "exp": "Exp. date",
+    "decision": "Decision",
+    "score": "Score"
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "revision": 1,
+  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "items": [
+    {
+      "id": "rg-01",
+      "serials": [
+        73,
+        74
+      ],
+      "consignmentIds": [
+        "con-0073",
+        "con-0074"
+      ]
+    },
+    {
+      "id": "rg-02",
+      "serials": [
+        208,
+        212
+      ],
+      "consignmentIds": [
+        "con-0208",
+        "con-0212"
+      ]
+    },
+    {
+      "id": "rg-03",
+      "serials": [
+        278,
+        280
+      ],
+      "consignmentIds": [
+        "con-0278",
+        "con-0280"
+      ]
+    },
+    {
+      "id": "rg-04",
+      "serials": [
+        286,
+        287
+      ],
+      "consignmentIds": [
+        "con-0286",
+        "con-0287"
+      ]
+    },
+    {
+      "id": "rg-05",
+      "serials": [
+        288,
+        289
+      ],
+      "consignmentIds": [
+        "con-0288",
+        "con-0289"
+      ]
+    },
+    {
+      "id": "rg-06",
+      "serials": [
+        327,
+        328
+      ],
+      "consignmentIds": [
+        "con-0327",
+        "con-0328"
+      ]
+    },
+    {
+      "id": "rg-07",
+      "serials": [
+        349,
+        350
+      ],
+      "consignmentIds": [
+        "con-0349",
+        "con-0350"
+      ]
+    },
+    {
+      "id": "rg-08",
+      "serials": [
+        368,
+        369
+      ],
+      "consignmentIds": [
+        "con-0368",
+        "con-0369"
+      ]
+    },
+    {
+      "id": "rg-09",
+      "serials": [
+        399,
+        400
+      ],
+      "consignmentIds": [
+        "con-0399",
+        "con-0400"
+      ]
+    },
+    {
+      "id": "rg-10",
+      "serials": [
+        410,
+        411
+      ],
+      "consignmentIds": [
+        "con-0410",
+        "con-0411"
+      ]
+    },
+    {
+      "id": "rg-11",
+      "serials": [
+        422,
+        423
+      ],
+      "consignmentIds": [
+        "con-0422",
+        "con-0423"
+      ]
+    },
+    {
+      "id": "rg-12",
+      "serials": [
+        466,
+        468
+      ],
+      "consignmentIds": [
+        "con-0466",
+        "con-0468"
+      ]
+    },
+    {
+      "id": "rg-13",
+      "serials": [
+        467,
+        471
+      ],
+      "consignmentIds": [
+        "con-0467",
+        "con-0471"
+      ]
+    },
+    {
+      "id": "rg-14",
+      "serials": [
+        476,
+        477
+      ],
+      "consignmentIds": [
+        "con-0476",
+        "con-0477"
+      ]
+    },
+    {
+      "id": "rg-15",
+      "serials": [
+        480,
+        481,
+        482,
+        483
+      ],
+      "consignmentIds": [
+        "con-0480",
+        "con-0481",
+        "con-0482",
+        "con-0483"
+      ]
+    },
+    {
+      "id": "rg-16",
+      "serials": [
+        491,
+        492,
+        493,
+        494
+      ],
+      "consignmentIds": [
+        "con-0491",
+        "con-0492",
+        "con-0493",
+        "con-0494"
+      ]
+    },
+    {
+      "id": "rg-17",
+      "serials": [
+        495,
+        496
+      ],
+      "consignmentIds": [
+        "con-0495",
+        "con-0496"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "revision": 1,
+  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "companies": [
+    {
+      "id": "adwia",
+      "name": "ADWIA Pharmaceuticals",
+      "shortName": "ADWIA",
+      "primaryColor": "#0E7C86",
+      "logoDataUrl": null,
+      "active": true,
+      "hasSeed": true
+    },
+    {
+      "id": "nova-labs",
+      "name": "Nova Labs (demo)",
+      "shortName": "Nova Labs",
+      "primaryColor": "#5B3FD0",
+      "logoDataUrl": null,
+      "active": true,
+      "hasSeed": true
+    }
+  ],
+  "users": [
+    {
+      "id": "u-sara",
+      "username": "admin",
+      "name": "System Administrator",
+      "title": "Platform Administrator",
+      "platformAdmin": true,
+      "active": true,
+      "memberships": []
+    },
+    {
+      "id": "u-nadia",
+      "username": "nadia.farouk",
+      "name": "Nadia Farouk",
+      "title": "QA Manager",
+      "platformAdmin": false,
+      "active": true,
+      "memberships": [
+        {
+          "companyId": "adwia",
+          "role": "QA_MANAGER"
+        }
+      ]
+    },
+    {
+      "id": "u-omar",
+      "username": "omar.hassan",
+      "name": "Omar Hassan",
+      "title": "QA Officer",
+      "platformAdmin": false,
+      "active": true,
+      "memberships": [
+        {
+          "companyId": "adwia",
+          "role": "QA_OFFICER"
+        }
+      ]
+    },
+    {
+      "id": "u-mona",
+      "username": "mona.adel",
+      "name": "Mona Adel",
+      "title": "Viewer",
+      "platformAdmin": false,
+      "active": true,
+      "memberships": [
+        {
+          "companyId": "adwia",
+          "role": "VIEWER"
+        }
+      ]
+    },
+    {
+      "id": "u-karim",
+      "username": "karim.nabil",
+      "name": "Karim Nabil",
+      "title": "QA Manager, Nova Labs",
+      "platformAdmin": false,
+      "active": true,
+      "memberships": [
+        {
+          "companyId": "nova-labs",
+          "role": "QA_MANAGER"
+        },
+        {
+          "companyId": "adwia",
+          "role": "VIEWER"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "المواد",
+  "subtitle": "المواد الخام المشتقة من سجل الشحنات.",
+  "type": {
+    "API": "مادة فعالة",
+    "EXCIPIENT": "مادة مساعدة",
+    "OTHER": "أخرى"
+  },
+  "col": {
+    "rmCode": "كود المادة",
+    "name": "الاسم",
+    "type": "النوع",
+    "lots": "اللوطات",
+    "suppliers": "الموردون",
+    "average": "متوسط الدرجة",
+    "rejects": "المرفوضة"
+  },
+  "list": {
+    "search": "ابحث بكود المادة أو الاسم",
+    "caption": "المواد",
+    "emptyTitle": "لا توجد مواد بعد",
+    "emptyBody": "تظهر المواد هنا بعد تسجيل الشحنات.",
+    "noMatchTitle": "لا توجد مواد مطابقة",
+    "noMatchBody": "جرّب بحثاً آخر."
+  },
+  "detail": {
+    "backToList": "العودة إلى المواد",
+    "startEvaluation": "بدء تقييم",
+    "evaluateSupplier": "تقييم",
+    "suppliers": "موردو هذه المادة",
+    "suppliersHint": "ابدأ تقييم أداء لمورد وهذه المادة.",
+    "supplierStats": "{{lots}} لوط · المتوسط {{average}}% · {{rejects}} مرفوض",
+    "lots": "اللوطات"
+  },
+  "lots": {
+    "qcNo": "رقم الجودة",
+    "batch": "تشغيلة المورد",
+    "supplier": "المورد",
+    "exp": "تاريخ الانتهاء",
+    "decision": "القرار",
+    "score": "الدرجة"
+  }
+}

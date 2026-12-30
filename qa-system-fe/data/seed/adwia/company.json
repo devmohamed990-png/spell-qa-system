@@ -1,0 +1,254 @@
+{
+  "revision": 1,
+  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "company": {
+    "id": "adwia",
+    "name": "ADWIA Pharmaceuticals",
+    "shortName": "ADWIA",
+    "department": "QA Department",
+    "logoDataUrl": null,
+    "primaryColor": "#0E7C86",
+    "qcNoPattern": "R {n}/{yy}",
+    "materialTypes": [
+      {
+        "prefix": "11",
+        "type": "API"
+      },
+      {
+        "prefix": "12",
+        "type": "EXCIPIENT"
+      }
+    ],
+    "forms": {
+      "consignment": {
+        "title": "Consignment Evaluation Sheet",
+        "code": "FQA-P-050/03",
+        "issueNo": "12",
+        "issueDate": "2026-10-01"
+      },
+      "performance": {
+        "title": "Supplier Performance Evaluation Sheet",
+        "code": "FQA-P-050/04",
+        "issueNo": "12",
+        "issueDate": "2026-10-01"
+      }
+    },
+    "expiryWarningDays": 180,
+    "templates": [
+      {
+        "version": 1,
+        "name": "PHARMA_RM_STANDARD_100",
+        "criteria": [
+          {
+            "key": "delivery",
+            "label": {
+              "en": "Delivery",
+              "ar": "التسليم"
+            },
+            "weight": 25,
+            "options": [
+              {
+                "key": "ON_TIME",
+                "label": {
+                  "en": "On time",
+                  "ar": "في الموعد"
+                },
+                "points": 25
+              },
+              {
+                "key": "DELAY_1W",
+                "label": {
+                  "en": "Delay 1 week",
+                  "ar": "تأخير أسبوع"
+                },
+                "points": 20
+              },
+              {
+                "key": "DELAY_1M",
+                "label": {
+                  "en": "Delay up to 1 month",
+                  "ar": "تأخير حتى شهر"
+                },
+                "points": 15
+              },
+              {
+                "key": "DELAY_2M",
+                "label": {
+                  "en": "Delay 1 to 2 months",
+                  "ar": "تأخير من شهر إلى شهرين"
+                },
+                "points": 10
+              },
+              {
+                "key": "DELAY_OVER_2M",
+                "label": {
+                  "en": "Delay more than 2 months",
+                  "ar": "تأخير أكثر من شهرين"
+                },
+                "points": 0
+              }
+            ]
+          },
+          {
+            "key": "price",
+            "label": {
+              "en": "Price",
+              "ar": "السعر"
+            },
+            "weight": 10,
+            "options": [
+              {
+                "key": "LOWER",
+                "label": {
+                  "en": "Lower",
+                  "ar": "أقل"
+                },
+                "points": 10
+              },
+              {
+                "key": "COMPARABLE",
+                "label": {
+                  "en": "Comparable",
+                  "ar": "مماثل"
+                },
+                "points": 5
+              },
+              {
+                "key": "HIGHER",
+                "label": {
+                  "en": "Higher",
+                  "ar": "أعلى"
+                },
+                "points": 0
+              }
+            ]
+          },
+          {
+            "key": "quantity",
+            "label": {
+              "en": "Quantity",
+              "ar": "الكمية"
+            },
+            "weight": 15,
+            "options": [
+              {
+                "key": "GOOD",
+                "label": {
+                  "en": "Good",
+                  "ar": "جيد"
+                },
+                "points": 15
+              },
+              {
+                "key": "MODERATE",
+                "label": {
+                  "en": "Moderate",
+                  "ar": "متوسط"
+                },
+                "points": 10
+              },
+              {
+                "key": "POOR",
+                "label": {
+                  "en": "Poor",
+                  "ar": "ضعيف"
+                },
+                "points": 5
+              }
+            ]
+          },
+          {
+            "key": "quality",
+            "label": {
+              "en": "Quality",
+              "ar": "الجودة"
+            },
+            "weight": 50,
+            "options": [
+              {
+                "key": "PASS",
+                "label": {
+                  "en": "Pass",
+                  "ar": "مطابق"
+                },
+                "points": 50
+              },
+              {
+                "key": "FAIL",
+                "label": {
+                  "en": "Fail",
+                  "ar": "غير مطابق"
+                },
+                "points": 0
+              }
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "key": "CONFORM",
+            "label": {
+              "en": "Conform",
+              "ar": "مطابق"
+            },
+            "tone": "success",
+            "linkedCriterion": "quality",
+            "linkedOption": "PASS"
+          },
+          {
+            "key": "REJECT",
+            "label": {
+              "en": "Reject",
+              "ar": "مرفوض"
+            },
+            "tone": "danger",
+            "linkedCriterion": "quality",
+            "linkedOption": "FAIL"
+          },
+          {
+            "key": "HOLD",
+            "label": {
+              "en": "Hold",
+              "ar": "معلق"
+            },
+            "tone": "warning",
+            "linkedCriterion": "quality",
+            "linkedOption": null
+          }
+        ],
+        "bands": [
+          {
+            "key": "ACCEPTED",
+            "label": {
+              "en": "Accepted Performance",
+              "ar": "أداء مقبول"
+            },
+            "minPercent": 80,
+            "tone": "success"
+          },
+          {
+            "key": "CONDITIONAL",
+            "label": {
+              "en": "Conditionally Accepted",
+              "ar": "مقبول بشروط"
+            },
+            "minPercent": 60,
+            "tone": "warning"
+          },
+          {
+            "key": "REJECTED",
+            "label": {
+              "en": "Rejected Performance",
+              "ar": "أداء مرفوض"
+            },
+            "minPercent": 0,
+            "tone": "danger"
+          }
+        ]
+      }
+    ],
+    "activeTemplateVersion": 1,
+    "active": true,
+    "createdAt": "2026-12-30T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Reports", "description": "Choose a report, filter it and export the result to Excel.",
+  "backToReports": "All reports", "exportExcel": "Export to Excel", "exportFailed": "Could not create the Excel file", "loading": "Loading report",
+  "noRowsTitle": "No rows match", "noRowsBody": "Change or clear the filters to see more results.",
+  "col": {
+    "qcNo": "QC No.", "material": "Material", "rmCode": "RM code", "supplier": "Supplier", "batch": "Batch", "mfgDate": "Mfg. date", "expDate": "Exp. date",
+    "decision": "Decision", "score": "Score %", "remarks": "Remarks", "status": "Status", "country": "Country", "erpCode": "ERP code"
+  },
+  "filter": { "kind": "Kind", "rejects": "Rejects", "holds": "Holds", "type": "Type" },
+  "materialType": { "API": "API", "EXCIPIENT": "Excipient", "OTHER": "Other" },
+  "rejects": {
+    "title": "Rejects and holds", "summary": "Rejected lots and lots on hold without a score, with their supplier and remarks.",
+    "description": "Lots with a rejecting decision and lots whose decision leaves the score open.",
+    "statTotal": "Flagged lots", "statRejects": "Rejects", "statHolds": "Holds", "statSuppliers": "Suppliers affected",
+    "searchPlaceholder": "Search QC no., material, batch, supplier"
+  },
+  "expiry": {
+    "title": "Expiry", "summary": "Lots that are expired or expire within a chosen window (QA-9).",
+    "description": "Lots already expired or expiring within {{days}} days of today.",
+    "window": "Window", "windowDefault": "{{days}} days (company default)", "windowDays_one": "{{count}} day", "windowDays_other": "{{count}} days",
+    "statExpired": "Expired", "statExpiring": "Expiring within {{days}} days", "statSoonest": "Next expiry",
+    "daysLeft": "Days left", "inDays_one": "in {{count}} day", "inDays_other": "in {{count}} days", "overdue_one": "{{count}} day ago", "overdue_other": "{{count}} days ago",
+    "expired": "Expired", "expiring": "Expiring"
+  },
+  "ranking": {
+    "title": "Supplier ranking", "summary": "Suppliers ranked by their average score, with batches, rejects and band.",
+    "description": "Average over all materials per supplier, with the band from the company template.",
+    "rank": "Rank", "batches": "Batches", "rejects": "Rejects", "average": "Average %", "band": "Band",
+    "statRanked": "Suppliers ranked", "statBest": "Highest average", "statWorst": "Lowest average", "statLow": "In band {{band}}",
+    "searchPlaceholder": "Search supplier name or ERP code"
+  },
+  "incomplete": {
+    "title": "Incomplete evaluations", "summary": "Lots with criteria that are not scored yet, and which ones are missing (QA-13).",
+    "description": "Unscored criteria count as 0 points in averages, so completing them can raise a supplier's band.",
+    "scored": "Scored", "missing": "Missing criteria", "missingCount": "Missing count",
+    "statLots": "Incomplete lots", "statShare": "Share of all lots", "statTop": "Most often missing", "topHint_one": "{{count}} lot", "topHint_other": "{{count}} lots"
+  }
+}
