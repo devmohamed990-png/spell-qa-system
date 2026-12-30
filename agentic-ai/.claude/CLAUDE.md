@@ -7,6 +7,7 @@ Spell QA is a **generic, multi-company** quality-assurance product for raw-mater
 - **MVP scope (D-1, D-3):** one React project. **No separate backend project, no database.** Data is saved in **JSON files** in `qa-system-fe/data/` (one folder per company), read and written by a Vite plugin inside the React project (`server/json-file-store.ts`). Not browser memory, not localStorage.
 - **Stack:** React 19 + TypeScript strict + Vite, **Tailwind CSS v4**, React Router, TanStack Query, React Hook Form + Zod, react-i18next, Headless UI, lucide-react, recharts, Vitest.
 - **Project folder:** `..\qa-system-fe` (beside `agentic-ai` and `Claude Documents`).
+- **Git:** one repository at the `QA System\` folder root, remote `origin` = `https://github.com/devmohamed990-png/spell-qa-system` (private). Work only on `develop`; the owner merges `develop` into `main`. Live data, credentials, sessions, license, the client workbook and review screenshots are git-ignored (root `.gitignore`).
 - **Decisions:** D-1 to D-31 (with D-24b) in `IMPLEMENTATION_PLAN.md` and `AUTH_DESIGN.md`; ADRs QA-ADR-001 to 006 in `TECHNICAL.md`.
 - **Sign-in:** username + password checked by the file-store plugin (scrypt hashes in git-ignored `data/credentials.json`, HttpOnly session cookie, Remember me = 30 days persisted as hashes in `data/sessions.json`). Bootstrap admin `admin` (password in README). Forced password change on first sign-in and after every admin reset. See `Claude Documents\AUTH_DESIGN.md`.
 
