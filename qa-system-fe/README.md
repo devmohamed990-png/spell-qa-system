@@ -48,7 +48,7 @@ Spell QA runs only with a license bound to this installation (same Ed25519 schem
 - Only the Spell **public** key is in the code (`server/license.ts`). The private key is never part of this project; a test scans the sources for it. Tests use a throwaway key pair.
 
 ## Deploy to Railway (hosted demo)
-`railway.json` (config as code) tells Railway to build with `npm ci && npm run build`, start `npx vite preview --host 0.0.0.0 --port $PORT`, check `/api/license` and restart on failure. The Vite preview server runs the file store, sign-in and license plugin. Only the synthetic Nova Labs company is loaded; the client bundle contains no ADWIA data (tested). A volume mounted at `/data` (`QA_DATA_DIR=/data`) keeps data, users, sessions and the license across restarts and redeploys; on the first start of an empty volume the folders are created and the seed is copied from the repository.
+`railway.json` (config as code) tells Railway to build from the `Dockerfile` (`npm ci`, `npm run build`, then `npx vite preview --host 0.0.0.0 --port $PORT` as the container command), check `/api/license` and restart on failure. The Dockerfile is deliberate: an automatic builder would detect a Vite SPA and serve `dist/` statically, so `/api/*` would return `index.html`. The Vite preview server runs the file store, sign-in and license plugin. Only the synthetic Nova Labs company is loaded; the client bundle contains no ADWIA data (tested). A volume mounted at `/data` (`QA_DATA_DIR=/data`) keeps data, users, sessions and the license across restarts and redeploys; on the first start of an empty volume the folders are created and the seed is copied from the repository.
 
 | Variable | Meaning | Secret |
 |---|---|---|
@@ -62,6 +62,8 @@ Spell QA runs only with a license bound to this installation (same Ed25519 schem
 | `QA_ALLOWED_HOSTS` | extra host names for a custom domain (`.up.railway.app` is always allowed); `PORT` is also honoured | no |
 
 Passwords exist only in the host's variables, never in the repository.
+
+Troubleshooting: "Something went wrong. The server returned data in an unexpected format" or "The app server is not running behind this address" means `/api/*` answered with a web page. The service is being served as a static site instead of by the Dockerfile: check Settings > Build that the builder is Dockerfile (path `Dockerfile`, Root Directory `qa-system-fe`) and that no custom start command overrides it, then redeploy.
 
 Owner steps: 1) on the vendor machine run `node keygen.mjs issue QA-UTLR-4VRL-QYNY-NEC2 --name "Spell QA demo" --expires 2027-12-31`; 2) railway.com > sign in with GitHub > New Project > Deploy from GitHub repo > `spell-qa-system`; 3) Service > Settings: Root Directory `qa-system-fe`, branch `main`; 4) Service > Variables: add the table above; 5) right-click the service > Attach Volume, mount path `/data`; 6) Settings > Networking > Generate Domain, then share `https://<name>.up.railway.app` with the demo username and password. Railway offers a trial credit, then the Hobby plan (check railway.com for the price). Behind Railway's proxy the session cookie is `Secure` and the Origin check uses `X-Forwarded-Host`.
 

@@ -21,6 +21,10 @@ async function send<T>(method: 'GET' | 'PUT' | 'POST', url: string, body?: unkno
     throw new DomainError('NETWORK', 0, 'The data service is not reachable');
   }
   const text = await res.text();
+  // A static host answering /api/* with index.html means the app server is not behind this address.
+  if ((res.headers.get('content-type') ?? '').includes('text/html')) {
+    throw new DomainError('API_UNAVAILABLE', res.status, 'The app server is not running behind this address (received a web page instead of data)');
+  }
   let json: unknown = undefined;
   if (text) {
     try {

@@ -84,6 +84,7 @@
     "COMPANY_EXISTS": "A company with this id already exists.",
     "CORRUPT_FILE": "A data file is damaged and could not be read.",
     "INVALID_RESPONSE": "The server returned data in an unexpected format.",
+    "API_UNAVAILABLE": "The app server is not running behind this address (a web page was received instead of data).",
     "NETWORK": "The server could not be reached. Check that the app is running.",
     "INTERNAL": "An unexpected error occurred.",
     "UNKNOWN": "An unknown error occurred.",

@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+data/companies
+data/platform.json
+data/credentials.json
+data/sessions.json
+data/license.json
+docs/screenshots
+.git
+*.xlsx
+.env*
